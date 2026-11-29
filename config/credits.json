@@ -50,5 +50,13 @@
     "license": null,
     "attribution": null,
     "required": false
+  },
+  "app_report": {
+    "name": "דיווחי תיקון לאוצריא",
+    "site": "https://github.com/Otzaria/otzaria/issues",
+    "license": null,
+    "license_url": null,
+    "attribution": "פרטים שנמסרו למיזם אוצריא בדיווח ציבורי. מקור כל תיקון מצוין בכרטיס.",
+    "required": true
   }
 }

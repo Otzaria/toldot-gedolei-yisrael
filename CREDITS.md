@@ -47,3 +47,13 @@ copy or adaptation of them (AGPL-3.0 section 7(b), see `NOTICE`).
 - Not used. The adapter is disabled until written permission is granted by
   Machon Chochmat HaTorah. The credit and terms will be recorded here and in
   `config/credits.json` once agreed.
+
+## דיווחי תיקון לאוצריא - Public correction reports
+
+- Factual corrections submitted in public [Otzaria issues](https://github.com/Otzaria/otzaria/issues).
+  Each entry links its report and records a timestamped API snapshot with its
+  SHA-256 digest. The report text is not relicensed here; the card uses the
+  reported facts in its own wording.
+- A report is evidence of what was submitted, not independent verification of
+  the reporter's identity or every claim. Such limits and conflicts with older
+  sources are recorded in the entry's `review.flags`.

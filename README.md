@@ -21,6 +21,7 @@ directly in a browser.
 | סדר הדורות המקוצר - סגרון (Torat Emet) | CC BY-NC-SA 2.5 | people, traditional years from Creation |
 | תולדות תנאים ואמוראים, Rabbi Aaron Hyman (Wikisource) | public domain book, CC BY-SA 4.0 transcription | people and biographies of Chazal |
 | Hamichlol | proprietary - **disabled** | only after written permission |
+| Public Otzaria correction reports | factual corrections; see `CREDITS.md` | manually reviewed corrections with a pinned report snapshot |
 
 Each source both proposes people and adds facts: a sage known only from one
 Toldot page or one Seder HaDorot row gets a (short) card too. See
