@@ -51,6 +51,7 @@
         "seder_hadorot_segron",
         "toldot_tannaim",
         "hamichlol",
+        "app_report",
         "editorial"
       ]
     },
@@ -295,6 +296,43 @@
             },
             "raw": {
               "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            }
+          }
+        },
+        "app_report": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "title",
+            "url",
+            "updated",
+            "retrieved",
+            "raw",
+            "sha256",
+            "credit"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            },
+            "updated": {
+              "type": "string"
+            },
+            "retrieved": {
+              "type": "string"
+            },
+            "raw": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string",
+              "minLength": 64
             },
             "credit": {
               "type": "string"
