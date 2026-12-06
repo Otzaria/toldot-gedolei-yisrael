@@ -386820,6 +386820,228 @@
    }
   },
   {
+   "id": "Q12403344",
+   "sources": {
+    "wikipedia": {
+     "title": "אברהם אהרן בורשטין",
+     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%90%D7%94%D7%A8%D7%9F_%D7%91%D7%95%D7%A8%D7%A9%D7%98%D7%99%D7%9F",
+     "revid": 42461811,
+     "retrieved": "2026-10-04",
+     "raw": "data/raw/wikipedia/Q12403344.wikitext",
+     "credit": "wikipedia"
+    },
+    "wikidata": {
+     "id": "Q12403344",
+     "url": "https://www.wikidata.org/wiki/Q12403344",
+     "retrieved": "2026-10-04",
+     "raw": "data/raw/wikidata/Q12403344.json",
+     "credit": "wikidata"
+    }
+   },
+   "era": {
+    "value": "acharonim",
+    "src": [
+     "editorial"
+    ]
+   },
+   "fields": {
+    "name": {
+     "value": "הגאון רבי אברהם אהרן הכהן בורשטין",
+     "src": [
+      "wikipedia"
+     ]
+    },
+    "known_as": [
+     {
+      "value": "הרב מטבריג",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "הגאון מטבריג",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     },
+     {
+      "value": "הטבריגר",
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "honorific": {
+     "value": "זצ\"ל",
+     "src": [
+      "editorial"
+     ]
+    },
+    "generation": null,
+    "region": [
+     {
+      "value": "פולין-ליטא",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "ארץ ישראל",
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "born": {
+     "hebrew": {
+      "value": "ט\"ו בשבט ה'תרכ\"ז",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     "gregorian": {
+      "value": "1867",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     },
+     "place": {
+      "value": "קמניץ",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    },
+    "died": {
+     "hebrew": {
+      "value": "י\"ט בכסלו ה'תרפ\"ו",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     "gregorian": {
+      "value": "1925",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     },
+     "place": {
+      "value": "ירושלים",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    },
+    "buried": {
+     "value": "הר הזיתים",
+     "src": [
+      "wikidata"
+     ]
+    },
+    "roles": [
+     {
+      "value": "ר\"מ בישיבת סלבודקה",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "רבה של טבריג (טאורגה)",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "ראש ישיבה בבוגורודסק ורבה של צ'רקסי",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "ראש ישיבת מרכז הרב לצד הרב קוק",
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "teachers": [],
+    "students": [
+     {
+      "value": "הרב יצחק זונדל ריף",
+      "src": [
+       "wikipedia"
+      ],
+      "ref": "Q6725194"
+     },
+     {
+      "value": "הרב שמואל אהרון יודלביץ",
+      "src": [
+       "wikipedia"
+      ],
+      "ref": "Q7040202"
+     }
+    ],
+    "family": [
+     {
+      "value": {
+       "relation": "אביו",
+       "name": "הרב יהושע הכהן בלומנטל"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": {
+       "relation": "חותנו",
+       "name": "הרב יהודה לייב משה הלוי יהלום, רבה של ויסוקי"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "works": [
+     {
+      "value": {
+       "title": "נר אהרן",
+       "description": "שיעורים, תשובות וחידושים, שקיבץ והוציא לאור חתנו"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "mentioned_in": null,
+    "summary": {
+     "value": "מגאוני ליטא, שנודע בחריפותו מילדותו. בגיל שמונה עשרה נתמנה לר\"מ בישיבת סלבודקה, ואחר כך כיהן ברבנות כמה עיירות בליטא, ולבסוף בטבריג, שבה כינס תלמידים מובחרים מסלבודקה ומטלז לשיעוריו בתלמוד ירושלמי. בימי מלחמת העולם הראשונה גלה לפנים רוסיה ועמד בראש ישיבה שם. בסוף ימיו עלה לארץ ישראל, ובהזמנת הרב קוק עמד בראש ישיבת מרכז הרב כתשעה חודשים, עד פטירתו הפתאומית.",
+     "src": [
+      "wikipedia"
+     ]
+    },
+    "remember": {
+     "value": "מסופר שבימי לימודו בקיידאן היה שוקד על תורתו עשרים שעות ביממה, ולפעמים למד בעמידה כדי שלא תיפול עליו תרדמה.",
+     "src": [
+      "wikipedia"
+     ]
+    }
+   },
+   "review": {
+    "status": "draft",
+    "flags": [
+     "הבריף ביקש אחרוני זמננו; נקבע אחרונים (נפטר ה'תרפ\"ו, 1925) - לשיקול.",
+     "מקום הקבורה (הר הזיתים) מוויקינתונים בלבד.",
+     "הושמטו המחלוקת על שיטת המוסר וקרוביו שעסקו בפוליטיקה."
+    ],
+    "written": "2026-10-05"
+   }
+  },
+  {
    "id": "Q123940824",
    "sources": {
     "wikipedia": {
@@ -488624,7 +488846,8 @@
       "value": "רבי אברהם אהרן בורשטיין",
       "src": [
        "wikipedia"
-      ]
+      ],
+      "ref": "Q12403344"
      },
      {
       "value": "אחיו רבי נפתלי צבי יהודה ריף",
@@ -491993,159 +492216,6 @@
     "flags": [
      "לפי תיבת המידע השתייך לנאו-אורתודוקסיה ולמד בבית המדרש לרבנים בווינה; ראוי לבדוק שהוא בתחום הפרויקט. הלימודים בווינה הושמטו מהכרטיס.",
      "המקורות אינם נותנים תאריכים עבריים; 'שנות התר\"פ' הוא תרגום של 'שנות ה-20' שבמאמר."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q22693378",
-   "sources": {
-    "wikipedia": {
-     "title": "ברטהולד אופנהיים",
-     "url": "https://he.wikipedia.org/wiki/%D7%91%D7%A8%D7%98%D7%94%D7%95%D7%9C%D7%93_%D7%90%D7%95%D7%A4%D7%A0%D7%94%D7%99%D7%99%D7%9D",
-     "revid": 43476949,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q22693378.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q22693378",
-     "url": "https://www.wikidata.org/wiki/Q22693378",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q22693378.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב ברטהולד אופנהיים",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "הי\"ד",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "מוראביה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": null,
-     "gregorian": {
-      "value": "1867",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "alt": [
-       {
-        "value": "1869",
-        "src": [
-         "wikidata"
-        ]
-       }
-      ]
-     },
-     "place": {
-      "value": "איבנצ'יצה שבמוראביה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": null,
-     "gregorian": {
-      "value": "1942",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "טרבלינקה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "רב העיירה מירוסלאב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבה הראשון של הקהילה היהודית באולומואוץ",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רב לושטיצה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "סגן יושב ראש איגוד הרבנים של מוראביה ושלזיה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "רבי חיים אופנהיים, רב בימניצה ובטורון"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q4363802"
-     }
-    ],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד במוראביה למשפחת רבנים, ואביו רבי חיים אופנהיים כיהן ברבנות. לאחר כהונה קצרה במירוסלאב נתמנה בשנת 1892 לרבה הראשון של הקהילה העצמאית באולומואוץ, ועמד בראשה קרוב לחמישים שנה. יזם את בניית בית הכנסת בעיר ופעל בחברה קדישא ולמען תלמידים עניים. בימי השואה גורש לטרזיינשטט ומשם לטרבלינקה, ושם נהרג על קידוש השם.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "ספק בהיקף: רב קהילה במוראביה שלמד באוניברסיטאות; המאמר אינו מציין זיקה אורתודוקסית מפורשת ואינו מזכיר חיבורים תורניים. כדאי לבדוק אם הוא בתחום הפרויקט.",
-     "הכינוי הי\"ד הוא הכרעה עריכתית (נהרג בשואה), במקום זצ\"ל.",
-     "שנת הלידה: בוויקינתונים גם 1869; נבחר 1867 לפי המאמר."
     ],
     "written": "2026-10-05"
    }
@@ -548005,7 +548075,8 @@
       "value": "רבי אברהם אהרן בורשטין",
       "src": [
        "wikipedia"
-      ]
+      ],
+      "ref": "Q12403344"
      }
     ],
     "students": [],
@@ -556957,8 +557028,7 @@
       "value": "רבי יהודה ליאון אשכנזי (מניטו)",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q358282"
+      ]
      },
      {
       "value": "רבי מנשה קליין",
@@ -578958,8 +579028,7 @@
       "value": "הרב יהודה ליאון אשכנזי",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q358282"
+      ]
      },
      {
       "value": "הרב שריה דבליצקי",
@@ -582010,7 +582079,8 @@
       "value": "הגאון מטבריג",
       "src": [
        "wikipedia"
-      ]
+      ],
+      "ref": "Q12403344"
      },
      {
       "value": "רבי איסר זלמן מלצר",
@@ -594226,8 +594296,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q358282"
+      ]
      }
     ],
     "works": [],
@@ -595308,8 +595377,7 @@
       "value": "הרב יהודא ליאון אשכנזי",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q358282"
+      ]
      },
      {
       "value": "הרב אורי שרקי",
@@ -621338,302 +621406,6 @@
     "flags": [
      "מקום הקבורה מוויקינתונים בלבד.",
      "התקופה נקבעה לפי כלל המאגר (נפטר אחרי 1900)."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q358282",
-   "sources": {
-    "wikipedia": {
-     "title": "יהודא ליאון אשכנזי",
-     "url": "https://he.wikipedia.org/wiki/%D7%99%D7%94%D7%95%D7%93%D7%90_%D7%9C%D7%99%D7%90%D7%95%D7%9F_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99",
-     "revid": 43738014,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q358282.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q358282",
-     "url": "https://www.wikidata.org/wiki/Q358282",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q358282.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב יהודא ליאון אשכנזי",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "מניטו",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "צפון אפריקה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "צרפת",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ה בסיון ה'תרפ\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1922",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "אוראן שבאלג'יריה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט' בחשון ה'תשנ\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1996",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש בית הספר למנהיגות יהודית באורסיי",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד מכון מעיינות ומרכז יאיר בירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "יושב ראש תנועת הצופים היהודיים בצרפת",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "אביו הרב דוד אשכנזי",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q111465865"
-     },
-     {
-      "value": "סבו הרב חיים טובול",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מר שושני",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q1649541"
-     },
-     {
-      "value": "יעקב גורדין",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב שלמה אבינר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב אורי שרקי",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב יהושע צוקרמן",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב אליקים שמשוביץ",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב דוד בן עזרא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב דוד אשכנזי, רבה הראשי האחרון של אלג'יריה"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q111465865"
-     },
-     {
-      "value": {
-       "relation": "סבו מצד אמו",
-       "name": "הרב חיים טובול, מקובל ודיין באוראן"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "סוד מדרש התולדות",
-       "description": "שיעוריו על התורה, בעשרה כרכים שנערכו לאחר פטירתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "סוד העברי",
-       "description": "יסודות האמונה לאור פסוקי התורה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "סוד לשון הקודש",
-       "description": "יסודות הקבלה על פי ספר שערי אורה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שערי דמעה",
-       "description": "שיעורים על התפילה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תקופת העומר",
-       "description": "עיונים בימי פסח, ספירת העומר ושבועות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "מחנך ומרביץ תורה בקרב יהדות צרפת, בנו של הרב דוד אשכנזי רבה של אלג'יריה. למד בישיבה בעירו והשתלם בקבלה במרוקו, ובצרפת עמד בראש בית הספר למנהיגות יהודית באורסיי וקירב רבים לתורה. בשנת 1955 נפגש עם הרב צבי יהודה הכהן קוק ונעשה לתלמידו, ולאחר מלחמת ששת הימים עלה לירושלים, הקים בה מוסדות תורה והיה למנהיג רוחני ליוצאי צרפת בארץ.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "על רבו הרב צבי יהודה קוק אמר: \"הוריד לי את התורה לארץ\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "נשמטו ממנו הפרקים על משנתו הפילוסופית, על עמדותיו המדיניות ועל השקפתו בענין השואה, כפי שמורה המדריך.",
-     "התלמידים נבחרו מתוך רשימה ארוכה במאמר; נשמטו התלמידים בעלי התואר האקדמי בלבד."
     ],
     "written": "2026-10-05"
    }
@@ -666503,6 +666275,219 @@
     "status": "draft",
     "flags": [
      "שימושו כרב האוניברסיטה העברית הושמט."
+    ],
+    "written": "2026-10-05"
+   }
+  },
+  {
+   "id": "Q2911233",
+   "sources": {
+    "wikipedia": {
+     "title": "מנחם פרומן",
+     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A0%D7%97%D7%9D_%D7%A4%D7%A8%D7%95%D7%9E%D7%9F",
+     "revid": 44011727,
+     "retrieved": "2026-10-04",
+     "raw": "data/raw/wikipedia/Q2911233.wikitext",
+     "credit": "wikipedia"
+    },
+    "wikidata": {
+     "id": "Q2911233",
+     "url": "https://www.wikidata.org/wiki/Q2911233",
+     "retrieved": "2026-10-04",
+     "raw": "data/raw/wikidata/Q2911233.json",
+     "credit": "wikidata"
+    }
+   },
+   "era": {
+    "value": "acharonei_zmanenu",
+    "src": [
+     "editorial"
+    ]
+   },
+   "fields": {
+    "name": {
+     "value": "הרב מנחם פרומן",
+     "src": [
+      "wikipedia",
+      "wikidata"
+     ]
+    },
+    "known_as": [
+     {
+      "value": "הרב מנחם חי-שלום פרומן",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    ],
+    "honorific": {
+     "value": "זצ\"ל",
+     "src": [
+      "editorial"
+     ]
+    },
+    "generation": null,
+    "region": [
+     {
+      "value": "ארץ ישראל",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    ],
+    "born": {
+     "hebrew": {
+      "value": "כ' בסיוון ה'תש\"ה",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     "gregorian": {
+      "value": "1945",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     },
+     "place": {
+      "value": "כפר חסידים",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    },
+    "died": {
+     "hebrew": {
+      "value": "כ\"ג באדר ה'תשע\"ג",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     "gregorian": {
+      "value": "2013",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     },
+     "place": {
+      "value": "תקוע",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    },
+    "buried": null,
+    "roles": [
+     {
+      "value": "רבו של היישוב תקוע",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "רב קיבוץ מגדל עוז",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "מלמד חסידות וקבלה בישיבת עתניאל",
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": "ר\"מ בישיבת עטרת כהנים",
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "teachers": [
+     {
+      "value": "הרב צבי יהודה הכהן קוק",
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    ],
+    "students": [],
+    "family": [
+     {
+      "value": {
+       "relation": "אשתו",
+       "name": "הרבנית הדסה פרומן"
+      },
+      "src": [
+       "wikipedia",
+       "wikidata"
+      ]
+     }
+    ],
+    "works": [
+     {
+      "value": {
+       "title": "שחקי ארץ: שלום עם אדמה",
+       "description": "אוסף מאמרים"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": {
+       "title": "חסידים צוחקים מזה",
+       "description": "לקט שיחות וסיפורים, יצא לאור אחר פטירתו"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": {
+       "title": "תן לי זמן",
+       "description": "רעיונות על מועדי השנה ועל ארץ ישראל"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     },
+     {
+      "value": {
+       "title": "נוגע לא נוגע",
+       "description": "לימוד בספר הזוהר"
+      },
+      "src": [
+       "wikipedia"
+      ]
+     }
+    ],
+    "mentioned_in": null,
+    "summary": {
+     "value": "רבו של היישוב תקוע עד יום פטירתו, ומלמד חסידות וקבלה בישיבת עתניאל. שב בתשובה בצעירותו, למד בישיבת מרכז הרב ושהה תקופה בביתו של ראש הישיבה הרב צבי יהודה הכהן קוק, ואחר כך בישיבת הכותל, והוסמך להוראה בידי הרב שלמה גורן והרב אברהם שפירא. הרבה לעסוק בקדושת הקשר שבין איש לאשתו על פי ספר הזוהר, ונודע גם בפעילותו להידברות עם בני הדתות האחרות.",
+     "src": [
+      "wikipedia"
+     ]
+    },
+    "remember": {
+     "value": "נהג לקרוא מאמרי הזוהר על קדושת הזוגיות תחת החופה בחתונות שבהן השתתף, ולבאר שהחתונה היא גם דבקות של האדם בבוראו.",
+     "src": [
+      "wikipedia"
+     ]
+    }
+   },
+   "review": {
+    "status": "draft",
+    "flags": [
+     "עיקר פרסומו בציבור הוא בפעילות מדינית להידברות עם ערבים ומנהיגים מוסלמים; הושמטה ונרמזה במשפט אחד בלבד לפי כללי הסגנון.",
+     "שני ספרי השירה שלו ופעילותו האמנותית הושמטו; נבחרו ספרי העיון.",
+     "השתייכותו (ציונות דתית, 'חסידות חדשה') ומעמדו כפעיל שלום עשויים להצריך החלטת היקף מחודשת."
     ],
     "written": "2026-10-05"
    }

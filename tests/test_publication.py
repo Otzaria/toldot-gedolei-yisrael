@@ -45,8 +45,14 @@ class PublicationTests(unittest.TestCase):
         published_ids = {entry["id"] for entry in entries}
         self.assertTrue(reported_ids <= EXCLUSIONS.keys())
         self.assertFalse(EXCLUSIONS.keys() & published_ids)
-        # Rashi, Gershon Mendel Garelik and Yerucham Gorelick retain their own cards.
-        self.assertTrue({"Q26456", "Q5553106", "Q8052680"} <= published_ids)
+        # Preserve Rashi and separate identities that share a surname with a reported person.
+        retained_ids = {
+            "Q1175973",  # רבי דוד אופנהיים
+            "Q26456",  # רבינו שלמה יצחקי
+            "Q5553106",  # הרב גרשון מנדל גרליק
+            "Q8052680",  # הגאון רבי ירוחם גורליק
+        }
+        self.assertTrue(retained_ids <= published_ids)
         refs = {
             person.get("ref")
             for entry in entries

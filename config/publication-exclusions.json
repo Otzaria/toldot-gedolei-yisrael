@@ -79,11 +79,6 @@
     "reason": "התמנה לנשיא המזרחי בשנת 1919 וייצג את התנועה בוועידה העולמית באמסטרדם.",
     "source": "https://meyda.education.gov.il/files/noar/uzielfmamar1.pdf"
   },
-  "Q12403344": {
-    "name": "הגאון רבי אברהם אהרן הכהן בורשטין",
-    "reason": "רבי אברהם אהרן הכהן בורשטיין מטבריג התמנה לראש ישיבת מרכז הרב בתרפ״ה. מכתבים בני התקופה ועדויות אישיות מתעדים את המינוי ואת הנהגתו בתקופה הקצרה עד פטירתו.",
-    "source": "https://www.machonso.org/mishol/item.asp?id=829"
-  },
   "Q12403373": {
     "name": "הרב אברהם זיידה הלר",
     "reason": "ארגן וניהל את סניף המזרחי בצפת.",
@@ -277,6 +272,11 @@
     "reason": "כיהן בהנהגת המזרחי ובנשיאות המזרחי העולמי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43089429"
   },
+  "Q22693378": {
+    "name": "הרב ברטהולד אופנהיים",
+    "reason": "כיהן כרבה של אולומואוץ וייסד את איגוד רבני מוראביה ושלזיה. אוניברסיטת פאלאצקי מתעדת את השתייכותו לזרם היהדות הפרוגרסיבית.",
+    "source": "https://judaistika.upol.cz/fileadmin/users/120/Jewish_cultural_and_intellectual_history_of_Olomouc_en.pdf"
+  },
   "Q2277619": {
     "name": "הרב אליהו יוסף שאר ישוב כהן",
     "reason": "כיהן כסגן ראש עיריית ירושלים מטעם המפד\"ל.",
@@ -431,11 +431,6 @@
     "source": "https://www.idi.org.il/media/3435/pp96.pdf#page=89",
     "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%94%D7%A8%D7%9F_%D7%9C%D7%99%D7%9B%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F"
   },
-  "Q2911233": {
-    "name": "הרב מנחם פרומן",
-    "reason": "נמנה עם מייסדי תנועת גוש אמונים.",
-    "source": "https://www.timesofisrael.com/rabbi-menachem-froman-a-settlement-head-who-led-peace-efforts-dies-at-68/"
-  },
   "Q2915616": {
     "name": "הרב חיים מאיר דרוקמן",
     "reason": "כיהן כחבר כנסת וכסגן שר מטעם המפד\"ל ושב לשורותיה בשנת 1986.",
@@ -476,6 +471,11 @@
     "name": "הרב עדין אבן-ישראל (שטיינזלץ)",
     "reason": "ייסד את המכון הישראלי לפרסומי תלמוד ואת מפעל ביאור התלמוד הנושא את שמו.",
     "source": "https://steinsaltz-center.org/he/about"
+  },
+  "Q358282": {
+    "name": "הרב יהודא ליאון אשכנזי",
+    "reason": "ייסד וניהל בירושלים את בית המדרש מעיינות, שחינך תלמידים דוברי צרפתית ברוח הציונות הדתית.",
+    "source": "https://files.ybz.org.il/periodicals/peamim/91/Article_91.8.pdf#page=4"
   },
   "Q374965": {
     "name": "הרב יוסף דוב הלוי סולובייצ'יק",
