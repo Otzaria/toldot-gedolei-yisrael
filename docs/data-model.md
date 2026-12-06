@@ -56,6 +56,7 @@ Layers 2, 4 and 5 are always rebuilt from 1 and 3, never edited by hand.
 | `seder_hadorot_segron` | `f_01825.html`, `meta.json` | the whole page, once; rows are addressed by index |
 | `toldot_tannaim` | `index.json`, `<pageid>.html`, `<pageid>.meta.json` | Wikisource pages of Toldot Tannaim veAmoraim (Chazal only); entries cite `{"pages": [{title, url, revid, raw}], "credit"}` |
 | `hamichlol` | `<id>.wikitext`, `<id>.meta.json` | same as wikipedia; only after permission |
+| `app_report` | `<issue number>.json` | public Otzaria issue API response, unchanged; the entry records its URL, update/retrieval dates and SHA-256 |
 
 The revision id pins the exact text that was used, so any entry can be
 traced back to (and re-derived from) a specific version of the article.
@@ -180,6 +181,14 @@ material came from: a link to the original page (`url`), a link to the raw
 snapshot in this repository (`raw`), version info (`revid`, `retrieved`,
 `rows`), and a `credit` key into `config/credits.json`. The full license and
 attribution text lives once in `config/credits.json` / `CREDITS.md`.
+
+`app_report` is a manually reviewed correction source, not a people-discovery
+adapter. Its source record contains `title`, `url`, `updated`, `retrieved`,
+`raw`, `sha256` and `credit`. Only claims supported by the report cite it;
+unsupported identity or relation assumptions belong in `review.flags`.
+Older, disputed text stays in the original raw snapshots. Do not put a
+rejected value in `alt`, since consumers display alternatives as part of the
+card.
 
 ## Replacing or removing a source
 
