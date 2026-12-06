@@ -73826,8 +73826,8 @@
   "source_keys": [
    "wikidata:Q2908897"
   ],
-  "scope": "ok",
-  "scope_reason": ""
+  "scope": "excluded",
+  "scope_reason": "כיהן כדיקן וכרקטור בבית המדרש לרבנים באמריקה (JTS)."
  },
  "Q7037435": {
   "id": "Q7037435",
@@ -74831,8 +74831,8 @@
   "source_keys": [
    "wikidata:Q6523908"
   ],
-  "scope": "ok",
-  "scope_reason": ""
+  "scope": "excluded",
+  "scope_reason": "כיהן כרב ה־Jewish Center בניו יורק במשך 65 שנה והיה ממעצבי האורתודוקסיה המודרנית דוברת האנגלית בארצות הברית."
  },
  "Q12409601": {
   "id": "Q12409601",
@@ -75288,8 +75288,8 @@
   "source_keys": [
    "wikidata:Q7194909"
   ],
-  "scope": "ok",
-  "scope_reason": ""
+  "scope": "excluded",
+  "scope_reason": "ערך את השבועון ״פנים אל פנים״ ופעל כהוגה וכמחנך בציבור הציוני־דתי."
  },
  "Q25497340": {
   "id": "Q25497340",

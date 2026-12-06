@@ -45,6 +45,7 @@ class PublicationTests(unittest.TestCase):
         published_ids = {entry["id"] for entry in entries}
         confirmed_at_review = {
             "Q3878469", "Q656901", "Q336766", "Q46829899", "Q76999", "Q2911233", "Q4423223",
+            "Q6523908", "Q7194909", "Q2908897",
         }
         self.assertTrue((reported_ids | confirmed_at_review) <= EXCLUSIONS.keys())
         self.assertFalse(EXCLUSIONS.keys() & published_ids)
@@ -58,6 +59,7 @@ class PublicationTests(unittest.TestCase):
         # Explicitly retained in the same editorial review, including the two other Carlebachs.
         retained_ids.update({
             "Q7499572", "Q125667", "Q8053978", "Q2907489", "Q12403344", "Q6973529", "Q2909366",
+            "Q116481747",  # Yosef Lieberman, the author of Mishnat Yosef.
         })
         self.assertTrue(retained_ids <= published_ids)
         refs = {
