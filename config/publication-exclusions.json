@@ -149,6 +149,11 @@
     "reason": "היה ממייסדי המזרחי באירלנד.",
     "source": "https://meyda.education.gov.il/files/hemed/Rabanim/herzog/dmut-harav.pdf#page=7"
   },
+  "Q1444408": {
+    "name": "הרב שמחה אסף",
+    "reason": "ייצג את המזרחי בוועד הלאומי של היישוב היהודי בארץ ישראל.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=43924109"
+  },
   "Q1563818": {
     "name": "רבי חיים ברודי",
     "reason": "כיהן כנשיא תנועת המזרחי בצ'כיה.",
@@ -163,6 +168,11 @@
     "name": "משה זאב סולה",
     "reason": "כיהן כיו״ר המזרחי באוסטרבה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43742590"
+  },
+  "Q16130770": {
+    "name": "הרב בנימין זאב בנדיקט",
+    "reason": "יצא בקיץ 1953 לשליחות בת חמישה שבועות בהולנד לשם גיוס כספים למרכז העולמי של המזרחי והפועל המזרחי.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=43791662"
   },
   "Q18101345": {
     "name": "הרב שמחה הלוי במברגר",
@@ -229,6 +239,12 @@
     "reason": "ייצג את המזרחי בקונגרסים הציוניים בציריך ובז'נבה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43318471"
   },
+  "Q2776704": {
+    "name": "רבי פינחס קהתי",
+    "reason": "נבחר בשנת 1953 לוועד הפועל של הפועל המזרחי וקיבל את הנהלת מחלקת הנוער.",
+    "source": "https://www.etzion.org.il/he/halakha/studies-halakha/approaches-pesak/commentaries-mishna-20th-century-part-2",
+    "corroboration": "https://orot.ac.il/node/872"
+  },
   "Q2778326": {
     "name": "יעקב יצחק נימירובר",
     "reason": "כיהן כרב וכמטיף בהיכל הרפורמי נוישוץ ביאשי ובהמשך כרב קהילת היכל קורל הליברלית בבוקרשט.",
@@ -278,6 +294,11 @@
     "name": "הגאון רבי שלמה דוד כהנא",
     "reason": "היה מועמד מטעם המזרחי בבחירות לקונגרס הציוני העשרים ושניים.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43131897"
+  },
+  "Q30318756": {
+    "name": "רבי אברהם יצחק ברומברג",
+    "reason": "פיקח במשך עשרים וחמש שנה על מוסדות חינוך מטעם מחלקת החינוך של המרכז העולמי של המזרחי.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=41388770"
   },
   "Q30527360": {
     "name": "רבי נתן פרג'ון",
@@ -399,6 +420,12 @@
     "reason": "היה מראשי המזרחי בארץ ישראל.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43959960"
   },
+  "Q6818901": {
+    "name": "רבי יוסף מאיר גליקסברג",
+    "reason": "עמד בראש חבר הרבנים שעל ידי הפועל המזרחי ופעל מטעמו לשיבוץ רבנים.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=43273355",
+    "corroboration": "https://www.jdn.co.il/j_world/2332820/"
+  },
   "Q6826450": {
     "name": "מאיר וכסמן",
     "reason": "היה ממייסדי המזרחי בארצות הברית.",
@@ -408,6 +435,11 @@
     "name": "הרב שמואל תנחום רובינשטיין",
     "reason": "נבחר לוועדה המרכזת בכינוס רבני הפועל המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43552277"
+  },
+  "Q6850231": {
+    "name": "הרב אליהו פנחס פרדס",
+    "reason": "יצא בשנת 1954 בשליחות קרן ארץ ישראל של המזרחי לאלג׳יריה, לצרפת ולאמריקה.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=43592646"
   },
   "Q6859530": {
     "name": "יעקב לסלוי",
@@ -468,6 +500,11 @@
     "name": "מאיר מוריץ בק",
     "reason": "כיהן כרב וכדרשן בהיכל הכוראלי בבוקרשט במשך עשרות שנים והנהיג בו את דרכה של האסכולה הפוזיטיבית־היסטורית.",
     "source": "https://encyclopedia.yivo.org/article.aspx/beck_moritz"
+  },
+  "Q7217676": {
+    "name": "הגאון רבי משולם ראטה",
+    "reason": "נבחר לייצג את המזרחי בקונגרס הציוני.",
+    "source": "https://jewishgen.org/yizkor/Suceava/suc049.html"
   },
   "Q7310117": {
     "name": "הגאון רבי משה אביגדור עמיאל",
