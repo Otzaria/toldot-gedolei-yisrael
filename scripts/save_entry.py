@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     entry = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    if entry["id"] in validate.EXCLUSIONS:
+        sys.exit(f"{entry['id']}: excluded from Otzaria publication")
     target = ROOT / "data" / "entries" / f"{entry['id']}.json"
     tmp = target.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(entry, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from publication import EXCLUSIONS  # noqa: E402
 from sources import seder_hadorot_segron  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -120,6 +121,8 @@ def provenance(entry, errors, warnings):
     used = set()
     all_claims = list(claims(entry.get("fields", {}))) + [("era", entry.get("era", {}))]
     for path, claim in all_claims:
+        if claim.get("ref") in EXCLUSIONS:
+            errors.append(f"{path}: ref to excluded publication entry {claim['ref']}")
         if claim.get("ref") and PEOPLE and claim["ref"] not in PEOPLE:
             warnings.append(f"{path}: ref {claim['ref']!r} is not in data/people.json")
         for provider in claim.get("src", []):
@@ -172,6 +175,8 @@ def validate(path):
         entry = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as err:
         return [f"invalid JSON: {err}"], []
+    if entry.get("id") in EXCLUSIONS:
+        errors.append("card is excluded from Otzaria publication")
     check(entry, SCHEMA, "$", errors)
     if entry.get("id") != path.stem:
         errors.append(f"id {entry.get('id')!r} does not match file name")
@@ -221,7 +226,7 @@ def main():
     for e in link_errors:
         print(f"config/work_books.json: ERROR {e}")
     bad += bool(link_errors)
-    missing = sorted(set(INDEX) - {p.stem for p in ENTRIES.glob("*.json")})
+    missing = sorted(set(INDEX) - EXCLUSIONS.keys() - {p.stem for p in ENTRIES.glob("*.json")})
     print(f"\n{len(paths)} checked, {bad} with errors, {len(missing)} indexed but not written")
     sys.exit(1 if bad else 0)
 

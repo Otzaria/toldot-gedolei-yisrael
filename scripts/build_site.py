@@ -17,6 +17,8 @@ import re
 from datetime import date
 from pathlib import Path
 
+from publication import EXCLUSIONS, remove_excluded_refs
+
 ROOT = Path(__file__).resolve().parents[1]
 ENTRIES = ROOT / "data" / "entries"
 TEMPLATE = ROOT / "site" / "template.html"
@@ -48,7 +50,13 @@ def sort_key(e):
 
 
 def build_bundle(release=None):
-    entries = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(ENTRIES.glob("*.json"))]
+    entries = []
+    for path in sorted(ENTRIES.glob("*.json")):
+        entry = json.loads(path.read_text(encoding="utf-8"))
+        if entry["id"] in EXCLUSIONS:
+            continue
+        remove_excluded_refs(entry["fields"])
+        entries.append(entry)
     entries.sort(key=sort_key)
     used = {s["credit"] for e in entries for s in e["sources"].values()}
     bundle = {

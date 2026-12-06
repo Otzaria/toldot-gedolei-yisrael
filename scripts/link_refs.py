@@ -35,6 +35,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import names  # noqa: E402
+from publication import EXCLUSIONS  # noqa: E402
 from resolve import eras_compatible  # noqa: E402
 from sources import wikidata  # noqa: E402
 
@@ -206,6 +207,10 @@ def main(argv=None):
                             unresolved.append([eid, field, display, mentioned_name(texts[0]),
                                                " | ".join(f"{p}: {people[p]['name']} ({people[p]['era']})"
                                                           for p in sorted(name_hits | wd_hits)[:6])])
+                # Resolve against the full registry first, so an excluded namesake
+                # cannot cause a link to be reassigned to a different person.
+                if ref in EXCLUSIONS:
+                    ref = None
                 if ref and how:
                     stats[how] += 1
                 else:
