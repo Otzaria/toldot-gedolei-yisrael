@@ -37,13 +37,31 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(compact[0]["teachers"][0], {"name": teacher["value"]})
 
     def test_reported_cards_do_not_reappear_in_the_app_catalogue(self):
-        # These three published cards were visible in the developer build after v0.4.1.
-        reported_ids = {"Q330110", "Q2904001", "Q6956233"}
+        # End-user reports identified the first three cards in v0.4.1 and the rest in v0.5.0.
+        reported_ids = {
+            "Q330110", "Q2904001", "Q6956233", "Q4617308", "Q7217525", "Q2070174", "Q357304",
+        }
         entries = build_app_bundle()["entries"]
         published_ids = {entry["id"] for entry in entries}
-        self.assertTrue(reported_ids <= EXCLUSIONS.keys())
+        confirmed_at_review = {
+            "Q3878469", "Q656901", "Q336766", "Q46829899", "Q76999", "Q2911233", "Q4423223",
+            "Q6523908", "Q7194909", "Q2908897",
+        }
+        self.assertTrue((reported_ids | confirmed_at_review) <= EXCLUSIONS.keys())
         self.assertFalse(EXCLUSIONS.keys() & published_ids)
-        self.assertIn("Q26456", published_ids)  # Rashi remains a navigable card.
+        # Preserve Rashi and separate identities that share a surname with a reported person.
+        retained_ids = {
+            "Q1175973",  # רבי דוד אופנהיים
+            "Q26456",  # רבינו שלמה יצחקי
+            "Q5553106",  # הרב גרשון מנדל גרליק
+            "Q8052680",  # הגאון רבי ירוחם גורליק
+        }
+        # Explicitly retained in the same editorial review, including the two other Carlebachs.
+        retained_ids.update({
+            "Q7499572", "Q125667", "Q8053978", "Q2907489", "Q12403344", "Q6973529", "Q2909366",
+            "Q116481747",  # Yosef Lieberman, the author of Mishnat Yosef.
+        })
+        self.assertTrue(retained_ids <= published_ids)
         refs = {
             person.get("ref")
             for entry in entries
