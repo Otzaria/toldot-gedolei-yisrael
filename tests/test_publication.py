@@ -37,13 +37,16 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(compact[0]["teachers"][0], {"name": teacher["value"]})
 
     def test_reported_cards_do_not_reappear_in_the_app_catalogue(self):
-        # These three published cards were visible in the developer build after v0.4.1.
-        reported_ids = {"Q330110", "Q2904001", "Q6956233"}
+        # End-user reports identified the first three cards in v0.4.1 and the rest in v0.5.0.
+        reported_ids = {
+            "Q330110", "Q2904001", "Q6956233", "Q4617308", "Q7217525", "Q2070174", "Q357304",
+        }
         entries = build_app_bundle()["entries"]
         published_ids = {entry["id"] for entry in entries}
         self.assertTrue(reported_ids <= EXCLUSIONS.keys())
         self.assertFalse(EXCLUSIONS.keys() & published_ids)
-        self.assertIn("Q26456", published_ids)  # Rashi remains a navigable card.
+        # Rashi, Gershon Mendel Garelik and Yerucham Gorelick retain their own cards.
+        self.assertTrue({"Q26456", "Q5553106", "Q8052680"} <= published_ids)
         refs = {
             person.get("ref")
             for entry in entries
