@@ -24,6 +24,11 @@
     "reason": "הציג תוכנית חינוך בוועידה הארצית השנייה של המזרחי כפעיל התנועה, בשנת 1919.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43580021"
   },
+  "Q113946266": {
+    "name": "הרב שבתי זליקוביץ",
+    "reason": "היה ממקימי ישיבות בני עקיבא מירון ובית יהודה בכפר מימון, בתפקיד חינוכי מייסד.",
+    "source": "https://he.wikipedia.org/wiki/%D7%A9%D7%91%D7%AA%D7%99_%D7%96%D7%9C%D7%99%D7%A7%D7%95%D7%91%D7%99%D7%A5"
+  },
   "Q116809285": {
     "name": "רבי עזיזי דיעי",
     "reason": "ייצג את הפועל המזרחי ואת המפד\"ל במועצת חצור.",
@@ -104,10 +109,20 @@
     "reason": "ייסד וניהל את המחלקה ליהודי תימן בתנועת הפועל המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43452497"
   },
+  "Q12408391": {
+    "name": "רבי ישראל הס",
+    "reason": "מייסד ישיבת בני עקיבא רעננה וראש הישיבה בפועל.",
+    "source": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%A1"
+  },
   "Q12408403": {
     "name": "רבי ישראל ניסן קרק",
     "reason": "עמד בראש המזרחי בליטא ושימש ציר לקונגרס הציוני.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=41197664"
+  },
+  "Q12409504": {
+    "name": "הרב מרדכי פוגלמן",
+    "reason": "כיהן כמנהל הסמינר למורים של המזרחי בווילנה. המקור מתעד אחריות חינוכית למוסד אחד.",
+    "source": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990047206000205171/NLI"
   },
   "Q12409633": {
     "name": "רבי משה שמואל גלזנר",
@@ -169,10 +184,22 @@
     "reason": "כיהן כיו״ר המזרחי באוסטרבה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43742590"
   },
+  "Q16130557": {
+    "name": "הרב שמעון גרשון רוזנברג",
+    "reason": "עמד בראש בית המדרש של מעלה – המרכז לציונות דתית. הנהיג גם את ישיבת שיח יצחק.",
+    "source": "https://www.inn.co.il/news/176661",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%92%D7%A8%D7%A9%D7%95%D7%9F_%D7%A8%D7%95%D7%96%D7%A0%D7%91%D7%A8%D7%92"
+  },
   "Q16130770": {
     "name": "הרב בנימין זאב בנדיקט",
     "reason": "יצא בקיץ 1953 לשליחות בת חמישה שבועות בהולנד לשם גיוס כספים למרכז העולמי של המזרחי והפועל המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43791662"
+  },
+  "Q1686577": {
+    "name": "הרב יהודה עמיטל",
+    "reason": "ייסד את מימד ועמד בראש רשימתה לכנסת, והנהיג את ישיבת הר עציון.",
+    "source": "https://www.idi.org.il/media/3435/pp96.pdf#page=89",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%A2%D7%9E%D7%99%D7%98%D7%9C"
   },
   "Q18101345": {
     "name": "הרב שמחה הלוי במברגר",
@@ -183,6 +210,12 @@
     "name": "רבי אליעזר יהודה רבינוביץ",
     "reason": "כיהן כחבר מרכז המזרחי בליטא.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=37924475"
+  },
+  "Q1962940": {
+    "name": "הרב נחום אליעזר רבינוביץ'",
+    "reason": "ייסד עם רבנים נוספים את רשת גיור כהלכה, המגדירה את עצמה במפורש כמוסד ציוני דתי, והנהיג את בית הדין שלה.",
+    "source": "https://www.giyur.org.il/אודות/",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%A0%D7%97%D7%95%D7%9D_%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5%27"
   },
   "Q19749304": {
     "name": "רבי תנחום גרשון ביליצקי",
@@ -198,6 +231,11 @@
     "name": "רבי ניסן טלושקין",
     "reason": "עמד בראש ועד החינוך של המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42376921"
+  },
+  "Q21031976": {
+    "name": "רבי חיים נפתלי ויסבלום",
+    "reason": "עמד בראש ישיבת בני עקיבא תקוות יעקב בשדה יעקב.",
+    "source": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%A0%D7%A4%D7%AA%D7%9C%D7%99_%D7%95%D7%99%D7%A1%D7%91%D7%9C%D7%95%D7%9D"
   },
   "Q216021": {
     "name": "יוסף בורג",
@@ -224,6 +262,23 @@
     "reason": "שימש עוזר רב ובהמשך המזכיר הכללי של הקהילה הנאולוגית של פשט וערך את פרסומיה.",
     "source": "https://real.mtak.hu/137557/1/2016HungarianExpectationsandJewishSelf-DefinitionsTuranWilkeeds.ModernJewishScholarshipinHungary2016.pdf"
   },
+  "Q24639894": {
+    "name": "הרב זאב קרוב",
+    "reason": "מונה לדובר איגוד ישיבות ההסדר והיה מראשי האיגוד.",
+    "source": "https://www.inn.co.il/news/258863",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%96%D7%90%D7%91_%D7%A7%D7%A8%D7%95%D7%91"
+  },
+  "Q24837608": {
+    "name": "הרב שלמה בורשטין",
+    "reason": "מייסד וראש ישיבת בני עקיבא בית שמואל, והנהיג את ישיבת הרב קוק במונטווידאו.",
+    "source": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%9E%D7%94_%D7%91%D7%95%D7%A8%D7%A9%D7%98%D7%99%D7%9F"
+  },
+  "Q248943": {
+    "name": "הגאון רבי מרדכי אליהו",
+    "reason": "המחקר של המכון הישראלי לדמוקרטיה מתעד את הנהגתו הציבורית של הרב מרדכי אליהו בציונות הדתית לצד הרב שפירא. הנהיג גם ציבור חרדי ספרדי.",
+    "source": "https://www.idi.org.il/media/4039/obedience-and-civil-disobedience-in-religious-zionism-book.pdf#page=276",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%90%D7%9C%D7%99%D7%94%D7%95"
+  },
   "Q2507681": {
     "name": "הרב שמעון דסברג",
     "reason": "היה ממנהיגי המזרחי בהולנד.",
@@ -238,6 +293,24 @@
     "name": "הרב אלכסנדר יהודה שפרן",
     "reason": "ייצג את המזרחי בקונגרסים הציוניים בציריך ובז'נבה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43318471"
+  },
+  "Q263543": {
+    "name": "הרב חנן פורת",
+    "reason": "ממייסדי גוש אמונים וממנהיגי האיחוד הלאומי.",
+    "source": "https://idsf.org.il/glossary/המונחון-הציוני-גוש-אמונים/",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%97%D7%A0%D7%9F_%D7%A4%D7%95%D7%A8%D7%AA"
+  },
+  "Q2704231": {
+    "name": "הרב צבי יהודה הכהן קוק",
+    "reason": "ראש ישיבת מרכז הרב והמנהיג הרוחני של גוש אמונים.",
+    "source": "https://doi.org/10.1080/14690760802436167",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%A6%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7"
+  },
+  "Q2748654": {
+    "name": "הגאון רבי אברהם אלקנה כהנא שפירא",
+    "reason": "ראש ישיבת מרכז הרב ומנהיג רוחני של הציבור הדתי־לאומי, לצד הרב מרדכי אליהו.",
+    "source": "https://www.idi.org.il/media/4039/obedience-and-civil-disobedience-in-religious-zionism-book.pdf#page=276",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%90%D7%9C%D7%A7%D7%A0%D7%94_%D7%9B%D7%94%D7%A0%D7%90_%D7%A9%D7%A4%D7%99%D7%A8%D7%90"
   },
   "Q2776704": {
     "name": "רבי פינחס קהתי",
@@ -255,6 +328,12 @@
     "reason": "כיהן כסגן נשיא הפועל המזרחי וייצג את התנועה בכנסת.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=44018581"
   },
+  "Q2890060": {
+    "name": "הרב מרדכי ברויאר",
+    "reason": "נשלח מטעם תנועת בני עקיבא למחנות בקפריסין והדריך את גרעין התנועה בביריה.",
+    "source": "https://www.hamichlol.org.il/הרב_מרדכי_ברויאר",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%91%D7%A8%D7%95%D7%99%D7%90%D7%A8"
+  },
   "Q2895518": {
     "name": "הרב שמעון יעקב הלוי גליקסברג",
     "reason": "ייצג את אגודת שלומי אמוני ציון בוועידת היסוד של המזרחי ושימש יושב ראש המזרחי באודסה.",
@@ -264,6 +343,12 @@
     "name": "הרב אברהם חיים שאג (צוובנר)",
     "reason": "היה ממייסדי המזרחי ומנהל לשכת התנועה בירושלים.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42379392"
+  },
+  "Q2904001": {
+    "name": "הרב בנימין אלון",
+    "reason": "עמד בראש הרשימה המשותפת לאיחוד הלאומי ולמפד״ל בבחירות לכנסת השבע עשרה.",
+    "source": "https://www.ynet.co.il/articles/0,7340,L-3213463,00.html",
+    "corroboration": "https://oknesset.org/members/12.html"
   },
   "Q2906644": {
     "name": "ישראל שלמה בן-מאיר",
@@ -285,6 +370,17 @@
     "reason": "כיהן כחבר הכנסת מטעם הפועל המזרחי והמפד״ל.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43306632"
   },
+  "Q2910391": {
+    "name": "רבי משה צבי נריה",
+    "reason": "ייסד את רשת ישיבות בני עקיבא ואת ישיבת כפר הרא״ה, היה ממעצבי דרכה של התנועה.",
+    "source": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%A6%D7%91%D7%99_%D7%A0%D7%A8%D7%99%D7%94"
+  },
+  "Q2910768": {
+    "name": "רבי אהרן ליכטנשטיין",
+    "reason": "ראש ישיבת הר עציון ומנהיג האגף המתון בציונות הדתית, שתועד בפעילות ציבורית ובפסיקה. אין לייחס לו את ייסוד מימד.",
+    "source": "https://www.idi.org.il/media/3435/pp96.pdf#page=89",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%94%D7%A8%D7%9F_%D7%9C%D7%99%D7%9B%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F"
+  },
   "Q2915616": {
     "name": "הרב חיים מאיר דרוקמן",
     "reason": "כיהן כחבר כנסת וכסגן שר מטעם המפד\"ל ושב לשורותיה בשנת 1986.",
@@ -305,6 +401,17 @@
     "reason": "התמודד ברשימת החזית הדתית הלאומית המשותפת למזרחי ולפועל המזרחי לכנסת השלישית.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42103989"
   },
+  "Q328515": {
+    "name": "הרב משה לוינגר",
+    "reason": "ממייסדי וממנהיגי תנועת גוש אמונים.",
+    "source": "https://idsf.org.il/glossary/המונחון-הציוני-גוש-אמונים/",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%9C%D7%95%D7%99%D7%A0%D7%92%D7%A8"
+  },
+  "Q330110": {
+    "name": "רבי אברהם יצחק הכהן קוק",
+    "reason": "מייסד ישיבת מרכז הרב ומהוגיה המרכזיים של הציונות הדתית.",
+    "source": "https://www.nli.org.il/en/discover/judaism/figures/abraham-isaac-kook"
+  },
   "Q330118": {
     "name": "רבי אברהם יעקב מרק",
     "reason": "עמד בראש המזרחי בצ'רנוביץ, כיהן בהנהגתה ברומניה וייצג אותה בקונגרסים ציוניים.",
@@ -320,6 +427,12 @@
     "reason": "כיהן כנשיא הוועידה השנתית של המזרחי בירושלים בשנת 1920.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42592121"
   },
+  "Q440106": {
+    "name": "הרב אביחי רונצקי",
+    "reason": "עמד בראש מנהלת הזהות היהודית מיסודה של הבית היהודי והתמודד ברשימת המפלגה לכנסת ה־20.",
+    "source": "https://politika.huji.ac.il/sites/default/files/politika/files/29_no.6.pdf#page=21",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%99%D7%97%D7%99_%D7%A8%D7%95%D7%A0%D7%A6%D7%A7%D7%99"
+  },
   "Q4669230": {
     "name": "אברהם ווייס",
     "reason": "היה ממנהיגי המזרחי בפולין ושימש כסגנו של נשיא התנועה יצחק ניסנבוים.",
@@ -329,6 +442,12 @@
     "name": "רבי משה דב וולנר",
     "reason": "היה מראשי חבר הרבנים שעל ידי הפועל המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43681248"
+  },
+  "Q4802691": {
+    "name": "רבי אריה שטרן",
+    "reason": "נבחר בהצבעה של ועדת הרבנים לשמש המועמד המוסכם מטעם הציונות הדתית לרבנות ירושלים.",
+    "source": "https://www.ynet.co.il/articles/0%2C7340%2CL-3768386%2C00.html",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%99%D7%94_%D7%A9%D7%98%D7%A8%D7%9F"
   },
   "Q4865868": {
     "name": "רבי ברוך אהרן פופקו",
@@ -344,6 +463,11 @@
     "name": "הגאון רבי איסר יהודה אונטרמן",
     "reason": "היה ממנהיגי המזרחי ונשא נאום מרכזי בוועידת התנועה בפולין.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43806838"
+  },
+  "Q516228": {
+    "name": "רבי אליעזר ליפא ולדמן",
+    "reason": "מייסד וראש גוש אמונים, היה פעיל במזכירות העולמית של תנועת בני עקיבא.",
+    "source": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%95%D7%9C%D7%93%D7%9E%D7%9F"
   },
   "Q549535": {
     "name": "הרב יוסף צבי הרץ",
@@ -380,6 +504,12 @@
     "reason": "ייסד סניף של המזרחי בירושלים ושימש ציר מטעמה לקונגרס הציוני.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43730591"
   },
+  "Q6542883": {
+    "name": "הרב משה מרדכי ארנרייך",
+    "reason": "ייסד וניהל את ארץ חמדה, המכון הציוני־דתי להכשרת דיינים ורבנים, במשך 38 שנים.",
+    "source": "https://eretzhemdah.org/about/team/",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%90%D7%A8%D7%A0%D7%A8%D7%99%D7%99%D7%9A"
+  },
   "Q65628": {
     "name": "יצחק משה אלבוגן",
     "reason": "היה ממנהיגי היהדות הליברלית בגרמניה והשתתף בעריכת סידור התפילה המשותף לקהילותיה.",
@@ -389,6 +519,11 @@
     "name": "הרב יעקב משה סלומון",
     "reason": "היה מראשי סיעת למפנה במפד\"ל.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42632767"
+  },
+  "Q6581908": {
+    "name": "רונן נויבירט",
+    "reason": "כיהן כרב שליח מרכזי של תנועת בני עקיבא בצפון אמריקה וכראש קשרי החוץ של ארגון צהר.",
+    "source": "https://he.wikipedia.org/w/index.php?oldid=42583604"
   },
   "Q6592946": {
     "name": "רבי יוסף יוסלביץ'",
@@ -404,6 +539,11 @@
     "name": "הרב אבא יעקב הכהן בורוכוב",
     "reason": "ייצג את המזרחי בפולין כציר בקונגרס הציוני השלושה עשר בשנת 1923.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42461786"
+  },
+  "Q6694091": {
+    "name": "רבי אברהם סילברט",
+    "reason": "ראש סניף בני עקיבא בצעירותו וראש ישיבת בני עקיבא אהל שלמה בבאר שבע במשך עשרות שנים.",
+    "source": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A1%D7%99%D7%9C%D7%91%D7%A8%D7%98"
   },
   "Q6714197": {
     "name": "רבי שלמה חיים פרידמן מסדיגורה",
@@ -431,6 +571,18 @@
     "reason": "היה ממייסדי המזרחי בארצות הברית.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=41824995"
   },
+  "Q682957": {
+    "name": "הרב שלמה גורן",
+    "reason": "הרב גורן נמנה עם מובילי העמדה הרבנית בציונות הדתית במחקר המכון הישראלי לדמוקרטיה.",
+    "source": "https://www.idi.org.il/media/4039/obedience-and-civil-disobedience-in-religious-zionism-book.pdf#page=276",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%9E%D7%94_%D7%92%D7%95%D7%A8%D7%9F"
+  },
+  "Q6833618": {
+    "name": "הרב אברהם יהושע צוקרמן",
+    "reason": "ממייסדי תנועת אל עמי וישיבת הר המור, המתועד כרב בכיר בציונות הדתית.",
+    "source": "https://www.news1.co.il/Archive/001-D-443968-00.html",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%99%D7%94%D7%95%D7%A9%D7%A2_%D7%A6%D7%95%D7%A7%D7%A8%D7%9E%D7%9F"
+  },
   "Q6849301": {
     "name": "הרב שמואל תנחום רובינשטיין",
     "reason": "נבחר לוועדה המרכזת בכינוס רבני הפועל המזרחי.",
@@ -446,15 +598,43 @@
     "reason": "היה ממנהיגי הפועל המזרחי והקים סניף של צעירי המזרחי בצ׳נסטוחוב.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43027761"
   },
+  "Q6870311": {
+    "name": "הרב מרדכי אלישיב קנוהל",
+    "reason": "מראשי ארגון רבני צהר, עמד בראש מיזם הדגל של הארגון.",
+    "source": "https://www.yediot.co.il/articles/0%2C7340%2CL-5235706%2C00.html",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A9%D7%99%D7%91_%D7%A7%D7%A0%D7%95%D7%94%D7%9C"
+  },
+  "Q6956233": {
+    "name": "רבי חיים ישעיהו הדרי",
+    "reason": "ייסד את ישיבת ההסדר של בני עקיבא בכותל ועמד בראשה במשך כשלושים שנה.",
+    "source": "https://www.israelhayom.co.il/opinions/article/15315829",
+    "corroboration": "https://www.inn.co.il/news/371599"
+  },
   "Q6963813": {
     "name": "הרב שמואל זנוויל כהנא",
     "reason": "ריכז את הסתדרות הפועל המזרחי והיה חבר בסיעתה המרכזית, תורה ועבודה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43240932"
   },
+  "Q6982633": {
+    "name": "הרב שמואל בנימין הרלינג",
+    "reason": "שימש קומונר בתנועת בני עקיבא והיה ממייסדי כרם ביבנה; לימד תשע עשרה שנים בכפר הרא״ה.",
+    "source": "https://he.wikipedia.org/wiki/%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F_%D7%94%D7%A8%D7%9C%D7%99%D7%A0%D7%92"
+  },
+  "Q6984453": {
+    "name": "הרב מרדכי שטרנברג",
+    "reason": "ראש ישיבת הר המור מייסודה ומרבני ההנהגה הציבורית של חוג ישיבות הקו.",
+    "source": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%A9%D7%98%D7%A8%D7%A0%D7%91%D7%A8%D7%92"
+  },
   "Q6990955": {
     "name": "בנימין דה-פריס",
     "reason": "כיהן כנשיא המזרחי בהולנד.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43205074"
+  },
+  "Q7006525": {
+    "name": "הרב אלישע וישליצקי",
+    "reason": "הנהיג את בית מדרש מהו״ת ואת מפעל הגרעינים התורניים ומוגדר מראשי הרבנים בציונות הדתית באתר ההנצחה שלו.",
+    "source": "https://haravelisha.co.il/מבכירי-הרבנים-הרב-אלישע-וישליצקי-זצל/",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A9%D7%A2_%D7%95%D7%99%D7%A9%D7%9C%D7%99%D7%A6%D7%A7%D7%99"
   },
   "Q7026768": {
     "name": "הרב כתריאל פישל טכורש",
@@ -470,6 +650,11 @@
     "name": "הרב יצחק סמואל",
     "reason": "הנהיג את המזרחי בנורווגיה וייצג את צעירי המזרחי בקונגרסים הציוניים.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43846182"
+  },
+  "Q7041358": {
+    "name": "הרב אברהם צוקרמן",
+    "reason": "עמד בראש מרכז ישיבות בני עקיבא ובראש ישיבת בני עקיבא כפר הרא״ה.",
+    "source": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A6%D7%95%D7%A7%D7%A8%D7%9E%D7%9F"
   },
   "Q7044402": {
     "name": "הרב יעקב שכטר",
@@ -490,6 +675,12 @@
     "name": "הגאון רבי ישראל אבא ציטרון",
     "reason": "היה ממייסדי המזרחי בארץ וייצג את התנועה בשני קונגרסים ציוניים.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43229073"
+  },
+  "Q7068643": {
+    "name": "הגאון רבי חיים יעקב גולדוויכט",
+    "reason": "ייסד את ישיבת ההסדר הראשונה, ייצג את איגוד ישיבות ההסדר בקבלת פרס ישראל על המפעל, כפי שתועד בידי הישיבה.",
+    "source": "https://www.kby.org/hebrew/rosh-hayeshiva/?id=144",
+    "corroboration": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%99%D7%A2%D7%A7%D7%91_%D7%92%D7%95%D7%9C%D7%93%D7%95%D7%95%D7%99%D7%9B%D7%98"
   },
   "Q72145": {
     "name": "מנואל יואל",
