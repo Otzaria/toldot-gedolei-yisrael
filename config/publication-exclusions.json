@@ -84,6 +84,11 @@
     "reason": "ארגן וניהל את סניף המזרחי בצפת.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42809038"
   },
+  "Q12403958": {
+    "name": "אליעזר אליהו איגל",
+    "reason": "כיהן כדרשן בהיכל היהודי בצ׳רנוביץ, המתועד כבית הכנסת המרכזי של היהדות הרפורמית בעיר. הוא שימש גם כרבה של העיר.",
+    "source": "https://www.jewishgen.org/yizkor/bukowinabook/buk2_027.html"
+  },
   "Q12407187": {
     "name": "הרב זאב יעבץ",
     "reason": "היה ממקימי תנועת המזרחי.",
@@ -236,6 +241,16 @@
     "reason": "כיהן כחבר מרכז המזרחי בליטא.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=37924475"
   },
+  "Q18536153": {
+    "name": "דוד שמואל לוינגר",
+    "reason": "עמד בראש בית המדרש הנאולוגי לרבנים בבודפשט בשנים 1942–1950. הארכיון היהודי ההונגרי מבחין בין כהונתו כרקטור למשרת ההוראה שמילא קודם לכן.",
+    "source": "https://archives.milev.hu/index.php/lowinger-samuel-2;isaar?sf_culture=en"
+  },
+  "Q1947397": {
+    "name": "מרדכי אהרנפרייז",
+    "reason": "כיהן כרבה הראשי של הקהילה הליברלית בשטוקהולם. מחקר של המכון לחקר יהודי גרמניה מתעד כיצד קידם את היהדות הרפורמית בעיר.",
+    "source": "https://keydocuments.net/article/hultman-stockholm-hamburg"
+  },
   "Q1962940": {
     "name": "הרב נחום אליעזר רבינוביץ'",
     "reason": "ייסד עם רבנים נוספים את רשת גיור כהלכה, המגדירה את עצמה במפורש כמוסד ציוני דתי, והנהיג את בית הדין שלה.",
@@ -246,6 +261,11 @@
     "name": "רבי תנחום גרשון ביליצקי",
     "reason": "ייצג את המזרחי בפולין בקונגרס הציוני השלושה עשר.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42461786"
+  },
+  "Q19896520": {
+    "name": "סימון (שמעון) דנקוביץ",
+    "reason": "הקהילה היהודית בקרקוב מתעדת את מינויו בשנת 1868 לרב בית הכנסת הרפורמי טמפל, שבו כיהן גם כדרשן.",
+    "source": "https://gwzkrakow.pl/2023/11/04/szymon-dankowicz-1840-1910/"
   },
   "Q2009979": {
     "name": "הרב דוד כהנא",
@@ -523,6 +543,11 @@
     "name": "הגאון רבי שמואל מוהליבר",
     "reason": "ייסד בתרנ״ג את מרכז רוחני של חובבי ציון, שקדם להקמת תנועת המזרחי.",
     "source": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990032478870205171/NLI"
+  },
+  "Q48863895": {
+    "name": "יעקב שטיינהרדט",
+    "reason": "כיהן כרבה הראשי של קהילת ארד, אשר הצטרפה לזרם הנאולוגי ההונגרי במהלך כהונתו. שמו ותפקידו נרשמו בלקסיקון רבני הקהילות הנאולוגיות.",
+    "source": "https://kisebbsegkutato.tk.hun-ren.hu/uploads/files/olvasoszoba/intezetikiadvanyok/Neolog_es_status_quo_ante_rabbik.pdf#page=42"
   },
   "Q4892929": {
     "name": "הרב יששכר דב ברגמן",
@@ -816,6 +841,11 @@
     "name": "אהרן אדולף ילינק",
     "reason": "כיהן כרב הראשי הליברלי בווינה ופיתח את דרשת בית הכנסת במסגרת זו.",
     "source": "https://judaicstudies.brown.edu/monograph/formation-modern-rabbi-life-and-times-viennese-scholar-and-preacher-adolf-jellinek"
+  },
+  "Q820393": {
+    "name": "נתן פורגס",
+    "reason": "כיהן עד 1917 כרבה הראשי של הקהילה הליברלית בלייפציג. מוזיאון אנו מתעד את כהונתו ומבחין בין הקהילה הליברלית ובין רבנותה האורתודוקסית של העיר.",
+    "source": "https://dbs.anumuseum.org.il/skn/en/c6/e169071/Place/Leipzig"
   },
   "Q83544185": {
     "name": "רבי יהודה ליב אבידע (זלוטניק)",
