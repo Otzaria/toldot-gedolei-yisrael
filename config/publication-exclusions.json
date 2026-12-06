@@ -451,6 +451,11 @@
     "source": "https://www.idi.org.il/media/3435/pp96.pdf#page=89",
     "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%94%D7%A8%D7%9F_%D7%9C%D7%99%D7%9B%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F"
   },
+  "Q2911233": {
+    "name": "הרב מנחם פרומן",
+    "reason": "נמנה עם מייסדי גוש אמונים. בהמשך פעל בדרך עצמאית לקידום הידברות ושלום.",
+    "source": "https://www.timesofisrael.com/rabbi-menachem-froman-a-settlement-head-who-led-peace-efforts-dies-at-68/"
+  },
   "Q2915616": {
     "name": "הרב חיים מאיר דרוקמן",
     "reason": "כיהן כחבר כנסת וכסגן שר מטעם המפד\"ל ושב לשורותיה בשנת 1986.",
@@ -487,6 +492,11 @@
     "reason": "עמד בראש המזרחי בצ'רנוביץ, כיהן בהנהגתה ברומניה וייצג אותה בקונגרסים ציוניים.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=42818242"
   },
+  "Q336766": {
+    "name": "הרב יונתן זקס",
+    "reason": "כיהן כרב הראשי של איחוד הקהילות העבריות בחבר העמים הבריטי ופעל לקידום שיח בין־דתי.",
+    "source": "https://rabbisacks.org/life-of-rabbi-jonathan-sacks/a-jewish-thinker-for-the-contemporary-period/"
+  },
   "Q357304": {
     "name": "הרב עדין אבן-ישראל (שטיינזלץ)",
     "reason": "ייסד את המכון הישראלי לפרסומי תלמוד ואת מפעל ביאור התלמוד הנושא את שמו.",
@@ -502,6 +512,11 @@
     "reason": "כיהן כנשיא הכבוד של המזרחי בארצות הברית.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43398494"
   },
+  "Q3878469": {
+    "name": "הרב נחום לאם",
+    "reason": "כנשיא ישיבה יוניברסיטי ייסד את מפעל ״תורה ומדע״ והנהיגו.",
+    "source": "https://academic.oup.com/mj/article-abstract/41/1/71/6045068"
+  },
   "Q43295359": {
     "name": "רבי אברהם פילוסוף",
     "reason": "כיהן כנשיא הוועידה השנתית של המזרחי בירושלים בשנת 1920.",
@@ -512,6 +527,11 @@
     "reason": "עמד בראש מנהלת הזהות היהודית מיסודה של הבית היהודי והתמודד ברשימת המפלגה לכנסת ה־20.",
     "source": "https://politika.huji.ac.il/sites/default/files/politika/files/29_no.6.pdf#page=21",
     "corroboration": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%99%D7%97%D7%99_%D7%A8%D7%95%D7%A0%D7%A6%D7%A7%D7%99"
+  },
+  "Q4423223": {
+    "name": "דוד הרטמן",
+    "reason": "ייסד בירושלים בשנת 1976 את מכון שלום הרטמן לחקר היהדות ולחינוך יהודי.",
+    "source": "https://www.hartman.org.il/person/david-hartman/"
   },
   "Q4617308": {
     "name": "הרב יואל שוורץ",
@@ -527,6 +547,11 @@
     "name": "רבי משה דב וולנר",
     "reason": "היה מראשי חבר הרבנים שעל ידי הפועל המזרחי.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43681248"
+  },
+  "Q46829899": {
+    "name": "הרב זמרוני זליג ציק",
+    "reason": "עמד בראש האגודה למען הגאולה האמיתית והשלימה וערך את השבועון שיחת הגאולה.",
+    "source": "https://www.hageula.com/authors/3.htm"
   },
   "Q4802691": {
     "name": "רבי אריה שטרן",
@@ -619,6 +644,11 @@
     "name": "יצחק משה אלבוגן",
     "reason": "היה ממנהיגי היהדות הליברלית בגרמניה והשתתף בעריכת סידור התפילה המשותף לקהילותיה.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43723903"
+  },
+  "Q656901": {
+    "name": "הרב אליעזר ברקוביץ",
+    "reason": "פיתח משנה בענייני הלכה ואורתודוקסיה מודרנית, שתועדה במחקרו של אבינועם רוזנק.",
+    "source": "https://ekmair.ukma.edu.ua/bitstream/handle/123456789/15224/Rosenak_Rabbi_Eliezer_Berkovits_Halakhah_and_Modern_Ortodoxy.pdf"
   },
   "Q6576154": {
     "name": "הרב יעקב משה סלומון",
@@ -836,6 +866,11 @@
     "name": "הרב שמחה קראוס",
     "reason": "כיהן כנשיא המזרחי בארצות הברית.",
     "source": "https://he.wikipedia.org/w/index.php?oldid=43899619"
+  },
+  "Q76999": {
+    "name": "הרב שלמה קרליבך",
+    "reason": "המוזיקאי והמנהיג הרוחני שסביבו התגבשה קהילת ״בית אהבה ותפילה״ בסן פרנסיסקו.",
+    "source": "https://magnes.berkeley.edu/collections/archives/house-of-love-and-prayer-miscellany-1968-1977/"
   },
   "Q78889": {
     "name": "אהרן אדולף ילינק",

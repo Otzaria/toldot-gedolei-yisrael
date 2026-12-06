@@ -43,7 +43,10 @@ class PublicationTests(unittest.TestCase):
         }
         entries = build_app_bundle()["entries"]
         published_ids = {entry["id"] for entry in entries}
-        self.assertTrue(reported_ids <= EXCLUSIONS.keys())
+        confirmed_at_review = {
+            "Q3878469", "Q656901", "Q336766", "Q46829899", "Q76999", "Q2911233", "Q4423223",
+        }
+        self.assertTrue((reported_ids | confirmed_at_review) <= EXCLUSIONS.keys())
         self.assertFalse(EXCLUSIONS.keys() & published_ids)
         # Preserve Rashi and separate identities that share a surname with a reported person.
         retained_ids = {
@@ -52,6 +55,10 @@ class PublicationTests(unittest.TestCase):
             "Q5553106",  # הרב גרשון מנדל גרליק
             "Q8052680",  # הגאון רבי ירוחם גורליק
         }
+        # Explicitly retained in the same editorial review, including the two other Carlebachs.
+        retained_ids.update({
+            "Q7499572", "Q125667", "Q8053978", "Q2907489", "Q12403344", "Q6973529", "Q2909366",
+        })
         self.assertTrue(retained_ids <= published_ids)
         refs = {
             person.get("ref")
