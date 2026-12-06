@@ -7,10 +7,9 @@ Wikipedia by Hamichlol) and the affected content regenerated from the raw
 files kept in this repository.
 
 The biographies are published as GitHub releases (one JSON bundle, and a
-zip of one file per entry) and shown on the site on GitHub Pages, which
-loads the latest release. Locally, `dist/biographies.json` is the bundle and
-`site/index.html` is the viewer with the bundle embedded, which opens
-directly in a browser.
+zip of one file per entry) and can be viewed on GitHub Pages when enabled. Locally,
+`dist/biographies.json` is the bundle and `site/index.html` is the viewer
+with the bundle embedded, which opens directly in a browser.
 
 ## Otzaria edition
 
@@ -110,11 +109,13 @@ publishes a release with:
   `LICENSE`, `NOTICE`, `CREDITS.md`
 - `SHA256SUMS`
 
-When the release is done, `.github/workflows/pages.yml` deploys the site:
-`site/template.html` as `index.html`, next to `biographies.json` from the
-latest release. It also runs when the template changes on `main`, and by
-hand. Pages must be set to deploy from GitHub Actions (Settings > Pages >
-Source).
+After a successful release, the Pages workflow assembles `site/template.html`
+and the latest published `biographies.json`, then verifies that Chrome displays
+every card and archives the checked site with the run. Before the first release
+it checks the committed bundle in `dist/`. Changes to the viewer or its CI run
+the same checks on pull requests and on `main`. You can also run them manually.
+Publication requires a release and **GitHub Actions** as the publishing source
+under **Settings → Pages**. Pull requests build, check and archive the viewer.
 
 `.github/workflows/mirror-release.yml` runs every six hours in a fork (for
 example Otzaria/toldot-gedolei-yisrael) and copies the parent's latest

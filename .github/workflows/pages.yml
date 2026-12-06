@@ -1,9 +1,5 @@
-# Deploys the viewer to GitHub Pages: site/template.html as index.html, next to
-# biographies.json from the latest release, which the page loads.
-# Runs after each release, when the template changes on main, or by hand.
-# (A release made with the workflow token does not fire `release` events, and
-# runs started from a tag may not deploy to the github-pages environment, so
-# this follows the Release workflow with `workflow_run`, which runs on main.)
+# Checks the viewer against the latest published data. A workflow_run follows
+# Release on main even when the release was created with the workflow token.
 name: Pages
 
 on:
@@ -12,63 +8,90 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: [site/template.html, .github/workflows/pages.yml]
+    paths: [site/template.html, scripts/check_site.py, .github/workflows/pages.yml]
+  pull_request:
+    paths: [site/template.html, scripts/check_site.py, .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'publication' }}
   cancel-in-progress: false
 
 jobs:
   build:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     outputs:
-      ready: ${{ steps.data.outputs.ready }}
+      deploy: ${{ steps.pages.outputs.deploy }}
     steps:
-      # Nothing to deploy until the first release exists.
-      - id: data
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if gh release view --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "::notice::No release yet; push a v* tag to publish one. The site was not deployed."
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-          fi
-
-      - if: steps.data.outputs.ready == 'true'
-        uses: actions/checkout@v5
+      - uses: actions/checkout@v5
         with:
-          sparse-checkout: site
+          sparse-checkout: |
+            site
+            dist
+            scripts
 
       - name: Assemble the site
-        if: steps.data.outputs.ready == 'true'
+        id: data
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir _site
           cp site/template.html _site/index.html
-          gh release download --repo "$GITHUB_REPOSITORY" --pattern biographies.json --dir _site
+          has_release=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1 --exclude-drafts --exclude-pre-releases --json tagName --jq 'length > 0')
+          case "$has_release" in
+            true) gh release download --repo "$GITHUB_REPOSITORY" --pattern biographies.json --dir _site ;;
+            false)
+              echo "::notice::No published release yet. Checking the viewer with the checked-in bundle."
+              cp dist/biographies.json _site/
+              ;;
+            *) echo "::error::Unexpected release query result '$has_release'"; exit 1 ;;
+          esac
+          echo "has_release=$has_release" >> "$GITHUB_OUTPUT"
 
-      - if: steps.data.outputs.ready == 'true'
+      - name: Check the viewer in Chrome
+        run: python3 scripts/check_site.py _site google-chrome
+
+      - name: Check Pages publishing source
+        id: pages
+        if: github.event_name != 'pull_request' && steps.data.outputs.has_release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          enabled=$(gh api "repos/$GITHUB_REPOSITORY" --jq '.has_pages')
+          case "$enabled" in
+            false) echo "::notice::GitHub Pages is disabled. Skipping publication."; exit 0 ;;
+            true) ;;
+            *) echo "::error::Unexpected has_pages value '$enabled'"; exit 1 ;;
+          esac
+          source=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')
+          case "$source" in
+            workflow) echo "deploy=true" >> "$GITHUB_OUTPUT" ;;
+            legacy) echo "::notice::Pages publishes from a branch. Skipping Actions deployment." ;;
+            *) echo "::error::Unknown Pages publishing source '$source'"; exit 1 ;;
+          esac
+
+      - if: steps.pages.outputs.deploy == 'true'
         uses: actions/configure-pages@v5
 
-      - if: steps.data.outputs.ready == 'true'
+      - name: Archive the checked site
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
   deploy:
     needs: build
-    if: needs.build.outputs.ready == 'true'
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
