@@ -362981,8 +362981,7 @@
       "value": "הרב אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "family": [
@@ -363969,8 +363968,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "works": [
@@ -371585,8 +371583,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": {
@@ -374038,8 +374035,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי משה מרדכי אפשטיין",
@@ -398062,8 +398058,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "works": [
@@ -408432,8 +408427,7 @@
       "value": "רבי צבי יהודה מאמלוק, מחבר \"אביר הרועים\"",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      }
     ],
     "family": [
@@ -444792,8 +444786,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2890060"
+      ]
      },
      {
       "value": {
@@ -449988,8 +449981,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": {
@@ -467028,365 +467020,6 @@
    }
   },
   {
-   "id": "Q330110",
-   "sources": {
-    "wikipedia": {
-     "title": "אברהם יצחק הכהן קוק",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%99%D7%A6%D7%97%D7%A7_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7",
-     "revid": 43861373,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q330110.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q330110",
-     "url": "https://www.wikidata.org/wiki/Q330110",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q330110.json",
-     "credit": "wikidata"
-    },
-    "seder_hadorot_segron": {
-     "rows": [
-      670
-     ],
-     "url": "http://www.toratemetfreeware.com/online/f_01825.html",
-     "raw": "data/raw/seder_hadorot_segron/f_01825.html",
-     "credit": "seder_hadorot_segron"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי אברהם יצחק הכהן קוק",
-     "src": [
-      "wikipedia",
-      "wikidata",
-      "seder_hadorot_segron"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "הראי\"ה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ליטא",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ט\"ז באלול ה'תרכ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1865",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "גריבה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ג' באלול ה'תרצ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1935",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "רבה של יפו והמושבות",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבה האשכנזי של ירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב הראשי האשכנזי הראשון לארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד ישיבת מרכז הרב ועומד בראשה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הנצי\"ב מוולוז'ין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q1861531"
-     },
-     {
-      "value": "רבי ראובן הלוי לוין, רבה של דווינסק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי אליעזר דון יחיא",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "חותנו האדר\"ת",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q5362056"
-     },
-     {
-      "value": "רבי נח חיים אברהם שפירא, רבה של סמרגון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [
-     {
-      "value": "בנו רבי צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "רבי יעקב משה חרל\"פ",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q15303124"
-     },
-     {
-      "value": "רבי דוד כהן (הרב הנזיר)",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2910274"
-     },
-     {
-      "value": "רבי אריה לוין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q4802688"
-     },
-     {
-      "value": "רבי יצחק הוטנר",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2903515"
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "רבי שלמה זלמן הכהן קוק"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q138863124"
-     },
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "רבי אליהו דוד רבינוביץ' תאומים (האדר\"ת)"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q5362056"
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי צבי יהודה הכהן קוק"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": {
-       "relation": "חתנו",
-       "name": "רבי שלום נתן רענן"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6692207"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שבת הארץ",
-       "description": "בדיני שביעית ובביסוס היתר המכירה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "חבש פאר",
-       "description": "על מצוות תפילין, בחלק הלכתי ובחלק מחשבתי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "עץ הדר",
-       "description": "בדין פסול אתרוגים מורכבים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שו\"ת משפט כהן",
-       "description": "מספרי התשובות שלו, שיצאו לאור בידי בנו לאחר פטירתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אורות התשובה",
-       "description": "בירור מהותה של התשובה ודרכיה; יצא לאור בחייו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אורות הקודש",
-       "description": "ליקוט מכתביו במחשבה, שסידר תלמידו הרב הנזיר"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "מגדולי הרבנים בארץ ישראל בדורו, פוסק ומקובל ששלט בכל מכמני התורה, בנגלה ובנסתר. כיהן ברבנות בזיימל ובבויסק, ובשנת ה'תרס\"ד עלה לארץ ישראל ונתמנה לרבה של יפו והמושבות; לאחר מכן נבחר לרבה האשכנזי של ירושלים והיה לרב הראשי האשכנזי הראשון. ייסד בירושלים את ישיבת מרכז הרב, ובסוף ימיו עסק במפעל \"הלכה ברורה\" לסיכום ההלכה היוצאת מסוגיות הש\"ס.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "רבי איסר זלמן מלצר הספידו: \"יחיד הדור בגאונות, יחיד הדור בצדקות, יחיד הדור בחסידות\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "התקופה נקבעה לפי כלל המאגר (נפטר אחרי 1900); המקורות אינם אומרים זאת במפורש.",
-     "המאמר עוסק בהרחבה בהשקפתו הציבורית ובמחלוקות שעוררה דרכו; הושמטו מהכרטיס לפי מדריך הסגנון. כדאי שעין אנושית תבדוק את הניסוח.",
-     "שורת סדר הדורות 670 שימשה רק לאישור השם; בשורה נזכר ספרו בשם \"משפטי כהן\", ולא שימש."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q7212345",
    "sources": {
     "wikipedia": {
@@ -470814,8 +470447,7 @@
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב דוד חנזין",
@@ -481101,8 +480733,7 @@
       "value": "בנו רבי מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "רבי יהודה צדקה",
@@ -481121,8 +480752,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": {
@@ -489377,8 +489007,7 @@
       "value": "הראי\"ה קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי אברהם אהרן בורשטיין",
@@ -507649,8 +507278,7 @@
       "value": "הרב אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי יצחק אייזיק הלוי, בעל \"דורות ראשונים\"",
@@ -512637,8 +512265,7 @@
       "value": "בנו מרדכי ברויאר",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2890060"
+      ]
      }
     ],
     "family": [
@@ -514625,8 +514252,7 @@
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב שאול ישראלי",
@@ -515017,8 +514643,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2910391"
+      ]
      }
     ],
     "works": [
@@ -516281,8 +515906,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      }
     ],
     "works": [],
@@ -522832,8 +522456,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "אביו רבי זבולון חרל\"פ",
@@ -522871,8 +522494,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב ישעיהו משורר",
@@ -526096,8 +525718,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": {
@@ -533036,8 +532657,7 @@
       "value": "הרב מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "הרב יחזקאל עזרא דורי",
@@ -541477,8 +541097,7 @@
       "value": "רבי אברהם אלקנה כהנא שפירא",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2748654"
+      ]
      },
      {
       "value": "רבי שלמה זלמן מן-ההר",
@@ -542969,8 +542588,7 @@
       "value": "הרב מרדכי אליהו (הלכות כתיבת גיטין)",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      }
     ],
     "family": [
@@ -543171,8 +542789,7 @@
       "value": "רבי אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [],
@@ -545760,8 +545377,7 @@
       "value": "רבי מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "רבי יהודה צדקה",
@@ -546926,8 +546542,7 @@
       "value": "הרב אברהם יצחק קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [
@@ -549428,8 +549043,7 @@
       "value": "הראי\"ה קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי איסר זלמן מלצר",
@@ -551828,8 +551442,7 @@
       "value": "רבי אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי יעקב משה חרל\"פ (תלמיד חבר)",
@@ -556064,8 +555677,7 @@
       "value": "הרב אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [],
@@ -558394,8 +558006,7 @@
       "value": "הראי\"ה קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי שאול חיים הלוי הורוויץ, ראש ישיבת מאה שערים",
@@ -563008,8 +562619,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [],
@@ -564129,8 +563739,7 @@
       "value": "הרב מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      }
     ],
     "family": [
@@ -566376,8 +565985,7 @@
       "value": "הרב מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "הרב יהודה צדקה",
@@ -569890,8 +569498,7 @@
       "value": "הרב אלישע וישליצקי",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q7006525"
+      ]
      },
      {
       "value": "הרב יהושע מגנס",
@@ -570288,8 +569895,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "הרב יוסף שלמה כהנמן",
@@ -570346,8 +569952,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": {
@@ -570356,8 +569961,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": {
@@ -570519,8 +570123,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "החפץ חיים",
@@ -570549,8 +570152,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q682957"
+      ]
      },
      {
       "value": "רבי יעקב אריאל",
@@ -570610,8 +570212,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q682957"
+      ]
      }
     ],
     "works": [
@@ -572013,8 +571614,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q1962940"
+      ]
      }
     ],
     "family": [
@@ -573515,8 +573115,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "הרב חיים ברלין",
@@ -575415,8 +575014,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "רבי יעקב אורנשטיין",
@@ -586747,8 +586345,7 @@
       "value": "הרב אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [
@@ -588004,182 +587601,6 @@
     "flags": [
      "המאמר מביא את שמו גם בצורה 'אברהם (אהרן) מנחם'; נבחר 'חכם אברהם מנחם' כשם הרחוב שנקרא על שמו.",
      "התקופה נקבעה לפי כלל המאגר (נפטר אחרי 1900)."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q6694091",
-   "sources": {
-    "wikipedia": {
-     "title": "אברהם סילברט",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A1%D7%99%D7%9C%D7%91%D7%A8%D7%98",
-     "revid": 43778569,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6694091.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6694091",
-     "url": "https://www.wikidata.org/wiki/Q6694091",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6694091.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי אברהם סילברט",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ו בכסלו ה'תרצ\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1933",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ניו יורק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ט בחשוון ה'תשמ\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1980",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "באר שבע",
-      "src": [
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "באר שבע",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת בני עקיבא אהל שלמה בבאר שבע",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ ומנהל התיכון בישיבת בני עקיבא כפר הרא\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת ימית",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש אולפנת בני עקיבא בערד",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי יעקב קמינצקי",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2920204"
-     },
-     {
-      "value": "רבי אברהם קלמנוביץ'",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q4829410"
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "רבי דוד טלנסקי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בניו יורק ולמד בישיבת תורה ודעת אצל רבי יעקב קמינצקי ובישיבת מיר, ושם הוסמך לרבנות מאת רבי אברהם קלמנוביץ'. בשנת תשט\"ז עלה לארץ ישראל ושימש ר\"מ בכפר הרא\"ה. משנת תשכ\"ו עמד בראש הישיבה התיכונית בבאר שבע עד יום פטירתו, והקים את אולפנת בני עקיבא בערד.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "כשנשלח לבאר שבע מצא את הישיבה התיכונית במצב קשה, וקיבל עליו את ראשותה ושיקם אותה מן היסוד.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "דמות מן הציונות הדתית (ראש ישיבת בני עקיבא); שייכות לתחום (scope) נקבעה ברישום, כדאי לבדוק."
     ],
     "written": "2026-10-05"
    }
@@ -590008,8 +589429,7 @@
       "value": "רבי מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "רבי עזרא בצרי",
@@ -593109,291 +592529,6 @@
    }
   },
   {
-   "id": "Q2704231",
-   "sources": {
-    "wikipedia": {
-     "title": "צבי יהודה הכהן קוק",
-     "url": "https://he.wikipedia.org/wiki/%D7%A6%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7",
-     "revid": 43562307,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2704231.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2704231",
-     "url": "https://www.wikidata.org/wiki/Q2704231",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2704231.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב צבי יהודה הכהן קוק",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "הרצי\"ה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ט\"ו בניסן ה'תרנ\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1891",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ז'יימליס שבפלך קובנא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י\"ד באדר ה'תשמ\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1982",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים, לצד אביו",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת מרכז הרב",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "המנהל הרוחני של ישיבת מרכז הרב בימי אביו",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "אביו, הרב אברהם יצחק הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב יעקב משה חרל\"פ (הסמיכו לרבנות)",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q15303124"
-     },
-     {
-      "value": "הרב זרח אפרים אפשטיין",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב שלמה אבינר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב חיים דרוקמן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב דב ליאור",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב זלמן ברוך מלמד",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב יעקב אריאל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב אברהם יצחק הכהן קוק"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q330110"
-     },
-     {
-      "value": {
-       "relation": "סבו (אבי אמו)",
-       "name": "הרב צבי יהודה רבינוביץ' תאומים, שעל שמו נקרא"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6634413"
-     },
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "הרב יהודה לייב הוטנר, דיין בוורשה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "גיסו",
-       "name": "הרב שלום נתן רענן, ר\"מ ומנהל ישיבת מרכז הרב"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6692207"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "לנתיבות ישראל",
-       "description": "אסופת מאמרים, בשני חלקים"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "title": "שיחות הרב צבי יהודה",
-       "description": "שיחותיו על התורה והמועדים, בעריכת תלמידו הרב שלמה אבינר"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "נפש הראי\"ה",
-       "description": "תיאור אישיותו ודרכיו של אביו, ליום השנה לפטירתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "הערות לספרי אביו",
-       "description": "הערות והרחבות הלכתיות בסוף משפט כהן, דעת כהן, שבת הארץ ועוד"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "בנו ותלמידו של הראי\"ה קוק, שעלה עמו לארץ ישראל בנעוריו ועמד לימינו כל ימיו. שנים רבות עמל על סידור כתבי אביו והוצאתם לאור, ובהם \"אורות\", \"אורות התשובה\" וספרי השו\"ת משפט כהן ודעת כהן. משנת ה'תשי\"ב עמד כשלושים שנה בראש ישיבת מרכז הרב, ובהנהגתו גדלה הישיבה ונעשתה מרכז תורה שמשך אליו צעירים רבים. הדגיש את לימוד האמונה כחלק עיקרי מלימוד התורה, והדריך להרבות בלימוד ספר הכוזרי וספרי המהר\"ל.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "לא נהג למסור שיעור כללי בגמרא כשאר ראשי הישיבות, ואמר שתפקידו המיוחד הוא ביסוס האמונה ולימודה.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "המאמר עוסק בהרחבה במשנתו הציבורית והמדינית ובפעילותו בענייני יישוב הארץ, גוש אמונים, מסירת שטחים, יחסו לממשלה ומחלוקות עם חוגים שונים; כל זה הושמט לפי כללי המשלב. ייתכן שנדרש משפט אחד מכבד על מרכזיות ארץ ישראל במשנתו, להכרעת הבודק.",
-     "מתוך תלמידיו הרבים נבחרו חמישה המופיעים גם במאמר וגם בוויקינתונים.",
-     "תאריך הלידה הלועזי: במאמר 22 באפריל, בוויקינתונים 23 באפריל; נרשמה השנה בלבד."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q111363128",
    "sources": {
     "wikipedia": {
@@ -596266,8 +595401,7 @@
       "value": "הרב מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "הרב בן ציון אבא שאול",
@@ -598432,195 +597566,6 @@
    }
   },
   {
-   "id": "Q12409504",
-   "sources": {
-    "wikipedia": {
-     "title": "מרדכי פוגלמן",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%A4%D7%95%D7%92%D7%9C%D7%9E%D7%9F",
-     "revid": 43803414,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q12409504.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q12409504",
-     "url": "https://www.wikidata.org/wiki/Q12409504",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q12409504.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב מרדכי פוגלמן",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "פולין",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "א' בתשרי ה'תרנ\"ט",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1898",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "פרמישלאן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט' באלול ה'תשמ\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1984",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "קריית מוצקין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "רבה של קטוביץ",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבה של קריית מוצקין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "דודו הרב שלום מרדכי שבדרון",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q7500250"
-     },
-     {
-      "value": "הרב דוד מנחם מאניש באב\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב מאיר אריק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2903495"
-     },
-     {
-      "value": "הרב מאיר שפירא",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2915710"
-     }
-    ],
-    "students": [],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "בית מרדכי",
-       "description": "שאלות ותשובות בארבעה חלקי שולחן ערוך ובירורי הלכה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "פרשת מרדכי",
-       "description": "חידושים וביאורים על הש\"ס, נדפסו מעזבונו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בפרמישלאן למשפחה המתייחסת לרמ\"א, לשל\"ה ולב\"ח, למד בישיבות גליציה ונסמך להוראה בידי גדולי הרבנים, ובהם הרב מאיר שפירא. כיהן ברבנות קטוביץ עד פרוץ המלחמה, ולאחר שנמלט לארץ ישראל שימש רבה של קריית מוצקין כארבעים וארבע שנה, וייסד בה מוסדות חינוך דתיים. חיבורו \"בית מרדכי\" זכה לפרס הרב קוק לספרות תורנית.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "הרב מאיר שפירא כתב עליו שבתשובותיו החדות הוא \"קולע אל השערה\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו לימודיו האקדמיים ופעילותו הציבורית-מפלגתית, לפי כללי הסגנון."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q12409632",
    "sources": {
     "wikipedia": {
@@ -599692,8 +598637,7 @@
       "value": "הרב מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "הרב יחייא שניאור",
@@ -601293,8 +600237,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      }
     ],
     "works": [
@@ -607129,8 +606072,7 @@
       "value": "רבי ישעיהו הדרי",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q6956233"
+      ]
      },
      {
       "value": "רבי דוד אברהם",
@@ -607724,8 +606666,7 @@
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב יעקב משה חרל\"פ",
@@ -611056,8 +609997,7 @@
       "value": "רבי מרדכי אליהו, בן אחותו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "רבי שלום כהן, ראש ישיבת פורת יוסף",
@@ -615432,8 +614372,7 @@
       "value": "הרב אברהם יצחק הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [],
@@ -616817,8 +615756,7 @@
       "value": "רבי אברהם אלקנה שפירא",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2748654"
+      ]
      }
     ],
     "students": [],
@@ -618164,8 +617102,7 @@
       "value": "הרב צבי יהודה מלצר",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      }
     ],
     "students": [],
@@ -618621,255 +617558,6 @@
      "אין בפני המקורות תאריכים עבריים; נרשמו השנים הלועזיות בלבד."
     ],
     "written": "2026-10-06"
-   }
-  },
-  {
-   "id": "Q682957",
-   "sources": {
-    "wikipedia": {
-     "title": "שלמה גורן",
-     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%9E%D7%94_%D7%92%D7%95%D7%A8%D7%9F",
-     "revid": 44002621,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q682957.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q682957",
-     "url": "https://www.wikidata.org/wiki/Q682957",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q682957.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב שלמה גורן",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"א בשבט תרע\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1918",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "זמברוב שבפולין",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ד בחשוון תשנ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1994",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "תל אביב",
-      "src": [
-       "wikipedia"
-      ],
-      "alt": [
-       {
-        "value": "ירושלים",
-        "src": [
-         "wikidata"
-        ]
-       }
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "הרב הראשי לישראל (תשל\"ג-תשמ\"ג)",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב הראשי של תל אביב-יפו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב הצבאי הראשי",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ראש ישיבת האידרא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הראי\"ה קוק",
-      "src": [
-       "wikidata"
-      ],
-      "ref": "Q330110"
-     },
-     {
-      "value": "רבי איסר זלמן מלצר",
-      "src": [
-       "wikidata"
-      ],
-      "ref": "Q2393836"
-     },
-     {
-      "value": "הרב דוד כהן (הרב הנזיר)",
-      "src": [
-       "wikidata"
-      ],
-      "ref": "Q2910274"
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "הרב דוד כהן (הרב הנזיר)"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2910274"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "נזר הקודש",
-       "description": "חידושים על הרמב\"ם הלכות פסולי המוקדשין"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שערי טהרה",
-       "description": "ליקוט סוגיות הבבלי והירושלמי למסכת מקוואות כמין תלמוד עליה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "משיב מלחמה",
-       "description": "שאלות ותשובות בהלכות צבא ומלחמה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תורת המועדים",
-       "description": "מאמרים על מועדי ישראל לאור ההלכה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תרומת הגורן",
-       "description": "שאלות ותשובות על אורח חיים ויורה דעה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "הירושלמי המפורש",
-       "description": "פירוש לתלמוד הירושלמי מסכת ברכות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בזמברוב שבפולין ועלה עם משפחתו לארץ ישראל בילדותו. למד בתלמוד תורה עץ חיים בירושלים, שם נודע כעילוי, ובגיל שתים עשרה נתקבל לישיבת חברון. כיהן כרב הצבאי הראשי, כרבה של תל אביב-יפו וכרב הראשי לישראל. פוסק ומחבר ספרים רבים בהלכה ובתלמוד, ובפרט בהלכות צבא ומדינה, וזכה בפרס ישראל לספרות תורנית.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "בגיל שבע עשרה כבר הוסמך לרבנות והוציא לאור את ספרו הראשון \"נזר הקודש\" על הרמב\"ם.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "שנת הלידה: בוויקינתונים כמה ערכים (1917, 1918); נבחר 1918 כמו במאמר.",
-     "מקום הפטירה: במאמר תל אביב, בוויקינתונים ירושלים. גם תאריך הפטירה הלועזי בוויקינתונים (7 באוקטובר) שונה מהמאמר (29 באוקטובר).",
-     "הרבותיו לפי ויקינתונים בלבד; המאמר מזכיר את לימודו בישיבת חברון.",
-     "לא נקראו פרקי השירות הצבאי, ההגות המדינית והפרשות השנויות במחלוקת; הושמטו פרטי ילדיו (שאינם רבנים)."
-    ],
-    "written": "2026-10-05"
    }
   },
   {
@@ -620928,8 +619616,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב אלימלך בר שאול",
@@ -621448,204 +620135,6 @@
      "הושמטו עניינים פוליטיים ופעילות ציבורית שבמאמר, וכן פרטים על הוריו."
     ],
     "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q7068643",
-   "sources": {
-    "wikipedia": {
-     "title": "חיים יעקב גולדוויכט",
-     "url": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%99%D7%A2%D7%A7%D7%91_%D7%92%D7%95%D7%9C%D7%93%D7%95%D7%95%D7%99%D7%9B%D7%98",
-     "revid": 43646985,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q7068643.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q7068643",
-     "url": "https://www.wikidata.org/wiki/Q7068643",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q7068643.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הגאון רבי חיים יעקב גולדוויכט",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ד' באלול ה'תרפ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1925",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ז' באדר א' ה'תשנ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1995",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מייסד ישיבת כרם ביבנה וראש הישיבה הראשון שלה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי איסר זלמן מלצר",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2393836"
-     },
-     {
-      "value": "הגרי\"ז סולובייצ'יק מבריסק",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי אייזיק שר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "החזון איש",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q543442"
-     }
-    ],
-    "students": [
-     {
-      "value": "רבי שלמה גמרא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "רבי ישראל אלעזר גולדוויכט"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "חתנו",
-       "name": "רבי משה שמעון מיירניק, ראש כולל \"תפארת שרגא\""
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "אסופת מערכות",
-       "description": "שיחותיו על התורה, המועדים, פרקי אבות וההגדה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בירושלים ונחשב בילדותו לאחד מעילויי העיר. למד בישיבת עץ חיים אצל רבי איסר זלמן מלצר ונקשר להגרי\"ז מבריסק, ואחר כך למד בישיבת סלבודקה בבני ברק ונעשה קרוב לחזון איש. בשנת ה'תשי\"ד ייסד את ישיבת כרם ביבנה ועמד בראשה ארבעים שנה, עד שפרש מחמת חוליו. שיחותיו נדפסו בסדרת \"אסופת מערכות\".",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "כשנתבקש לעמוד בראש הישיבה נטל עצה מן החזון איש, ורק לאחר שהחזון איש נתן הסכמתו קיבל עליו את התפקיד.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו פרק 'השקפת עולמו' ופרטי המחלוקת סביב ייסוד הישיבה; לא צוין בכרטיס שזו ישיבת הסדר ולא פרס ישראל.",
-     "מקום הקבורה (הר המנוחות) מוויקינתונים בלבד.",
-     "תאריך הפטירה הלועזי: במאמר 6 בפברואר 1995, בוויקינתונים 7 בפברואר; הוזכרה השנה בלבד."
-    ],
-    "written": "2026-10-06"
    }
   },
   {
@@ -624164,225 +622653,6 @@
    }
   },
   {
-   "id": "Q2910391",
-   "sources": {
-    "wikipedia": {
-     "title": "משה צבי נריה",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%A6%D7%91%D7%99_%D7%A0%D7%A8%D7%99%D7%94",
-     "revid": 43721738,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2910391.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2910391",
-     "url": "https://www.wikidata.org/wiki/Q2910391",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2910391.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי משה צבי נריה",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"א בשבט ה'תרע\"ג",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1913",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "לודז'",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י\"ט בכסלו ה'תשנ\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1995",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "כפר הרא\"ה",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מייסד ישיבת בני עקיבא כפר הרא\"ה וראשה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש מרכז ישיבות בני עקיבא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "מרן הראי\"ה קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q330110"
-     },
-     {
-      "value": "רבי יעקב משה חרל\"פ",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q15303124"
-     }
-    ],
-    "students": [
-     {
-      "value": "רבי חיים דרוקמן",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי יעקב אריאל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "בנו רבי נחום נריה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "רבי פתחיה מנקין"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q7011154"
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי אברהם יצחק נריה, ראש ישיבת תקוות יעקב"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי נחום נריה, ראש מוסדות תורה מציון"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "ספרים על הראי\"ה קוק",
-       "description": "תולדות רבו, סיפורים ודברי הגות מפיו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "נוסח התפילה ליום העצמאות",
-       "description": "טיוטת הנוסח המיוחד, שעליו מבוסס הסידור גואל ישראל"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבה ומחנך, ממנהיגי הציבור הדתי לאומי. למד בצעירותו במינסק ובשקלוב, ולאחר עלייתו לארץ ישראל דבק בראי\"ה קוק, ברב חרל\"פ ובבנו של הראי\"ה, ולמד בישיבת מרכז הרב. בשנת ה'ת\"ש ייסד את ישיבת בני עקיבא בכפר הרא\"ה, הראשונה מסוגה, ובעקבותיה קמו ישיבות ואולפנות רבות ברחבי הארץ, שבראשן עמד. כתב ספרים רבים על הראי\"ה קוק ודרכו.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "לפני פטירתו ביקש מקרוביו: \"קר לי! תחממו אותי בדברי תורה!\", קרא \"שמע ישראל\" בקול גדול וסיים במילים \"נתקדש כולנו\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו פעילותו הפוליטית (חבר הכנסת, מפלגות, ארגונים) ופעילותו בתנועת הנוער, לפי הנחיות הסגנון.",
-     "מקום הפטירה הושאר ריק: בוויקינתונים 'ישראל' בלבד.",
-     "רשימות 'מתלמידיו' ו'מספריו' במאמר ריקות בבריף; היצירות נלקחו מגוף המאמר."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q446653",
    "sources": {
     "wikipedia": {
@@ -625211,8 +623481,7 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "מר שושני",
@@ -625245,8 +623514,7 @@
       "value": "הרב יהושע צוקרמן",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q6833618"
+      ]
      },
      {
       "value": "הרב אליקים שמשוביץ",
@@ -628345,8 +626613,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      }
     ],
     "works": [
@@ -629216,215 +627483,6 @@
      "דמות המשלבת אדמו\"רות וקתדרה אקדמית; הצד האקדמי הובא בקצרה, לשיקול הבודק.",
      "מקומות הלידה והפטירה מוויקינתונים בלבד.",
      "ספרו על הראב\"ד (באנגלית, Rabad of Posquieres) הושמט מרשימת החיבורים משום שאין לו שם עברי."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q12408391",
-   "sources": {
-    "wikipedia": {
-     "title": "ישראל הס",
-     "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%A1",
-     "revid": 43944618,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q12408391.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q12408391",
-     "url": "https://www.wikidata.org/wiki/Q12408391",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q12408391.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי ישראל הס",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ג בניסן ה'תרצ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1935",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "קריית מוצקין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ה באלול ה'תשנ\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1997",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "הר המנוחות",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מייסד ישיבת בני עקיבא ברעננה וראשה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רב הקמפוס באוניברסיטת בר אילן",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ במכון מאיר",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "המקובל רבי מרדכי עטיה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי יאיר הס"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "אמונות",
-       "description": "מאמרים במחשבת ישראל, בשני כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "דרך אמונה",
-       "description": "על ספר הכוזרי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "דרך העבודה",
-       "description": "בענייני עבודת ה'"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "בפקודה אלוקית",
-       "description": "דברי חכמי ישראל בטעמי המצוות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "יום יום חג",
-       "description": "על חגי ישראל ומועדיו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אל סף הפנימיות",
-       "description": "הקדמות וביאור מושגים בחכמת הקבלה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רב ומרביץ תורה בארץ ישראל, שלמד במדרשיית נועם, בישיבת הדרום ובישיבת מרכז הרב, והרבה לעסוק בתורת חסידות חב\"ד. ייסד את ישיבת בני עקיבא ברעננה ועמד בראשה חמש עשרה שנה, ואחר כך שימש רב הקמפוס בבר אילן ומרצה במכללת אורות. חיבר ספרים רבים בענייני אמונה ומחשבה, ונודע בשיעוריו ובהרצאותיו ברחבי הארץ.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "מקום הקבורה (הר המנוחות) מוויקינתונים בלבד.",
-     "הושמטו פרטי כהונתו כסגן ראש העירייה ודברים שנויים במחלוקת שיוחסו לו במאמר."
     ],
     "written": "2026-10-05"
    }
@@ -631651,8 +629709,7 @@
       "value": "הרב נחום אליעזר רבינוביץ'",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q1962940"
+      ]
      },
      {
       "value": "הרב לוי ביסטריצקי",
@@ -633127,8 +631184,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [],
@@ -633720,8 +631776,7 @@
       "value": "הראי\"ה קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      }
     ],
     "students": [
@@ -634567,165 +632622,6 @@
     "flags": [
      "התקופה נקבעה לפי כלל הרישום (נפטר אחרי 1900); המקורות אינם אומרים זאת במפורש.",
      "הכינוי הגרש\"ז ברוידא נלקח משם ספר שיעוריו במאמר."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q6982633",
-   "sources": {
-    "wikipedia": {
-     "title": "בנימין הרלינג",
-     "url": "https://he.wikipedia.org/wiki/%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F_%D7%94%D7%A8%D7%9C%D7%99%D7%A0%D7%92",
-     "revid": 43968884,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6982633.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6982633",
-     "url": "https://www.wikidata.org/wiki/Q6982633",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6982633.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב שמואל בנימין הרלינג",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "בנימין הצדיק",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ד באדר ה'תרצ\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1936",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "איצקן שבבוקובינה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ' בתשרי ה'תשס\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2000",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "הר עיבל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "ר\"מ ומחנך בישיבת בני עקיבא כפר הרא\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש בית המדרש הגבוה באלון מורה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "חתנו",
-       "name": "הרב מנחם בורשטין"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רב ומחנך, מבני הדור הראשון של תלמידי הרב צבי יהודה הכהן קוק בישיבת מרכז הרב, שם הוסמך להוראה. שימש תשע עשרה שנה רב ומחנך בישיבת בני עקיבא בכפר הרא\"ה, ותשע עשרה שנה עמד בראש בית המדרש הגבוה באלון מורה. בעודו בחור זכה בפרס על חידושי תורה בכתב. נהרג בהר עיבל בחול המועד סוכות תשס\"א.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "בשל הנהגותיו המיוחדות בעבודת ה' כינוהו \"בנימין הצדיק\", וסיפורים עליו קובצו בספר הזיכרון \"איש ימינך\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "פרטי השירות הצבאי, נסיבות מותו ופעילות ציבורית הושמטו במכוון; 'בחול המועד סוכות' נגזר מהתאריך כ' בתשרי.",
-     "פסקאות הערך שאחרי תיאור דמותו לא נקראו (נושאים רגישים)."
     ],
     "written": "2026-10-05"
    }
@@ -637008,8 +634904,7 @@
       "value": "הרב אהרן ליכטנשטיין",
       "src": [
        "wikidata"
-      ],
-      "ref": "Q2910768"
+      ]
      },
      {
       "value": "הרב דוד אפלבום",
@@ -643506,8 +641401,7 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב צבי טאו",
@@ -644795,8 +642689,7 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב דוד כהן (הרב הנזיר)",
@@ -644809,8 +642702,7 @@
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב יעקב כלאב",
@@ -645309,197 +643201,6 @@
     "flags": [
      "האזור 'צפון אפריקה' הוא הכללה עריכתית (ג'רבה ותוניס).",
      "מקום הפטירה 'ירושלים' מוויקינתונים; המאמר מזכיר רק את בית החולים שערי צדק."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q24837608",
-   "sources": {
-    "wikipedia": {
-     "title": "שלמה בורשטין",
-     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9C%D7%9E%D7%94_%D7%91%D7%95%D7%A8%D7%A9%D7%98%D7%99%D7%9F",
-     "revid": 42563924,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q24837608.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q24837608",
-     "url": "https://www.wikidata.org/wiki/Q24837608",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q24837608.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב שלמה בורשטין",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "אורוגוואי",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י\"ט בטבת ה'תרע\"ה",
-      "src": [
-       "wikipedia"
-      ],
-      "alt": [
-       {
-        "value": "ה'תרע\"ד",
-        "src": [
-         "wikipedia"
-        ]
-       }
-      ]
-     },
-     "gregorian": {
-      "value": "1914",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ביאליסטוק שבפולין",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ' בסיוון ה'תשס\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2004",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "בית העלמין הישן בחדרה",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש \"ישיבת הרב קוק\" במונטווידאו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רב בית הכנסת \"דליטא\" במונטווידאו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד ישיבת בני עקיבא \"בית שמואל\" בחדרה וראשה הראשון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי יחזקאל לוינשטיין",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q8051042"
-     },
-     {
-      "value": "רבי ירוחם ליבוביץ",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q8052682"
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "הרב מנחם בורשטין, ראש מכון פוע\"ה"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שלמי יחזקאל",
-       "description": "מאמרי המשגיח רבי יחזקאל לוינשטיין שסיכם"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "פירוש למשנה ביידיש",
-       "description": "קונטרסי ביאור למשנה בלשון יידיש"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבה ומרביץ תורה. למד בישיבות לומז'ה וברנוביץ' ואחר כך בישיבת מיר, שם היה מתלמידיו המובהקים של המשגיח רבי יחזקאל לוינשטיין, והוסמך להוראה בגיל עשרים. בשנות המלחמה גלה עם ישיבת מיר ליפן ולשנגחאי. אחר כך ייסד במונטווידאו שבאורוגוואי את \"ישיבת הרב קוק\" ועמד בראשה, ובשנת תשכ\"א עלה לארץ ישראל, הרביץ תורה בישיבות וייסד את ישיבת \"בית שמואל\" בחדרה.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "שנת הלידה: בגוף המאמר י\"ט בטבת תרע\"ה, בתיבת המידע תרע\"ד; שניהם עם 1914 - נבחר נוסח גוף המאמר."
     ],
     "written": "2026-10-05"
    }
@@ -653243,327 +650944,6 @@
    }
   },
   {
-   "id": "Q2748654",
-   "sources": {
-    "wikipedia": {
-     "title": "אברהם אלקנה כהנא שפירא",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%90%D7%9C%D7%A7%D7%A0%D7%94_%D7%9B%D7%94%D7%A0%D7%90_%D7%A9%D7%A4%D7%99%D7%A8%D7%90",
-     "revid": 43685314,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2748654.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2748654",
-     "url": "https://www.wikidata.org/wiki/Q2748654",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2748654.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הגאון רבי אברהם אלקנה כהנא שפירא",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "רב אברום",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י\"ד באייר ה'תרע\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1911",
-      "src": [
-       "wikipedia"
-      ],
-      "alt": [
-       {
-        "value": "1910",
-        "src": [
-         "wikidata"
-        ]
-       }
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט\"ו בתשרי ה'תשס\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2007",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת מרכז הרב",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב הראשי לישראל, ה'תשמ\"ג-ה'תשנ\"ג",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "אב בית דין בבית הדין הרבני בירושלים ובבית הדין הרבני הגדול",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד מכון הרצי\"ה ונשיאו",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב משה מרדכי אפשטיין",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6916131"
-     },
-     {
-      "value": "הרב יחזקאל סרנא",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q8051044"
-     },
-     {
-      "value": "הרב צבי פסח פרנק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q244525"
-     },
-     {
-      "value": "הרב יעקב משה חרל\"פ",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q15303124"
-     },
-     {
-      "value": "הראי\"ה קוק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q330110"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב יעקב אריאל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב חיים שטיינר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב משה דימנטמן",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q27020210"
-     },
-     {
-      "value": "הרב זלמן ברוך מלמד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב בנימין רקובר",
-      "src": [
-       "wikidata"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב שלמה זלמן כהנא שפירא"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "הרב יעקב אלעזר כהנא שפירא, שירש את מקומו בראשות הישיבה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "אחיו",
-       "name": "הרב שמואל כהנא שפירא, אב בית דין בירושלים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "גיסו",
-       "name": "הרב שלום נתן רענן, מנהל ישיבת מרכז הרב"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6692207"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שיעורי מרן הגר\"א שפירא",
-       "description": "שיעוריו הכלליים בגמרא בישיבת מרכז הרב, בשישה כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שו\"ת מנחת אברהם",
-       "description": "תשובותיו, פסקיו ומאמריו בהלכה, בארבעה כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "מעמק אברהם",
-       "description": "מבחר משיעוריו בגמרא"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "מורשה",
-       "description": "שיחות ומאמרים בענייני תורה, חינוך ומועדים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "דרכי הקניינים",
-       "description": "חיבורו הראשון, בגדרי הקניינים, שנדפס בהיותו כבן שתים עשרה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "יליד ירושלים, ממשפחת כהנים מיוחסת. למד בתלמוד תורה עץ חיים, בישיבת תפארת צבי ובישיבת חברון, ונודע כעילוי; גדולי הדור החשיבוהו, והחזון איש כתב עליו שכל מגמתו לגלות אמת התורה. משנת תש\"ה הרביץ תורה בישיבת מרכז הרב למעלה משישים שנה, מסר בה את השיעור הכללי ועמד בראשה אחר הרצי\"ה. כיהן כדיין ואב בית דין, ועשר שנים שימש כרב הראשי לישראל, ובימיו הועמדו מערכת הכשרות ומבחני הרבנות על תיקונם.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "בבדיחותא היה אומר שעיקר תורתו קנה על הסולם באוצר הספרים של ישיבת חברון: כשעלה ליטול ספר אחד, נמשך לעיין בספר שלצדו, וכך מספר לספר.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "שנת הלידה הלועזית: במאמר 1911 (י\"ד באייר ה'תרע\"א), בוויקינתונים 1910; נבחר נוסח המאמר.",
-     "הושמטו פעילותו הציבורית והמדינית (המאבק בפינוי סיני, בהסכמי אוסלו ובתוכנית ההתנתקות, איחוד הרבנים למען ארץ ישראל) ופיצול הישיבה, לפי כללי המשלב.",
-     "רוב התלמידים מתיבת המידע של המאמר; הרב בנימין רקובר מוויקינתונים (במאמר הוא עורך שיעוריו)."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q5360767",
    "sources": {
     "wikipedia": {
@@ -654208,466 +651588,6 @@
     "status": "draft",
     "flags": [
      "פעילותו הציבורית-מפלגתית (מזכ\"ל פועלי אגודת ישראל, עוזר שר) הושמטה לפי כללי הסגנון."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q2890060",
-   "sources": {
-    "wikipedia": {
-     "title": "מרדכי ברויאר",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%91%D7%A8%D7%95%D7%99%D7%90%D7%A8",
-     "revid": 44010425,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2890060.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2890060",
-     "url": "https://www.wikidata.org/wiki/Q2890060",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2890060.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב מרדכי ברויאר",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "ז\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "אשכנז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ו' באייר ה'תרפ\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1921",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "קרלסרוהה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ו' באדר ה'תשס\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2007",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מלמד בישיבת הדרום ברחובות",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מוסר שיעורי תנ\"ך בישיבת הר עציון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מחברי מערכת פירוש \"דעת מקרא\"",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב שמשון ברויאר"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "relation": "אבי סבתו",
-       "name": "רבי שמשון רפאל הירש"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q76985"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "נוסח התנ\"ך על פי כתר ארם צובא",
-       "description": "מהדורת המקרא המדויקת, שנדפסה ב\"דעת מקרא\" ובפני עצמה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "כתר ארם צובה והנוסח המקובל של המקרא",
-       "description": "עיון בנוסח המסורה של הכתר ושל כתבי היד"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "טעמי המקרא",
-       "description": "על טעמי המקרא בכ\"א ספרים ובספרי אמ\"ת"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "פירוש רש\"ר הירש על התורה",
-       "description": "תרגום מגרמנית לעברית של פירוש אבי סבתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נינו של רבי שמשון רפאל הירש, שעלה לארץ ישראל בנעוריו ולמד בישיבות קול תורה וחברון. הרביץ תורה שנים רבות בישיבת הדרום ובישיבת הר עציון. עיקר מפעלו בהגהת נוסח המקרא: מתוך השוואת כתבי יד והערות המסורה קבע נוסח מדויק של התנ\"ך, ומצא שהוא תואם כמעט לגמרי את כתר ארם צובא ואת הנוסח המקובל בקהילות ישראל. זכה בפרס ישראל לספרות תורנית.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "מצא שהנוסח המקובל בקהילות ישראל, כפי שקבעוהו הרמ\"ה, בעל אור תורה ובעל מנחת שי, מתאים כמעט לחלוטין לנוסח כתר ארם צובא.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "רוב המאמר עוסק ב'שיטת הבחינות' שלו, המבוססת על ביקורת המקרא; הושמטה לחלוטין לפי כללי הסגנון. כדאי שבודק אנושי יחליט אם הדמות מתאימה לפרויקט.",
-     "התואר 'הרב' ותואר 'ז\"ל' נבחרו עריכתית.",
-     "מקום הפטירה והקבורה מוויקינתונים בלבד.",
-     "הושמטו השקפותיו המדיניות."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q16130557",
-   "sources": {
-    "wikipedia": {
-     "title": "שמעון גרשון רוזנברג",
-     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%9E%D7%A2%D7%95%D7%9F_%D7%92%D7%A8%D7%A9%D7%95%D7%9F_%D7%A8%D7%95%D7%96%D7%A0%D7%91%D7%A8%D7%92",
-     "revid": 43849798,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q16130557.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q16130557",
-     "url": "https://www.wikidata.org/wiki/Q16130557",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q16130557.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב שמעון גרשון רוזנברג",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "הרב שג\"ר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"א בחשוון ה'תש\"י",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1949",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ה בסיון ה'תשס\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2007",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת שיח יצחק",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת הכותל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממקימי ישיבת מקור חיים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב שלמה פישר",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q115859211"
-     },
-     {
-      "value": "הרב חיים יעקב גולדויכט",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q7068643"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב דוב זינגר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב בני קלמנזון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב יהודה ברנדס",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב נעם סמט",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב אלחנן ניר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "בתורתו יהגה",
-       "description": "על לימוד הגמרא כעבודת ה' ועל דרך הלימוד"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "לזמן הזה",
-       "description": "סדרת דרשות למועדי השנה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שיעורים בגמרא",
-       "description": "שיעוריו במסכתות ברכות, יומא, סוכה, ראש השנה ובענייני שמיטה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "נמתיק סוד",
-       "description": "שיעורים על ליקוטי מוהר\"ן ועל ספר התניא"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שובי נפשי",
-       "description": "פרקי עיון בדרכי התשובה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבה בירושלים, שלמד בישיבת מרכז הרב ובכולל ישיבת הכותל, ושימש בה ר\"מ שנים רבות. בשנת תשנ\"ו הקים את ישיבת שיח יצחק ועמד בראשה עד פטירתו. שאב הרבה מתורת החסידות, הדגיש את לימוד הגמרא כדרך לכרות ברית עם הקב\"ה, ומשיעוריו ודרשותיו נדפסו כעשרים ספרים לאחר פטירתו.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "הכינוי שג\"ר דבק בו כשחבר לספסל הלימודים ראה את ראשי התיבות של שמו על נרתיק הטלית שלו.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "התקופה נקבעה לפי כלל הרישום (נפטר אחרי 1900); המקורות אינם אומרים זאת במפורש.",
-     "מקום הפטירה (ירושלים) מוויקינתונים בלבד; לפי המאמר עבר בסוף ימיו לגבעת ישעיהו.",
-     "הושמטו הגותו בענייני פוסט-מודרניות, המחלוקת עליה ועמדותיו הציבוריות-מדיניות; ייתכן שהעורך ירצה לבדוק את התאמת הדמות להיקף הפרויקט.",
-     "רבותיו נלקחו מתיבת המידע של המאמר."
     ],
     "written": "2026-10-05"
    }
@@ -655359,8 +652279,7 @@
       "value": "הראי\"ה קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q330110"
+      ]
      },
      {
       "value": "הרב הנזיר",
@@ -661989,334 +658908,6 @@
    }
   },
   {
-   "id": "Q248943",
-   "sources": {
-    "wikipedia": {
-     "title": "מרדכי אליהו",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%90%D7%9C%D7%99%D7%94%D7%95",
-     "revid": 43841851,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q248943.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q248943",
-     "url": "https://www.wikidata.org/wiki/Q248943",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q248943.json",
-     "credit": "wikidata"
-    },
-    "seder_hadorot_segron": {
-     "rows": [
-      748,
-      681,
-      726
-     ],
-     "url": "http://www.toratemetfreeware.com/online/f_01825.html",
-     "raw": "data/raw/seder_hadorot_segron/f_01825.html",
-     "credit": "seder_hadorot_segron"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הגאון רבי מרדכי אליהו",
-     "src": [
-      "wikipedia",
-      "wikidata",
-      "seder_hadorot_segron"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"א באדר א' ה'תרפ\"ט",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1929",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "העיר העתיקה בירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ה בסיוון ה'תש\"ע",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2010",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות בירושלים, באוהל החיד\"א",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "roles": [
-     {
-      "value": "הראשון לציון והרב הראשי לישראל (ה'תשמ\"ג-ה'תשנ\"ג)",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "דיין בבית הדין הרבני הגדול",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "דיין בבתי הדין הרבניים בבאר שבע ובירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "נשיא כולל \"דרכי הוראה\" לרבנים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי עזרא עטיה",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q385416"
-     },
-     {
-      "value": "רבי יהודה צדקה",
-      "src": [
-       "seder_hadorot_segron"
-      ],
-      "ref": "Q8051309"
-     },
-     {
-      "value": "רבי מרדכי שרעבי",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6909679"
-     },
-     {
-      "value": "רבי עובדיה הדאיה",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q3959357"
-     },
-     {
-      "value": "רבי יצחק נסים",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q8053925"
-     }
-    ],
-    "students": [
-     {
-      "value": "רבי מרדכי נגארי",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי שבתי סבתו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי ישראל אביחי",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי מנחם בורשטין",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי שמואל זעפרני",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6695203"
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "רבי סלמאן אליהו"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata",
-       "seder_hadorot_segron"
-      ],
-      "ref": "Q6815144"
-     },
-     {
-      "value": {
-       "relation": "דודו, אחי אמו",
-       "name": "רבי יהודה צדקה"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q8051309"
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "הרב שמואל אליהו, רב העיר צפת"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "הרב יוסף אליהו, ראש כולל דרכי הוראה"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שו\"ת מאמר מרדכי",
-       "description": "תשובות ארוכות על ארבעת חלקי השולחן ערוך, שבת ושמיטה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "מאמר מרדכי",
-       "description": "פסקי הלכה והנהגות לימות החול, לשבת ולמועדים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "דרכי טהרה",
-       "description": "הלכות טהרת המשפחה וצניעות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שו\"ת הרב הראשי",
-       "description": "תשובות קצרות מימי כהונתו כרב הראשי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "דרכי הלכה",
-       "description": "הערות על קיצור שולחן ערוך לפי מנהג הספרדים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "סידור קול אליהו",
-       "description": "סידור תפילה בצירוף הלכות לפי פסקיו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "פוסק, דיין ומקובל, מגדולי חכמי הספרדים בדורו. נולד בעיר העתיקה בירושלים לרבי סלמאן אליהו, והתייתם מאביו בילדותו. כיהן כדיין בבתי הדין הרבניים ובבית הדין הרבני הגדול, ובשנים ה'תשמ\"ג-ה'תשנ\"ג שימש הראשון לציון והרב הראשי לישראל. בפסיקתו שילב את דברי הזוהר, האר\"י והרש\"ש, בדרכם של הבן איש חי והכף החיים. הרביץ תורה ברבים, העמיד תלמידים ורבנים הרבה, וחיבר ספרי הלכה ושו\"ת, ובראשם \"מאמר מרדכי\".",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "בבית הוריו העניים לא היו ספרים רבים, ובצעירותו קיבל מפתח להיכל ישיבת פורת יוסף ולמד שם מדי ערב.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "רבי יהודה צדקה כרבו מופיע רק בסדר הדורות (שורה 726); המאמר מזכירו כאחי אמו."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q7055167",
    "sources": {
     "wikipedia": {
@@ -663514,255 +660105,6 @@
    "review": {
     "status": "draft",
     "flags": [],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q1686577",
-   "sources": {
-    "wikipedia": {
-     "title": "יהודה עמיטל",
-     "url": "https://he.wikipedia.org/wiki/%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%A2%D7%9E%D7%99%D7%98%D7%9C",
-     "revid": 43882576,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q1686577.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q1686577",
-     "url": "https://www.wikidata.org/wiki/Q1686577",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q1686577.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב יהודה עמיטל",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "רומניה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ג' בחשוון ה'תרפ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1924",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "גרוסוורדיין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ז בתמוז ה'תש\"ע",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2010",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת הר עציון ומייסדה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת הדרום ברחובות",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי איסר זלמן מלצר, שסמכו לרבנות",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2393836"
-     },
-     {
-      "value": "רבי יעקב משה חרל\"פ",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q15303124"
-     },
-     {
-      "value": "הרב חיים יהודה לוי, ראש הישיבה בגרוסוורדיין",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב בער ברקוביץ",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב יעקב מדן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב צבי ישראל טאו",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "רבי צבי יהודה מלצר, ראש ישיבת קלצק"
-      },
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2704231"
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "והארץ נתן לבני אדם",
-       "description": "ספר מחשבה על פי שיחותיו בישיבה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "רסיסי טל",
-       "description": "חידושים ובירורים בהלכה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "המעלות ממעמקים",
-       "description": "שיחות שנאמרו בזמן מלחמת יום הכיפורים ואחריה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "עת רצון",
-       "description": "שיחות לימים הנוראים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "קול יהודה",
-       "description": "שיחות על פרשות השבוע"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש הישיבה המייסד של ישיבת הר עציון. נולד בגרוסוורדיין ולמד שם בישיבה, ולאחר שניצל ממחנה עבודה בימי השואה עלה לארץ ישראל בשנת ה'תש\"ה. למד בישיבת חברון ובישיבת קלצק, ונסמך לרבנות על ידי רבי איסר זלמן מלצר. היה ר\"מ בישיבת הדרום, ושם הגה את רעיון ישיבות ההסדר. לאחר מלחמת ששת הימים נקרא לעמוד בראש ישיבת הר עציון, ועמד בראשותה יחד עם הרב אהרן ליכטנשטיין, עד שפרש בשנת ה'תשס\"ח.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "את מעשה אדמו\"ר הזקן, שירד מחדרו להרגיע את נכדו התינוק שבכה בעוד בנו השקוע בלימודו לא שמע, ראה כיסוד הישיבה: לימוד התורה אינו פוטר מלשמוע את צרכי הזולת.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו פעילותו הפוליטית (מפלגת מימד, כהונתו כשר) ועמדותיו המדיניות, וכן גישות חינוכיות שנויות במחלוקת בישיבתו.",
-     "היקף: ראש ישיבה בציבור הדתי-לאומי; ההיקף במרשם 'ok'.",
-     "התקופה נקבעה לפי כלל הרישום (נפטר אחרי 1900)."
-    ],
     "written": "2026-10-05"
    }
   },
@@ -667285,220 +663627,6 @@
     "status": "draft",
     "flags": [
      "תאריך הלידה הלועזי: במאמר 13 ביולי, בוויקינתונים 15 ביולי 1934 - נשמרה השנה בלבד."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q263543",
-   "sources": {
-    "wikipedia": {
-     "title": "חנן פורת",
-     "url": "https://he.wikipedia.org/wiki/%D7%97%D7%A0%D7%9F_%D7%A4%D7%95%D7%A8%D7%AA",
-     "revid": 43251310,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q263543.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q263543",
-     "url": "https://www.wikidata.org/wiki/Q263543",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q263543.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב חנן פורת",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ח' בכסלו ה'תש\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1943",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "כפר פינס",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ו' בתשרי ה'תשע\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2011",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "כפר עציון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "buried": {
-     "value": "בית העלמין בכפר עציון",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ממייסדי ישיבת הר עציון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד המכינה הקדם צבאית \"אלישע\"",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מלמד במכללת הרצוג ובישיבות בית אורות וברכת משה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "חבר הכנסת",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק, רבו המובהק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב אברהם אלקנה כהנא שפירא",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2748654"
-     }
-    ],
-    "students": [],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "מעט מן האור",
-       "description": "שיחות על פרשת השבוע, בחמישה כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "את ענת אנכי מבקש",
-       "description": "מכתבים בענייני אמונה לנערה המבקשת את דרכה בתשובה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אור ודרור",
-       "description": "על הגדה של פסח"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "לחיות תהלים",
-       "description": "עיונים במזמורי תהלים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אוהב טהר לב",
-       "description": "שיעורים ועיונים במסילת ישרים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "למד בישיבות כרם ביבנה ומרכז הרב, בעיקר אצל הרב צבי יהודה הכהן קוק שהיה רבו המובהק, והוסמך לרבנות. נמנה עם מחדשי היישוב בכפר עציון וממייסדי ישיבת הר עציון, הקים את המכינה \"אלישע\", ושימש תקופות ארוכות חבר הכנסת. הרביץ תורה בישיבות ובמכללת הרצוג, וקירב רבים לאמונה; שיחותיו על פרשת השבוע בעלון \"מעט מן האור\" קובצו לספרים.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "ספרו \"את ענת אנכי מבקש\" נולד ממכתבים שכתב לנערה שחזרה בתשובה ושאלה אותו בענייני אמונה.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "עיקר פרסומו בפעילות ציבורית-פוליטית והתיישבותית; פרטיה הושמטו מלבד אזכור קצר - כדאי לוודא שהוא בהיקף הפרויקט.",
-     "מקום הפטירה כפר עציון לפי תיבת המידע במאמר; בוויקינתונים רק 'ישראל'."
     ],
     "written": "2026-10-05"
    }
@@ -672364,211 +668492,6 @@
    }
   },
   {
-   "id": "Q7041358",
-   "sources": {
-    "wikipedia": {
-     "title": "אברהם צוקרמן",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A6%D7%95%D7%A7%D7%A8%D7%9E%D7%9F",
-     "revid": 41603268,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q7041358.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q7041358",
-     "url": "https://www.wikidata.org/wiki/Q7041358",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q7041358.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב אברהם צוקרמן",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ח' בחשוון תרע\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1915",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "לבדוב שבליטא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט\"ז בחשוון תשע\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2013",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "כפר הרא\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "buried": {
-     "value": "כפר הרא\"ה",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת בני עקיבא כפר הרא\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש ישיבות בני עקיבא",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש המכינה לישיבות בני עקיבא בגבעת שמואל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי יעקב ישראל קניבסקי (הסטייפלר)",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q377575"
-     },
-     {
-      "value": "רבי שמואל וינטרוב",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q12411811"
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אחיו",
-       "name": "רבי שלום צוקרמן, רבה של קדימה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "חתנו",
-       "name": "רבי מרדכי גרינברג, נשיא ישיבת כרם ביבנה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שיח רב",
-       "description": "בירורי סוגיות בענייני חינוך"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "לוחות אבן",
-       "description": "על פרשיות השבוע, בשני כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "יום ליום יביע",
-       "description": "פרקי התבוננות לימי ראשית השנה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "מאחרוני תלמידי ישיבות נובהרדוק, שלמד בישיבת בית יוסף בפינסק מפי הסטייפלר. עלה לארץ ישראל בתרצ\"ו והמשיך ללמוד בישיבת בית יוסף בבני ברק. היה שותף להקמת ישיבת כפר הרא\"ה בת\"ש, שימש בה ר\"מ ומנהל, ולאחר פטירת רבי משה צבי נריה עמד בראשה. נשא בתואר ראש ישיבות בני עקיבא.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "מיום שעלה לארץ ישראל לא יצא ממנה, ובכל שנה חגג את יום עלייתו.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "תאריך הלידה הלועזי: במאמר 2 באוקטובר 1915, בוויקינתונים 21 באוקטובר 1915; השנה זהה.",
-     "דמות מהציונות הדתית; פעילותו הציבורית ושיטתו בענייני לימודי חול הושמטו."
-    ],
-    "written": "2026-10-06"
-   }
-  },
-  {
    "id": "Q7053801",
    "sources": {
     "wikipedia": {
@@ -672894,8 +668817,7 @@
       "value": "רבי צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      }
     ],
     "students": [],
@@ -673260,8 +669182,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2704231"
+      ]
      }
     ],
     "students": [],
@@ -675875,8 +671796,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q7068643"
+      ]
      },
      {
       "value": {
@@ -676114,8 +672034,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      }
     ],
     "works": [],
@@ -677918,8 +673837,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q516228"
+      ]
      }
     ],
     "students": [],
@@ -678981,182 +674899,6 @@
    }
   },
   {
-   "id": "Q328515",
-   "sources": {
-    "wikipedia": {
-     "title": "משה לוינגר",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%9C%D7%95%D7%99%D7%A0%D7%92%D7%A8",
-     "revid": 43867077,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q328515.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q328515",
-     "url": "https://www.wikidata.org/wiki/Q328515",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q328515.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב משה לוינגר",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "תרצ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1935",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ז באייר ה'תשע\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2015",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "בית העלמין העתיק בחברון",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "רב קיבוץ לביא",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רב המושב נחלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "יו\"ר המועצה הדתית של קריית ארבע",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב אברהם שפירא",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אחיו",
-       "name": "הרב ד\"ר ישראל מאיר לוינגר"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "מלאכי לוינגר"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "תלמיד ישיבת מרכז הרב, שהוסמך בה לרבנות, ומתלמידי הרב צבי יהודה הכהן קוק. שימש רב קיבוץ לביא, ראשון רבני הקיבוצים, ורב המושב נחלים. לאחר מלחמת ששת הימים, בברכת רבו, עמד בראש הקבוצה שערכה את ליל הסדר בחברון בפסח 1968, ונחשב לאבי חידוש היישוב היהודי בעיר האבות ובקריית ארבע ולאחד ממייסדי היישוב ביהודה ושומרון.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "דמות ציבורית ופוליטית בעיקרה; הושמטו פעילותו המפלגתית, ההפגנות, המעצרים וההרשעות (כולל אירוע ירי ב-1988 שבו נהרג אדם). כדאי לשקול אם הכרטיס מתאים להיקף הפרויקט."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q20502673",
    "sources": {
     "wikipedia": {
@@ -679343,273 +675085,6 @@
     "flags": [
      "'בעל שלמי תודה' הוא כינוי שנגזר משם ספריו ואינו מופיע במקור כשם תואר.",
      "בסיכום נכתב 'הסטייפלר' על רבי יעקב ישראל קניבסקי; המקור מזכירו בשמו המלא."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q2910768",
-   "sources": {
-    "wikipedia": {
-     "title": "אהרן ליכטנשטיין",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%94%D7%A8%D7%9F_%D7%9C%D7%99%D7%9B%D7%98%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F",
-     "revid": 43773754,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2910768.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2910768",
-     "url": "https://www.wikidata.org/wiki/Q2910768",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2910768.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי אהרן ליכטנשטיין",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארצות הברית",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ח באייר ה'תרצ\"ג",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1933",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "צרפת",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "א' באייר ה'תשע\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2015",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "אלון שבות",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות בירושלים",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת הר עציון באלון שבות",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ראש כולל בישיבת רבנו יצחק אלחנן",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "חותנו רבי יוסף דוב הלוי סולובייצ'יק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי יצחק הוטנר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2903515"
-     },
-     {
-      "value": "רבי אהרן סולובייצ'יק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2912053"
-     }
-    ],
-    "students": [
-     {
-      "value": "בנו רבי משה ליכטנשטיין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי יעקב מדן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי ברוך גיגי",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבי עזרא ביק",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי יוסף צבי רימון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "רבי יוסף דוב הלוי סולובייצ'יק"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי משה ליכטנשטיין, ראש ישיבת הר עציון"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי יצחק ליכטנשטיין, ראש ישיבת תורה ודעת בניו יורק"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "שיעורי הרב אהרן ליכטנשטיין",
-       "description": "שיעוריו על מסכתות הש\"ס, בעריכת תלמידיו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "מנחת אביב",
-       "description": "חידושים ועיונים בש\"ס"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "באור פניך יהלכון",
-       "description": "שיחות בהשקפה ובעבודת ה'"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "קדושת אביב",
-       "description": "עיונים בקדושת הזמן והמקום"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבת הר עציון, ומתלמידיו המובהקים של רבי יוסף דוב הלוי סולובייצ'יק, שממנו קיבל סמיכה ושאת בתו נשא. בצעירותו נמלטה משפחתו מצרפת לארצות הברית, ושם למד אצל רבי יצחק הוטנר ורבי אהרן סולובייצ'יק ובישיבת רבנו יצחק אלחנן. בשנת תשל\"א עלה לארץ ישראל ועמד בראש ישיבת הר עציון לצד הרב יהודה עמיטל, והעמיד תלמידים הרבה. דרכו בלימוד קרובה לשיטת בריסק, ושיעוריו נדפסו בכמה כרכים.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו לימודיו האקדמיים בספרות אנגלית, עמדותיו הציבוריות והפוליטיות וזיקתו לאורתודוקסיה המודרנית, לפי הנחיות הסגנון.",
-     "מקום הקבורה (הר המנוחות) מוויקינתונים בלבד.",
-     "תאריך הלידה בוויקינתונים כולל גם 23 באפריל; נבחר נוסח המאמר (כ\"ח באייר)."
     ],
     "written": "2026-10-05"
    }
@@ -679987,169 +675462,6 @@
    "review": {
     "status": "draft",
     "flags": [],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q21031976",
-   "sources": {
-    "wikipedia": {
-     "title": "חיים נפתלי ויסבלום",
-     "url": "https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%99%D7%9D_%D7%A0%D7%A4%D7%AA%D7%9C%D7%99_%D7%95%D7%99%D7%A1%D7%91%D7%9C%D7%95%D7%9D",
-     "revid": 40793739,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q21031976.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q21031976",
-     "url": "https://www.wikidata.org/wiki/Q21031976",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q21031976.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי חיים נפתלי ויסבלום",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ה'תרצ\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1932",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "סטניסלב שבגליציה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י\"ד בתשרי ה'תשע\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2015",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "הר הזיתים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "רבה של שכונת נווה שאנן בחיפה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "רבו של מושב שדה יעקב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש ישיבת \"תקות יעקב\" בשדה יעקב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממונה על העירובין בצפון הארץ",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב יעקב יצחק ויסבלום, רבה של שכונת הדר הכרמל"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "אחיו",
-       "name": "הרב אורי וייסבלום, משגיח ישיבת נחלת הלויים"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רבה של שכונת נווה שאנן בחיפה למעלה מחמישים שנה. נולד בגליציה למשפחה מיוחסת לבית זידיטשוב, למד בישיבת פוניבז' ונסמך להוראה. בצעירותו כיהן כרב מושב שדה יעקב, היה ממייסדי הישיבה שבמקום ועמד בראשה. בימי רבנותו בחיפה ייסד בתי כנסת, מקווה ומוסדות תורה, הופקד על העירובין בצפון הארץ ומסר שיעורים בגמרא ובהלכה במוסדות תורה בסביבה.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "מקום הפטירה לא צוין במאמר; בוויקינתונים רק 'ישראל', ולכן הושאר ריק.",
-     "הספרים 'יד רא\"ם' ו'סוגיות בקדשים' שערך לא נכללו בחיבוריו כי הוא עורכם ולא מחברם."
-    ],
     "written": "2026-10-05"
    }
   },
@@ -684701,210 +680013,6 @@
    }
   },
   {
-   "id": "Q2904001",
-   "sources": {
-    "wikipedia": {
-     "title": "בנימין אלון",
-     "url": "https://he.wikipedia.org/wiki/%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F_%D7%90%D7%9C%D7%95%D7%9F",
-     "revid": 43572428,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q2904001.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q2904001",
-     "url": "https://www.wikidata.org/wiki/Q2904001",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q2904001.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב בנימין אלון",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "הרב בני אלון",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ט\"ו בחשוון ה'תשט\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1954",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט' באייר ה'תשע\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2017",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "רב הקיבוץ הדתי שלוחות",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש ישיבת בית אורות בירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "מייסד ישיבת בני רחל בקבר רחל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2704231"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב אלי אלקסלסי",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אחיו",
-       "name": "הרב מרדכי אלון"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "מאמר הדור לראי\"ה קוק - מפורש ומבואר",
-       "description": "ביאור למאמר מאת הרב קוק"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "בפי ישרים",
-       "description": "פרקים בספר מסילת ישרים לרמח\"ל"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "טוב רואי (בעריכתו)",
-       "description": "פירוש הרב קוק על מסכתות הש\"ס, בהוצאת המכון שייסד"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רב ומנהיג ציבור, תלמידו של הרב צבי יהודה הכהן קוק בישיבת מרכז הרב. בגיל עשרים ושלוש נתמנה לרב הקיבוץ הדתי שלוחות, שימש ר\"מ בכמה ישיבות, ובשנת תש\"ן ייסד עם הרב חנן פורת את ישיבת בית אורות שעל הר הצופים ועמד בראשה. היה ממייסדי בית אל, הקים את ישיבת בני רחל בקבר רחל, וערך והוציא לאור את פירושי הרב קוק על הש\"ס. בהמשך ימיו פעל בחיים הציבוריים וכיהן כחבר הכנסת וכשר.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "עיקר המאמר עוסק בפעילותו הפוליטית; הכרטיס מתמקד בצד התורני, והפוליטיקה הוזכרה במשפט אחד בלבד. כדאי לבדוק אם האיש בכלל בתחום המאגר.",
-     "האב והאח הנוספים (שופטים וסופרים) לא נכללו במשפחה, כי אינם דמויות תורניות."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q6684127",
    "sources": {
     "wikipedia": {
@@ -685182,8 +680290,7 @@
       "value": "הרב חיים יעקב גולדוויכט",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q7068643"
+      ]
      }
     ],
     "students": [],
@@ -686820,168 +681927,6 @@
    }
   },
   {
-   "id": "Q440106",
-   "sources": {
-    "wikipedia": {
-     "title": "אביחי רונצקי",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%91%D7%99%D7%97%D7%99_%D7%A8%D7%95%D7%A0%D7%A6%D7%A7%D7%99",
-     "revid": 42574582,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q440106.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q440106",
-     "url": "https://www.wikidata.org/wiki/Q440106",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q440106.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב אביחי רונצקי",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י\"ד בתשרי ה'תשי\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1951",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "חיפה",
-      "src": [
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט\"ז בניסן ה'תשע\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2018",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "ראש הישיבה הגבוהה באיתמר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רב היישוב איתמר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב הצבאי הראשי לצה\"ל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת אלון מורה ובישיבת עטרת כהנים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב חיים אביהוא שוורץ",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "כחיצים ביד גיבור",
-       "description": "שו\"ת בענייני צבא ומלחמה, בארבעה חלקים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "יומן חיי: מסע תשובה",
-       "description": "זכרונות על דרכו בתשובה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "שב בתשובה בצעירותו דרך מכון מאיר, ולמד בישיבת מרכז הרב. היה ממקימי ישיבת אלון מורה ולימד בה, וכן בישיבת עטרת כהנים, ואחר כך היה ממייסדי היישוב איתמר וכיהן כרבו. בשנת 1998 ייסד את הישיבה הגבוהה באיתמר ועמד בראשה, ובשנים 2006-2010 כיהן כרב הצבאי הראשי. חיבר את סדרת השו\"ת \"כחיצים ביד גיבור\" בהלכות צבא.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "יום הלידה: במאמר 14 באוקטובר, בוויקינתונים 10 באוקטובר; נרשמה השנה בלבד והתאריך העברי לפי המאמר.",
-     "מקום הפטירה בוויקינתונים 'איתמר' אך המאמר אינו אומר זאת; לא נרשם.",
-     "שירותו הצבאי, פעילותו הפוליטית והמחלוקות סביב כהונתו הושמטו לפי כללי הסגנון."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q15215308",
    "sources": {
     "wikipedia": {
@@ -687735,179 +682680,6 @@
    }
   },
   {
-   "id": "Q24639894",
-   "sources": {
-    "wikipedia": {
-     "title": "זאב קרוב",
-     "url": "https://he.wikipedia.org/wiki/%D7%96%D7%90%D7%91_%D7%A7%D7%A8%D7%95%D7%91",
-     "revid": 42341570,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q24639894.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q24639894",
-     "url": "https://www.wikidata.org/wiki/Q24639894",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q24639894.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב זאב קרוב",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": null,
-     "gregorian": {
-      "value": "1959",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "died": {
-     "hebrew": {
-      "value": "א' בשבט ה'תשע\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2018",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "קרני שומרון",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת השומרון בקרני שומרון",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת ההסדר קרני שומרון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "סבו",
-       "name": "רבי שלמה קרובקה, ראש ישיבת אור ישראל בפתח תקווה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "דע מה שתשיב לעצמך",
-       "description": "שיעורים ביסודות האמונה ברוח דברי המהר\"ל והראי\"ה קוק"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "מה שתשיב הפרשה",
-       "description": "שאלות החיים לאור פרשיות התורה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "פרשת חיים",
-       "description": "שיחות על סדר פרשיות השבוע"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "בנחת רוח",
-       "description": "עקרונות בחינוך הילדים מלידה ועד בגרות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "בלבב פנימה",
-       "description": "סיפור פציעתו הקשה של בנו אהרן"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבה ומחנך. למד שנים רבות בישיבת מרכז הרב, שימש ר\"מ בישיבת ההסדר בקרני שומרון ואחר כך כעשור ראש ישיבת השומרון. בשנותיו האחרונות הרביץ תורה בישיבות ובבתי מדרש, ועסק בהדרכת הורים ומחנכים בחינוך הילדים. חיבר ספרים באמונה ובחינוך, ובראשם \"דע מה שתשיב לעצמך\".",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q46829899",
    "sources": {
     "wikipedia": {
@@ -688479,170 +683251,6 @@
    }
   },
   {
-   "id": "Q6870311",
-   "sources": {
-    "wikipedia": {
-     "title": "אלישיב קנוהל",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A9%D7%99%D7%91_%D7%A7%D7%A0%D7%95%D7%94%D7%9C",
-     "revid": 43382638,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6870311.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6870311",
-     "url": "https://www.wikidata.org/wiki/Q6870311",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6870311.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב מרדכי אלישיב קנוהל",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [
-     {
-      "value": "הרב אלישיב קנוהל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ב' באב ה'תש\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1948",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "died": {
-     "hebrew": {
-      "value": "ה' באייר ה'תשע\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2018",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "רב קיבוץ כפר עציון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ וראש כולל הלכה בישיבת עין צורים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש אגף הנישואין בארגון רבני צהר",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [],
-    "students": [],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "דב קנוהל, ממייסדי כפר עציון"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "איש ואשה",
-       "description": "הדרכת חתנים וכלות לקראת נישואיהם והלכות אישות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "ואכלת ושבעת",
-       "description": "בהלכות כשרות, בשיתוף עם הרב שמואל אריאל"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רב קיבוץ כפר עציון משנת 1989 ועד פטירתו. למד בישיבת מרכז הרב ובישיבת הר עציון, שימש ר\"מ וראש כולל הלכה בישיבת עין צורים, ועמד בראש אגף הנישואין של רבני צהר. חיבר את הספר \"איש ואשה\" בהדרכת חתנים וכלות, ואת \"ואכלת ושבעת\" בהלכות כשרות, ופרסם מאמרים בקובץ \"תחומין\".",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "נולד בשעה שאביו היה בשבי, ועל כן נקרא שמו \"אלישיב\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "הושמטו שירות צבאי, תארים אקדמיים והסכם הממון שפיתח."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q6861385",
    "sources": {
     "wikipedia": {
@@ -689149,8 +683757,7 @@
       "value": "הרב אברהם אלקנה כהנא שפירא",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2748654"
+      ]
      },
      {
       "value": "הרב אהרן קוטלר",
@@ -689643,247 +684250,6 @@
    }
   },
   {
-   "id": "Q6956233",
-   "sources": {
-    "wikipedia": {
-     "title": "ישעיהו הדרי",
-     "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A2%D7%99%D7%94%D7%95_%D7%94%D7%93%D7%A8%D7%99",
-     "revid": 43347761,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6956233.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6956233",
-     "url": "https://www.wikidata.org/wiki/Q6956233",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6956233.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי חיים ישעיהו הדרי",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ו בחשוון ה'תרצ\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1933",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "תל אביב",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י' באייר ה'תשע\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2018",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "buried": {
-     "value": "בית העלמין סנהדריה בירושלים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת הכותל בעיר העתיקה בירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "משגיח בישיבת כרם ביבנה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב דוד כהן (הרב הנזיר)",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2910274"
-     },
-     {
-      "value": "הרב יהודה קולודצקי",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q7062915"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב חיים סבתו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב ברוך וידר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב דוד תורג'מן",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב דב זינגר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב יהושע כ\"ץ",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "התשובה במשנתו של הראי\"ה קוק",
-       "description": "עיון בספר אורות התשובה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שבתה של שביעית",
-       "description": "פרקי עיון במצוות השמיטה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שפת השביעית",
-       "description": "שנת השמיטה במשנת בעל שפת אמת"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שני כוהנים גדולים",
-       "description": "על רבי צדוק הכהן מלובלין והרב קוק, יצא לאחר פטירתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שמועות ראי\"ה",
-       "description": "שיחות הרב קוק על פרשיות השבוע, בעריכתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בתל אביב ולמד בישיבת חברון, ונתקרב לרב צבי יהודה הכהן קוק ולרב הנזיר. בשנת תשכ\"ז נתבקש לעמוד בראש ישיבת הכותל שנוסדה אז בעיר העתיקה, ועמד בראשה למעלה משלושים שנה, ואחר כך כיהן כנשיאה. מנעוריו עסק בתורת הרב קוק, וחיבר ספרים במשנתו, בתורת השפת אמת ובמצוות השמיטה.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "הנהיג בישיבת הכותל שבכל שבת יורדים התלמידים בשירה וריקודים אל הכותל המערבי לתפילת קבלת שבת.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "השם 'חיים' נוסף לשמו בעקבות פציעה; הפרטים הושמטו בכוונה.",
-     "מן התלמידים נבחרו רבנים; תלמידים שעיקר פעילותם ציבורית-מדינית הושמטו."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q28807104",
    "sources": {
     "wikipedia": {
@@ -689991,8 +684357,7 @@
       "value": "רבי חיים יעקב גולדוויכט",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q7068643"
+      ]
      }
     ],
     "students": [],
@@ -691515,252 +685880,6 @@
      "תאריך הפטירה העברי כפי שבמאמר (כ' אדר תשע\"ט) - שנה מעוברת, ולא צוין אם אדר א' או ב'."
     ],
     "written": "2026-10-06"
-   }
-  },
-  {
-   "id": "Q7006525",
-   "sources": {
-    "wikipedia": {
-     "title": "אלישע וישליצקי",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A9%D7%A2_%D7%95%D7%99%D7%A9%D7%9C%D7%99%D7%A6%D7%A7%D7%99",
-     "revid": 43955382,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q7006525.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q7006525",
-     "url": "https://www.wikidata.org/wiki/Q7006525",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q7006525.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב אלישע וישליצקי",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ז באדר ב' ה'תשי\"ד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1954",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "קבוצת יבנה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ה בטבת ה'תשע\"ט",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2019",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר הזיתים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מרבני ישיבת מרכז הרב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממייסדי בית המדרש \"מהות\" ותנועת \"אל עמי\"",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב יהושע צוקרמן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q6833618"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב אופיר פריד",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב חיים זק\"ש",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב אלישיב עמי ברלין",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב דניאל ברק ווינט",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "גיסו",
-       "name": "הרב שלמה יוסף וייצן"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "חתנו",
-       "name": "הרב ליאור לביא"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "ואם בגבורות",
-       "description": "על כוחות הנפש בתחומי הגבורה וההתגברות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אל עצמי",
-       "description": "על בגרות והתבגרות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תהלתי יספרו",
-       "description": "מסע אמוני אל הנפש"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תשובה לחיים",
-       "description": "התבוננות על החיים והנפש לאור חודשי אלול ותשרי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "כדבר אלישע",
-       "description": "דברי תורה על פרשת השבוע משיחותיו, בחמישה כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "למד במדרשית נעם ובישיבת מרכז הרב, ונמנה על תלמידי הרב צבי יהודה הכהן קוק. הרביץ תורה ואמונה בישיבת מרכז הרב ובמקומות רבים ברחבי הארץ, והיה ממייסדי בית המדרש \"מהות\" ומהפעילים בהקמת גרעינים תורניים. חיבר ספרים רבים בענייני אמונה ותיקון הנפש.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "את שיעורי האמונה שמסר הקפיד לכנות \"לימוד משותף\".",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "רב מהציבור הדתי לאומי; לא נכללו פרטים אקטואליים ופעילות ציבורית שאינה תורנית."
-    ],
-    "written": "2026-10-05"
    }
   },
   {
@@ -697122,8 +691241,7 @@
       "value": "הרב נחום רבינוביץ'",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q1962940"
+      ]
      },
      {
       "value": "הרב יוסף דוב הלוי סולובייצ'יק",
@@ -697474,15 +691592,13 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב יעקב כלאב",
@@ -697513,290 +691629,6 @@
     "flags": [
      "התקופה (אחרוני זמננו) נקבעה לפי שנת הפטירה; המקורות אינם אומרים זאת במפורש.",
      "עיקר עיסוקו היה מחקר אקדמי (פרופסור לפילוסופיה יהודית בבר-אילן) ומעורבות ציבורית-פוליטית, שהושמטו; כדאי לבדוק אם הוא בתחום הפרויקט."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q1962940",
-   "sources": {
-    "wikipedia": {
-     "title": "נחום אליעזר רבינוביץ'",
-     "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%97%D7%95%D7%9D_%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%A8%D7%91%D7%99%D7%A0%D7%95%D7%91%D7%99%D7%A5%27",
-     "revid": 43791999,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q1962940.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q1962940",
-     "url": "https://www.wikidata.org/wiki/Q1962940",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q1962940.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב נחום אליעזר רבינוביץ'",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארצות הברית וקנדה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "אנגליה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י' באייר ה'תרפ\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1928",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "מונטריאול",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י\"ב באייר ה'תש\"ף",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2020",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש ישיבת ברכת משה במעלה אדומים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש בית המדרש לרבנים בלונדון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רב קהילות בארצות הברית ובקנדה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "חבר הנהלת האנציקלופדיה התלמודית",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב פנחס הירשפרונג",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2896783"
-     },
-     {
-      "value": "הרב יעקב יצחק רודרמן",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q8046308"
-     },
-     {
-      "value": "הרב יוסף אליהו הנקין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q1517574"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב יונתן זקס",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q336766"
-     },
-     {
-      "value": "הרב רמי רחמים ברכיהו",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב דרור פיקסלר",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב אלי רייף",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "הרב מרדכי רבינוביץ', מחבר \"צפה הצפית\" על ערוך השולחן"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "יד פשוטה",
-       "description": "פירוש רחב על משנה תורה לרמב\"ם, בכרכים רבים"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "title": "מלומדי מלחמה",
-       "description": "שאלות ותשובות בענייני צבא"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שיח נחום",
-       "description": "שאלות ותשובות על סדר השולחן ערוך"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "עיונים במשנתו של הרמב\"ם",
-       "description": "מאמרים בדרכו ההלכתית והמחשבתית של הרמב\"ם"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "הדר איתמר",
-       "description": "הדרנים על מסכתות הש\"ס"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "נר לנתיבתי",
-       "description": "דרשות על פרשות השבוע והמועדים, נדפסו מכתביו אחר פטירתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד במונטריאול ולמד אצל הרב פנחס הירשפרונג, שהסמיכו להוראה, ואחר כך בישיבת נר ישראל אצל הרב יעקב יצחק רודרמן. כיהן כרב קהילות בארצות הברית ובקנדה, ועמד אחת עשרה שנה בראש בית המדרש לרבנים בלונדון. בשנת תשמ\"ג עלה לארץ ישראל לעמוד בראש ישיבת ההסדר ברכת משה במעלה אדומים, ושם הרביץ תורה לתלמידים רבים. נודע כבקי מופלג במשנת הרמב\"ם, ועסק עשרות שנים בחיבור פירושו \"יד פשוטה\" על משנה תורה.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "שיטתו בפירוש \"יד פשוטה\" הייתה לבאר את הרמב\"ם מתוך דבריו שלו במקומות אחרים ומתוך דברי הגאונים והראשונים שקדמו לו, כגון הר\"ח והרי\"ף.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "דמות מהציונות הדתית עם עמדות הלכתיות וציבוריות שנויות במחלוקת (עלייה להר הבית, גיור, מדיניות); הושמטו מהכרטיס לפי כללי הסגנון. כדאי לבדוק שהאישיות מתאימה להיקף הפרויקט.",
-     "מקום הקבורה (הר המנוחות) מוויקינתונים בלבד."
     ],
     "written": "2026-10-05"
    }
@@ -700361,206 +694193,6 @@
    }
   },
   {
-   "id": "Q6833618",
-   "sources": {
-    "wikipedia": {
-     "title": "יהושע צוקרמן",
-     "url": "https://he.wikipedia.org/wiki/%D7%99%D7%94%D7%95%D7%A9%D7%A2_%D7%A6%D7%95%D7%A7%D7%A8%D7%9E%D7%9F",
-     "revid": 43696255,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6833618.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6833618",
-     "url": "https://www.wikidata.org/wiki/Q6833618",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6833618.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב אברהם יהושע צוקרמן",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "צרפת",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י' בתמוז תרצ\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1938",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "בלגיה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ג' באלול תשפ\"א",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2021",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "הר הזיתים",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ר\"מ בישיבת מרכז הרב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממייסדי ישיבת הר המור ומרבניה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "מייסד תנועת אל עמי ועמד בראשה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב אליעזר קשתיאל",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב אוהד תירוש",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב חן חלמיש",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "האחדות הכוללת",
-       "description": null
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "אהבת ישראל מהי?",
-       "description": null
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "שיח קודש",
-       "description": "שיחות על המועדים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד וגדל בבלגיה, ובשנות השישים של המאה העשרים עלה לארץ ישראל ולמד בישיבת מרכז הרב אצל הרב צבי יהודה הכהן קוק, שמינהו לר\"מ בישיבה. במשך שנים רבות פעל להפצת תורה בקהילות דוברות צרפתית ולעלייתן לארץ, ייסד את תנועת אל עמי ואת מדרשת הרובע לבנות. היה ממייסדי ישיבת הר המור, ובשנותיו האחרונות מסר שיעורי אמונה בישיבות שונות.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "בשנות לימודו סירב להתפרנס מלימוד התורה, ופרנס את עצמו מהוראה ומעבודת כפיים, גם כפועל בניין.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q122841139",
    "sources": {
     "wikipedia": {
@@ -700659,8 +694291,7 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב דוד כהן (\"הרב הנזיר\")",
@@ -700673,8 +694304,7 @@
       "value": "הרב משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      },
      {
       "value": "הרב רחמים נאהורי",
@@ -701705,227 +695335,6 @@
     "flags": [
      "בוויקינתונים מקום הפטירה חולון; המאמר אינו מציין מקום פטירה, ולכן נשאר ריק.",
      "המאמר מתאר פעילות ציבורית ומדינית רבה; הושמטה כמעט כולה."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q516228",
-   "sources": {
-    "wikipedia": {
-     "title": "אליעזר ולדמן",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%9C%D7%99%D7%A2%D7%96%D7%A8_%D7%95%D7%9C%D7%93%D7%9E%D7%9F",
-     "revid": 43685339,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q516228.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q516228",
-     "url": "https://www.wikidata.org/wiki/Q516228",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q516228.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי אליעזר ליפא ולדמן",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ל' בשבט ה'תרצ\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1937",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "פתח תקווה",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "ט\"ו בטבת ה'תשפ\"ב",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2021",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": {
-     "value": "בית העלמין העתיק בחברון",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "מייסד ישיבת ניר קריית ארבע, ראש הישיבה ונשיאה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממייסדי הישיבה התיכונית אור עציון ור\"מ בה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "רבי יצחק הוטנר",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2903515"
-     },
-     {
-      "value": "רבי דוד כהן (הנזיר)",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2910274"
-     },
-     {
-      "value": "רבי חיים יעקב גולדוויכט",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q7068643"
-     }
-    ],
-    "students": [
-     {
-      "value": "רבי נעם ולדמן, בנו, ראש ישיבת ניר",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי יהושע שמידט, רב היישוב שבי שומרון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "רבי איתם הנקין",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q21154872"
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "בנו",
-       "name": "רבי נעם ולדמן, ראש ישיבת ניר קריית ארבע"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "וישלחהו מעמק חברון",
-       "description": "שיחות על פרשיות השבוע, בשני כרכים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "ספר חגי",
-       "description": "ליקוט שיחותיו על ספרי בראשית ושמות"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "על דעת המקום והזמן",
-       "description": "חוברת בענייני השקפה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "מזקני תלמידי הרב צבי יהודה הכהן קוק. נולד בפתח תקווה וגדל בארצות הברית, ולמד אצל הרב יצחק הוטנר בישיבת רבי חיים ברלין; לאחר שעלה למד בישיבת כרם ביבנה ובישיבת מרכז הרב. ייסד את ישיבת ניר בקריית ארבע ועמד בראשה כשלושים שנה עם הרב דוב ליאור, כשהוא מלמד בה לימודי אמונה על פי משנת הראי\"ה קוק.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "את רבו כינה תמיד בתואר \"מורנו ורבנו הרב צבי יהודה\", ובשנת תשכ\"ט אף התגורר בביתו כדי לסייע לו.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "פעילותו הציבורית והמדינית (חבר כנסת, גוש אמונים ועוד) ודעותיו בענייני מדינה הושמטו לפי כללי הסגנון.",
-     "בדיקת היקף: רב בציונות הדתית; נכתב כדמות תורנית אורתודוקסית."
     ],
     "written": "2026-10-05"
    }
@@ -704823,269 +698232,6 @@
    }
   },
   {
-   "id": "Q6984453",
-   "sources": {
-    "wikipedia": {
-     "title": "מרדכי שטרנברג",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A8%D7%93%D7%9B%D7%99_%D7%A9%D7%98%D7%A8%D7%A0%D7%91%D7%A8%D7%92",
-     "revid": 44002545,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6984453.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6984453",
-     "url": "https://www.wikidata.org/wiki/Q6984453",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6984453.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב מרדכי שטרנברג",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "כ\"ג באייר ה'תש\"ח",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1948",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "כפר פינס",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "י\"ב בכסלו ה'תשפ\"ג",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2022",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "ראש ישיבת הר המור",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת מרכז הרב",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב אברהם אלקנה כהנא שפירא",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2748654"
-     },
-     {
-      "value": "הרב אליהו מישקובסקי",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב צבי טאו",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב מרדכי פרום",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q6633903"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב משה בלייכר",
-      "src": [
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב חיים גנץ",
-      "src": [
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב מיכה הלוי",
-      "src": [
-       "wikidata"
-      ]
-     },
-     {
-      "value": "הרב מרדכי הס",
-      "src": [
-       "wikidata"
-      ]
-     }
-    ],
-    "family": [
-     {
-      "value": {
-       "relation": "אביו",
-       "name": "הרב משה שטרנברג, רב היישוב כפר פינס"
-      },
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": {
-       "relation": "אחיו התאום",
-       "name": "הרב עמיאל שטרנברג"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "relation": "חותנו",
-       "name": "הרב משה לוין, רבה הראשי של נתניה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "works": [
-     {
-      "value": {
-       "title": "עיונים משיעורי הרב מרדכי",
-       "description": "סדרת שיעורי עיון על מסכתות הש\"ס"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "לעסוק בדברי תורה",
-       "description": "על הגישה לתורה ודרכי לימודה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תורתך אהבתי",
-       "description": "בענייני מצוות תלמוד תורה"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "תמימי דרך",
-       "description": "שיעורים בנתיב התורה למהר\"ל"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "ראש ישיבת הר המור מיום הקמתה בשנת תשנ\"ח ועד פטירתו, ולפני כן ר\"מ בישיבת מרכז הרב, שאליה מינהו הרב צבי יהודה הכהן קוק בהיותו בן עשרים וחמש. בצעירותו למד בחברותא עם הרב אליהו מישקובסקי בכנסת חזקיהו וקיבל ממנו את דרך הלימוד בסגנון רבי שמעון שקופ. נודע בשיעורי גמרא עמוקים, ורבים מן המלמדים וראשי הישיבות היו מתלמידיו.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "לימד שיש לגשת לסוגיה \"מבלי לאלץ את הסוגיה, אלא להקשיב לה\", ושיסוד הדבר הוא הענווה.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "פרק פעילותו הציבורית לא נקרא והושמט; כך גם נסיבות הקמת הר המור.",
-     "התלמידים לקוחים מוויקינתונים בלבד; רשימת התלמידים במאמר לא נקראה במלואה."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q113451185",
    "sources": {
     "wikipedia": {
@@ -705392,8 +698538,7 @@
       "value": "הרב אברהם אלקנה כהנא שפירא",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2748654"
+      ]
      }
     ],
     "students": [],
@@ -706509,8 +699654,7 @@
       "value": "רבי מרדכי אליהו",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      },
      {
       "value": "אביו רבי שמעון זעפרני",
@@ -707493,8 +700637,7 @@
       "value": "הרב צבי יהודה הכהן קוק",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2704231"
+      ]
      },
      {
       "value": "הרב שמואל דביר",
@@ -709170,8 +702313,7 @@
       "value": "רבי משה צבי נריה",
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q2910391"
+      ]
      }
     ],
     "students": [],
@@ -709995,163 +703137,6 @@
    }
   },
   {
-   "id": "Q113946266",
-   "sources": {
-    "wikipedia": {
-     "title": "שבתי זליקוביץ",
-     "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%91%D7%AA%D7%99_%D7%96%D7%9C%D7%99%D7%A7%D7%95%D7%91%D7%99%D7%A5",
-     "revid": 43617460,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q113946266.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q113946266",
-     "url": "https://www.wikidata.org/wiki/Q113946266",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q113946266.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב שבתי זליקוביץ",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ט\"ו באדר ה'תרצ\"ז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1937",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "תל אביב",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ\"ב בחשוון ה'תשפ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2024",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "ר\"מ בישיבת כפר הרא\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש קריית החינוך \"קול מבשר\" במבשרת ציון",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ממייסדי ישיבת \"בית יהודה\" בכפר מימון",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב משה צבי נריה",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2910391"
-     },
-     {
-      "value": "הרב צבי יהודה קוק",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "הרב אברהם אלקנה שפירא",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q2748654"
-     }
-    ],
-    "students": [],
-    "family": [],
-    "works": [],
-    "mentioned_in": null,
-    "summary": {
-     "value": "מרבני ארץ ישראל ומקימי מוסדות תורה וחינוך. למד בישיבת כפר הרא\"ה אצל הרב משה צבי נריה ובישיבת מרכז הרב, ושימש ר\"מ בכפר הרא\"ה. הקים עם חבריו את ישיבת \"בית יהודה\" בכפר מימון ואת ישיבת \"קול מבשר\" במבשרת ציון, שגדלה לקריית חינוך ובה גני ילדים, בתי ספר, כולל ועוד, ועמד בראשה. טרח רבות בקליטת עולים, ובשנת ה'תשפ\"א זכה בפרס ירושלים על מפעליו.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": {
-     "value": "עוד בהיותו נער בכיתה י' שלחו רבו הרב נריה, יחד עם שני חבריו, להקים ישיבה במירון לילדי עולים.",
-     "src": [
-      "wikipedia"
-     ]
-    }
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "התקופה נקבעה לפי בקשת התור; המקורות אינם אומרים זאת במפורש.",
-     "פעילותו הציבורית-מדינית (איחוד הרבנים למען ארץ ישראל) הושמטה לפי כללי הסגנון.",
-     "רב מן הציונות הדתית; לבדוק שהדבר תואם את היקף הפרויקט."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
    "id": "Q131027623",
    "sources": {
     "wikipedia": {
@@ -710878,8 +703863,7 @@
       },
       "src": [
        "wikipedia"
-      ],
-      "ref": "Q248943"
+      ]
      }
     ],
     "works": [
@@ -713433,8 +706417,7 @@
       "src": [
        "wikipedia",
        "wikidata"
-      ],
-      "ref": "Q2748654"
+      ]
      },
      {
       "value": "הרב יחזקאל אברמסקי",
@@ -713507,206 +706490,6 @@
     "flags": [
      "הושמטה ההשתייכות 'ציונות דתית' מתיבת המידע, וכן אסון נכדו.",
      "מתוך רשימת תלמידים ארוכה נבחרו חמישה."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q6542883",
-   "sources": {
-    "wikipedia": {
-     "title": "משה ארנרייך",
-     "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%A9%D7%94_%D7%90%D7%A8%D7%A0%D7%A8%D7%99%D7%99%D7%9A",
-     "revid": 43671766,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q6542883.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q6542883",
-     "url": "https://www.wikidata.org/wiki/Q6542883",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q6542883.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "הרב משה מרדכי ארנרייך",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "ה'תש\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1946",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "פולין",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "א' בניסן ה'תשפ\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2025",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "buried": {
-     "value": "הר המנוחות",
-     "src": [
-      "wikidata"
-     ]
-    },
-    "roles": [
-     {
-      "value": "ראש כולל ארץ חמדה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "אב בית הדין \"ארץ חמדה - גזית\" בירושלים",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "דיין בבית הדין המיוחד לענייני גיור",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת כרם ביבנה",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "הרב שאול ישראלי",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב משה דימנטמן",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q27020210"
-     }
-    ],
-    "students": [
-     {
-      "value": "הרב ציון לוז",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב ישי בוכריס",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "הרב מאיר כהנא",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q247538"
-     }
-    ],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "שו\"ת במראה הבזק",
-       "description": "סדרת תשובות של רבני המכון בכל חלקי ההלכה, בעריכתו והכוונתו"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": {
-       "title": "חמדת משה",
-       "description": "שיעוריו בחושן משפט ובעניינים נוספים"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "נולד בפולין ולמד בישיבת היישוב החדש ובישיבת כרם ביבנה, ושם מסר שיעורים כעשרים שנה. באלול ה'תשמ\"ז ייסד עם הרב יוסף כרמל את כולל \"ארץ חמדה\" בנשיאות הרב שאול ישראלי, ועמד בראשו עד יום פטירתו. ייסד בית דין לדיני ממונות, וכיהן כאב בית הדין \"ארץ חמדה - גזית\" בירושלים וכדיין בבית הדין לגיור.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "מקום הקבורה (הר המנוחות) לפי ויקינתונים בלבד.",
-     "משך כהונתו בראשות הכולל: בפתיחת המאמר 38 שנים, בגוף המאמר 37; הושמט המספר.",
-     "השתייכות לציונות הדתית לפי המאמר; הושמטו השירות הצבאי ותלמידים בתפקידים שאינם רבניים."
     ],
     "written": "2026-10-05"
    }
@@ -715652,175 +708435,6 @@
     "flags": [
      "עמדות ציבוריות ומחלוקות (ציונות, רגולציה בחינוך בבריטניה, עדותו על החזון איש) הושמטו לפי כללי הסגנון.",
      "המאמר אומר שהישיבה קרויה גם על שם הדעת סופר 'שהיה רבו' - לא ברור אם רבו של הרב שלזינגר; לא נכלל ברבותיו."
-    ],
-    "written": "2026-10-05"
-   }
-  },
-  {
-   "id": "Q4802691",
-   "sources": {
-    "wikipedia": {
-     "title": "אריה שטרן",
-     "url": "https://he.wikipedia.org/wiki/%D7%90%D7%A8%D7%99%D7%94_%D7%A9%D7%98%D7%A8%D7%9F",
-     "revid": 43906617,
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikipedia/Q4802691.wikitext",
-     "credit": "wikipedia"
-    },
-    "wikidata": {
-     "id": "Q4802691",
-     "url": "https://www.wikidata.org/wiki/Q4802691",
-     "retrieved": "2026-10-04",
-     "raw": "data/raw/wikidata/Q4802691.json",
-     "credit": "wikidata"
-    }
-   },
-   "era": {
-    "value": "acharonei_zmanenu",
-    "src": [
-     "editorial"
-    ]
-   },
-   "fields": {
-    "name": {
-     "value": "רבי אריה שטרן",
-     "src": [
-      "wikipedia",
-      "wikidata"
-     ]
-    },
-    "known_as": [],
-    "honorific": {
-     "value": "זצ\"ל",
-     "src": [
-      "editorial"
-     ]
-    },
-    "generation": null,
-    "region": [
-     {
-      "value": "ארץ ישראל",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "born": {
-     "hebrew": {
-      "value": "י\"א בכסלו ה'תש\"ה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "1944",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": {
-      "value": "תל אביב",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     }
-    },
-    "died": {
-     "hebrew": {
-      "value": "כ' באייר ה'תשפ\"ו",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     "gregorian": {
-      "value": "2026",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     "place": null
-    },
-    "buried": null,
-    "roles": [
-     {
-      "value": "הרב הראשי האשכנזי של ירושלים",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ]
-     },
-     {
-      "value": "ראש מכון הלכה ברורה ובירור הלכה",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ראש ישיבת הדרום ברחובות",
-      "src": [
-       "wikipedia"
-      ]
-     },
-     {
-      "value": "ר\"מ בישיבת מרכז הרב",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "teachers": [
-     {
-      "value": "רבי צבי יהודה הכהן קוק",
-      "src": [
-       "wikipedia",
-       "wikidata"
-      ],
-      "ref": "Q2704231"
-     },
-     {
-      "value": "רבי יהודה קולודצקי",
-      "src": [
-       "wikipedia"
-      ],
-      "ref": "Q7062915"
-     },
-     {
-      "value": "רבי אפרים בורודיאנסקי",
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "students": [],
-    "family": [],
-    "works": [
-     {
-      "value": {
-       "title": "הלכה ברורה ובירור הלכה",
-       "description": "סיכומי שיטות הראשונים והאחרונים על סדר סוגיות הש\"ס; עורכו הראשי"
-      },
-      "src": [
-       "wikipedia"
-      ]
-     }
-    ],
-    "mentioned_in": null,
-    "summary": {
-     "value": "רבה של ירושלים ומרבני ישיבת מרכז הרב. למד בישיבת חברון ובמרכז הרב, ובבקשת רבו הרב צבי יהודה הכהן קוק ייסד בשנת תש\"ל את מכון \"הלכה ברורה ובירור הלכה\" ועמד בראשו, כעורך ראשי של סיכומי שיטות הראשונים והאחרונים על סוגיות הש\"ס. הרביץ תורה בישיבות רבות, עמד בראש ישיבת הדרום, שימש עשרות שנים רב קהילה בירושלים, ובשנת 2014 נבחר לרב הראשי האשכנזי של העיר.",
-     "src": [
-      "wikipedia"
-     ]
-    },
-    "remember": null
-   },
-   "review": {
-    "status": "draft",
-    "flags": [
-     "תאריך הפטירה הלועזי: במאמר 6 במאי 2026, בתיבת המידע 7 במאי; נרשמה השנה בלבד.",
-     "עמדותיו הציבוריות והוויכוח על בחירתו הושמטו במכוון."
     ],
     "written": "2026-10-05"
    }
