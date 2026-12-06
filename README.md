@@ -13,7 +13,11 @@ with the bundle embedded, which opens directly in a browser.
 
 ## Otzaria edition
 
-The edition publishes a reviewed selection of cards. `config/publication-exclusions.json`
+[מדיניות הבחירה והניסוח](docs/editorial-policy.md) מסבירה כיצד להכריע בהצעת מקור חדש,
+מה מביאים לבדיקת עורך וכיצד מתעדים את ההנמקה. [דוחות ההכרעה לפי מהדורה](docs/reviews/README.md)
+מציגים את הכרטיסים שהוסרו ואת המועמדים שטרם פורסמו, עם הנימוק והמקור לכל אישיות.
+
+The edition publishes a reviewed selection of cards. [The exclusion registry](config/publication-exclusions.json)
 records stable person IDs, the documented public role and its source. Family ties,
 a passing mention or a category alone do not establish a representative role.
 The source snapshots remain available for verification. The viewer and all release
@@ -32,7 +36,7 @@ and historical information in other biographies. Otzaria publishes its own relea
 | Public Otzaria correction reports | factual corrections; see `CREDITS.md` | manually reviewed corrections with a pinned report snapshot |
 
 Each source both proposes people and adds facts: a sage known only from one
-Toldot page or one Seder HaDorot row gets a (short) card too. See
+Toldot page or one Seder HaDorot row can receive a short card after identity and scope checks. See
 `CREDITS.md` for attribution.
 
 ## Layout
@@ -117,10 +121,10 @@ the same checks on pull requests and on `main`. You can also run them manually.
 Publication requires a release and **GitHub Actions** as the publishing source
 under **Settings → Pages**. Pull requests build, check and archive the viewer.
 
-`.github/workflows/mirror-release.yml` runs every six hours in a fork (for
-example Otzaria/toldot-gedolei-yisrael) and copies the parent's latest
-release into it, since syncing a fork does not copy releases. In the parent
-it does nothing. Actions must be enabled once in the fork's Actions tab.
+Otzaria publishes its own reviewed catalogue through `release.yml`. The app
+consumes that release independently of Pages. The scheduled
+`.github/workflows/mirror-release.yml` may copy the parent release in other
+forks. Its repository guard skips Otzaria.
 
 Fetching needs an unfiltered network (NetFree blocks the Wikipedia API and
 some article pages). Everything after fetching works offline from `data/raw`.
@@ -128,7 +132,8 @@ some article pages). Everything after fetching works offline from `data/raw`.
 ## Replacing a source
 
 ```
-# disable it in config/sources.json, then:
+# See docs/editorial-policy.md for existing decisions and new identities.
+# Disable the old source in config/sources.json, then:
 python scripts/resolve.py && python scripts/scope.py
 python scripts/prune.py --drop wikipedia      # keeps facts other sources support
 python scripts/fetch.py --people all          # with the new source enabled

@@ -35,7 +35,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import names  # noqa: E402
-from publication import EXCLUSIONS  # noqa: E402
+from publication import blocked_targets  # noqa: E402
 from resolve import eras_compatible  # noqa: E402
 from sources import wikidata  # noqa: E402
 
@@ -123,6 +123,8 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     paths = sorted(ENTRIES.glob("*.json"))
+    people = json.loads(PEOPLE.read_text(encoding="utf-8"))
+    blocked = blocked_targets(people, (p.stem for p in paths))
     if args.entry:
         requested = set(args.entry)
         missing = requested - {p.stem for p in paths}
@@ -130,7 +132,6 @@ def main(argv=None):
             ap.error("unknown entry IDs: " + ", ".join(sorted(missing)))
         paths = [p for p in paths if p.stem in requested]
 
-    people = json.loads(PEOPLE.read_text(encoding="utf-8"))
     by_qid = {p["links"]["wikidata"]: pid for pid, p in people.items() if p["links"].get("wikidata")}
     by_key, by_loose = {}, {}
     for pid, p in people.items():
@@ -209,7 +210,7 @@ def main(argv=None):
                                                           for p in sorted(name_hits | wd_hits)[:6])])
                 # Resolve against the full registry first, so an excluded namesake
                 # cannot cause a link to be reassigned to a different person.
-                if ref in EXCLUSIONS:
+                if ref in blocked:
                     ref = None
                 if ref and how:
                     stats[how] += 1

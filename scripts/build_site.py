@@ -17,7 +17,7 @@ import re
 from datetime import date
 from pathlib import Path
 
-from publication import EXCLUSIONS, remove_excluded_refs
+from publication import blocked_targets, is_publishable, remove_excluded_refs
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRIES = ROOT / "data" / "entries"
@@ -50,12 +50,15 @@ def sort_key(e):
 
 
 def build_bundle(release=None):
+    people = json.loads((ROOT / "data" / "people.json").read_text(encoding="utf-8"))
+    paths = sorted(ENTRIES.glob("*.json"))
+    blocked = blocked_targets(people, (path.stem for path in paths))
     entries = []
-    for path in sorted(ENTRIES.glob("*.json")):
+    for path in paths:
         entry = json.loads(path.read_text(encoding="utf-8"))
-        if entry["id"] in EXCLUSIONS:
+        if not is_publishable(entry["id"], people):
             continue
-        remove_excluded_refs(entry["fields"])
+        remove_excluded_refs(entry["fields"], blocked)
         entries.append(entry)
     entries.sort(key=sort_key)
     used = {s["credit"] for e in entries for s in e["sources"].values()}

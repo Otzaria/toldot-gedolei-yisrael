@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from publication import EXCLUSIONS  # noqa: E402
+from publication import EXCLUSIONS, is_publishable  # noqa: E402
 from sources import seder_hadorot_segron  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -121,7 +121,8 @@ def provenance(entry, errors, warnings):
     used = set()
     all_claims = list(claims(entry.get("fields", {}))) + [("era", entry.get("era", {}))]
     for path, claim in all_claims:
-        if claim.get("ref") in EXCLUSIONS:
+        ref = claim.get("ref")
+        if ref in EXCLUSIONS or (ref and not is_publishable(ref, PEOPLE) and (ENTRIES / f"{ref}.json").is_file()):
             errors.append(f"{path}: ref to excluded publication entry {claim['ref']}")
         if claim.get("ref") and PEOPLE and claim["ref"] not in PEOPLE:
             warnings.append(f"{path}: ref {claim['ref']!r} is not in data/people.json")
@@ -175,8 +176,8 @@ def validate(path):
         entry = json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as err:
         return [f"invalid JSON: {err}"], []
-    if entry.get("id") in EXCLUSIONS:
-        errors.append("card is excluded from Otzaria publication")
+    if not is_publishable(entry.get("id"), PEOPLE):
+        errors.append("card is not approved for Otzaria publication (see docs/editorial-policy.md)")
     check(entry, SCHEMA, "$", errors)
     if entry.get("id") != path.stem:
         errors.append(f"id {entry.get('id')!r} does not match file name")

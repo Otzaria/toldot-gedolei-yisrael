@@ -16,14 +16,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import validate  # noqa: E402
+from publication import is_publishable  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
     entry = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-    if entry["id"] in validate.EXCLUSIONS:
-        sys.exit(f"{entry['id']}: excluded from Otzaria publication")
+    if not is_publishable(entry["id"], validate.PEOPLE):
+        sys.exit(f"{entry['id']}: not approved for Otzaria publication (see docs/editorial-policy.md)")
     target = ROOT / "data" / "entries" / f"{entry['id']}.json"
     tmp = target.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(entry, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

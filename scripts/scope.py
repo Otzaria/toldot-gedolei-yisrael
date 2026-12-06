@@ -3,14 +3,13 @@
 Usage:
     python scripts/scope.py
 
-resolve.py already drops people whose Wikidata religion or Hebrew description
-marks them as non-Orthodox. This pass reads the categories of the downloaded
-Wikipedia articles and sets `scope` on every person in data/people.json:
+resolve.py records preliminary source filtering in the identity report. It
+preserves identities with existing decisions. This pass reviews available
+source cues and writes `scope` on every person in data/people.json:
     "ok"        in scope
-    "excluded"  a category marks him as outside the scope (reason in scope_reason)
-    "review"    Acharonim / Acharonei Zmanenu with no positive Orthodox signal:
-                listed in data/review/scope-review.csv for a human decision
-Decisions: data/review/scope-overrides.json  {"<person id>": "ok" | "excluded"}.
+    "excluded"  confirmed editorial exclusion or a prior explicit override
+    "review"    new or uncertain identity: data/review/scope-review.csv
+See docs/editorial-policy.md for sources, prior decisions and review overrides.
 Only people with scope "ok" are selected for writing.
 """
 
@@ -22,7 +21,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from publication import EXCLUSIONS  # noqa: E402
+from publication import EXCLUSIONS, HISTORICAL_ORIGINS, MODERN_ERAS, NEW_CANDIDATE  # noqa: E402
+from resolve import scope_exclusion  # noqa: E402
 from sources import wikipedia  # noqa: E402
 from sources.common import raw_path  # noqa: E402
 
@@ -49,42 +49,65 @@ TRADITIONAL_COMMUNITY = re.compile(r"מרוקא|תוניס|תימני|תימן|�
 POSITIVE_DESCRIPTION = re.compile(r"ראש ישיבה|ראש ישיבת|אדמו\"ר|פוסק|דיין|מקובל|חסיד|חרדי|ליטאי|גאון|צדיק|מגיד|"
                                   r"רב העיר|רבה של|רב הקהילה|אב בית הדין|אב\"ד|משגיח|חכם|מחבר ספרי|מחכמי|מו\"ץ|"
                                   r"מורה צדק|ספרות תורנית|פרשן")
-MODERN = {"acharonim", "acharonei_zmanenu"}
+
+
+def recorded_decision(record):
+    # Older runs stored only a status string.
+    if isinstance(record, str):
+        status, reason = record, "override"
+    else:
+        status, reason = record["status"], record["reason"].strip()
+        if not reason:
+            raise ValueError("scope override requires a reason")
+        if status in {"ok", "excluded"} and not str(record.get("source") or "").strip():
+            raise ValueError("confirmed scope override requires a source")
+    if status not in {"ok", "excluded", "review"}:
+        raise ValueError(f"unknown scope decision: {status!r}")
+    return status, reason
 
 
 def main():
     people = json.loads(PEOPLE.read_text(encoding="utf-8"))
     overrides = json.loads(OVERRIDES.read_text(encoding="utf-8")) if OVERRIDES.exists() else {}
     scope_path, _ = raw_path("wikidata", "_scope.json")
-    descriptions = {q: v.get("description") or "" for q, v in
-                    json.loads(scope_path.read_text(encoding="utf-8")).items()} if scope_path.exists() else {}
+    scope_data = json.loads(scope_path.read_text(encoding="utf-8")) if scope_path.exists() else {}
     counts, review = {}, []
     for pid, p in people.items():
         _, wikitext = wikipedia.load(pid)
         cats = [c.strip() for c in CATEGORY.findall(wikitext or "")]
-        desc = descriptions.get(p["links"].get("wikidata"), "")
+        qid = p["links"].get("wikidata")
+        desc = scope_data.get(qid, {}).get("description") or ""
+        upstream_cue = scope_exclusion(qid, scope_data)
+        published = p.get("scope") == "ok" and (PEOPLE.parent / "entries" / f"{pid}.json").is_file()
         bad = [c for c in cats if EXCLUDE.search(c)]
         if pid in EXCLUSIONS:
             scope, reason = "excluded", EXCLUSIONS[pid]["reason"]
         elif pid in overrides:
-            scope, reason = overrides[pid], "override"
-        elif bad:
-            scope, reason = "excluded", f"category: {bad[0]}"
-        elif p["era"] in MODERN and p["origin"] == "wikidata" and not (
+            scope, reason = recorded_decision(overrides[pid])
+        elif p.get("scope_reason") == NEW_CANDIDATE or p["origin"] not in HISTORICAL_ORIGINS:
+            scope, reason = "review", NEW_CANDIDATE
+        elif p.get("scope") == "review":
+            scope, reason = "review", p.get("scope_reason") or "awaiting editorial decision"
+        elif bad or upstream_cue:
+            # A source cue invites inspection. It cannot by itself revoke a published card.
+            cue = f"category: {bad[0]}" if bad else upstream_cue
+            scope, reason = ("ok" if published else "review"), f"verify source: {cue}"
+        elif p["era"] in MODERN_ERAS and p["origin"] == "wikidata" and not (
                 any(POSITIVE_CATEGORY.search(c) for c in cats) or POSITIVE_DESCRIPTION.search(desc)
                 or (desc.startswith("רב") and TRADITIONAL_COMMUNITY.search(desc))
                 or any(c.startswith("רבנים") and TRADITIONAL_COMMUNITY.search(c) for c in cats)):
-            scope, reason = "review", "no Orthodox signal"
-            review.append([pid, p["name"], p["era"], p["died_ce"] or "", desc, " | ".join(cats[:12])])
+            scope, reason = ("ok" if published else "review"), "no Orthodox signal"
         else:
             scope, reason = "ok", ""
+        if scope == "review" or (published and (reason.startswith("verify source:") or reason == "no Orthodox signal")):
+            review.append([pid, p["name"], p["era"], p["died_ce"] or "", desc, " | ".join(cats[:12]), reason])
         p["scope"], p["scope_reason"] = scope, reason
         counts[scope] = counts.get(scope, 0) + 1
     PEOPLE.write_text(json.dumps(people, ensure_ascii=False, indent=1), encoding="utf-8")
     REVIEW.mkdir(parents=True, exist_ok=True)
     with open(REVIEW / "scope-review.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["id", "name", "era", "died_ce", "description", "categories"])
+        w.writerow(["id", "name", "era", "died_ce", "description", "categories", "reason"])
         w.writerows(review)
     excluded = [(pid, p["name"], p["scope_reason"]) for pid, p in people.items() if p["scope"] == "excluded"]
     print(f"scope: {counts}")

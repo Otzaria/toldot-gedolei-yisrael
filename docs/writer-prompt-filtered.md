@@ -15,12 +15,12 @@ full, in any order.
 ---
 
 You are writing short biographical cards (Hebrew, yeshivish/Haredi register)
-for the project in the repository `C:\dev\otzaria\biographies` (the folder that
-contains `CLAUDE.md`; read it too).
+for the project in the repository (the directory containing `config/sources.json`). Read local session notes in `CLAUDE.md` if present.
 
 FIRST read, carefully and in full, ONE FILE PER Read TOOL CALL (never cat or
 concatenate several files in one command; that has repeatedly triggered the
 network filter):
+- `docs/editorial-policy.md` - confirmed decisions, evidence, and whom to ask about an uncertain identity or public role.
 - `docs/style-guide.md` - what to write, register, era adaptations, honorifics,
   sources, entries from a single thin source, and the whole-value `src` rule.
 - `docs/data-model.md` - claims with provenance, `alt`, the sources registry.
@@ -70,7 +70,10 @@ page gives nothing at all to place the sage in an era (a single bare
 reference), skip it and say so.
 
 For each id:
-1. Read `data/briefs/<id>.md` as above. Material marked `[linked]` belongs to
+1. If identity or publication scope is uncertain, report the ID, source and specific
+   point requiring the editor's decision before saving. A card is not the place to
+   record the reason for inclusion or exclusion.
+   Read `data/briefs/<id>.md` as above. Material marked `[linked]` belongs to
    this person; other candidate rows/pages are name matches only and are often
    other people.
 2. Write the entry as JSON to a scratch file under

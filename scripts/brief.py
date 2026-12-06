@@ -100,6 +100,15 @@ def build(eid, meta):
         }
 
     lines += [f"# {title}", "", f"- id: {eid}", f"- era (requested): {meta['era']}"]
+    lines += [
+        "",
+        "Before writing, read the [edition policy](https://github.com/Otzaria/toldot-gedolei-yisrael/blob/main/docs/editorial-policy.md) "
+        "and the [style guide](https://github.com/Otzaria/toldot-gedolei-yisrael/blob/main/docs/style-guide.md).",
+        "Check the person's identity against their dates, place, or works. Cite the source for each fact or public role. "
+        "A shared name, family connection, or catalogue category alone does not establish a role. "
+        "Preserve qualifications on dates and use factual wording. Report an uncertain identity or public role "
+        "to the editor before saving a card.",
+    ]
     if meta.get("article_missing"):
         lines.append(f"- NOTE: no article text available ({meta['article_missing']}); write from the other sources only")
     lines += [

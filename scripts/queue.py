@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import brief  # noqa: E402
 import validate  # noqa: E402
-from publication import EXCLUSIONS  # noqa: E402
+from publication import is_publishable  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "data" / "work"
@@ -86,7 +86,7 @@ def in_scope():
     people = load_json(ROOT / "data" / "people.json", {})
     index = load_json(ROOT / "data" / "index.json", {})
     return {pid: p for pid, p in people.items()
-            if p.get("scope") == "ok" and pid in index and pid not in EXCLUSIONS}
+            if pid in index and is_publishable(pid, people)}
 
 
 def era_key(p):
