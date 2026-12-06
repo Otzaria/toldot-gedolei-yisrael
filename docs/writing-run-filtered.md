@@ -1,9 +1,14 @@
 # Writing run on a filtered network - orchestrator guide
 
+Use [the edition’s decision and wording guide](editorial-policy.md) for each
+batch. If a writer reports a doubtful identity, record its source key for identity
+review. For a doubtful public role, record the person ID, evidence and unresolved
+question in scope review. A parked attempt alone does not survive a fresh intake.
+
 How a Claude Code session drives the writer agents, as learned in the runs of
 2026-10-05/06 (about 3,700 entries, behind NetFree). Give this file to any new
-session that continues the run. It extends `docs/writing-run.md`; read that,
-`CLAUDE.md` and `README.md` first.
+session that continues the run. Read `docs/writing-run.md` and `README.md` first,
+along with `CLAUDE.md` if local session notes are available.
 
 ## The setup in one paragraph
 
@@ -123,9 +128,10 @@ decision. Status on request:
 
 Collected in `data/review/writing-run-notes.md`. The main ones:
 
-1. Scope exclusions for people that `scope.py` marked in scope but the writers
-   found out of scope (academics, a comedian, politicians) - add to
-   `data/review/scope-overrides.json`.
+1. Writers' proposed scope changes go to the editor with identity and sources.
+   Persist a pending review in `data/review/scope-overrides.json`. For a confirmed
+   publication exclusion update `config/publication-exclusions.json` with the
+   reason and source as described in [the editorial policy](editorial-policy.md).
 2. Duplicates to merge in `data/review/overrides.json` (single Seder HaDorot
    rows and Toldot pages of people who already have an entry).
 3. Wrong registry links (for example a modern rabbi linked to a Toldot page of

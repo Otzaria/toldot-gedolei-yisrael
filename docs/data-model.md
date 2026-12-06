@@ -7,6 +7,12 @@ first time.
 
 ## Who is in the collection: the people registry
 
+[Otzaria’s editorial policy](editorial-policy.md) describes how to check identities,
+record a decision and verify that an imported source preserves it. A linked person
+keeps the canonical ID. A new adapter’s name-only match goes to identity review,
+even when there is only one possible match. Existing adapters also send a
+possible namesake of an excluded person for review.
+
 Every source can contribute people, not only facts. `scripts/resolve.py`
 collects proposals from all enabled sources (Wikidata candidates, Toldot
 Tannaim veAmoraim biography pages, Seder HaDorot person rows), merges those

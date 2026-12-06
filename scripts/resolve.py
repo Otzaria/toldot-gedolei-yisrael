@@ -34,6 +34,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import names  # noqa: E402
+from publication import EXCLUSIONS, HISTORICAL_ORIGINS, MODERN_ERAS, NEW_CANDIDATE  # noqa: E402
 from sources.common import http_json, raw_path  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -95,7 +96,7 @@ def scope_exclusion(qid, scope_data):
     info = scope_data.get(qid)
     if not info:
         return None
-    if set(info["religion"]) & NON_ORTHODOX_RELIGIONS:
+    if set(info.get("religion") or ()) & NON_ORTHODOX_RELIGIONS:
         return "religion"
     m = NON_ORTHODOX_DESCRIPTION.search(info.get("description") or "")
     return f"description: {m.group(0)}" if m else None
@@ -170,6 +171,7 @@ class Registry:
         # re-runs. Only the creating key may claim an id: a key that was merely
         # linked to a person must never inherit (and overwrite) that person.
         self.previous = {p["origin_key"]: pid for pid, p in previous.items() if p.get("origin_key")}
+        self.previous_people = previous
 
     def add(self, prop):
         pid = self.previous.get(prop["key"], prop["id"])
@@ -180,6 +182,12 @@ class Registry:
             "names": sorted(set([prop["name"]] + prop["aliases"])), "born_ce": prop["born_ce"],
             "died_ce": prop["died_ce"], "links": {}, "source_keys": [],
         }
+        old = self.previous_people.get(pid, {})
+        if old.get("origin_key") == prop["key"] and old.get("scope"):
+            person["scope"] = old["scope"]
+            person["scope_reason"] = old.get("scope_reason", "")
+        elif prop["source"] not in HISTORICAL_ORIGINS or not prop["era"] or prop["era"] in MODERN_ERAS:
+            person.update(scope="review", scope_reason=NEW_CANDIDATE)
         self.people[pid] = person
         self.link(pid, prop)
         return pid
@@ -216,8 +224,9 @@ class Registry:
         scored = []
         for pid in {pid for k in prop_keys for pid in index.get(k, ())}:
             p = self.people[pid]
-            if prop["source"] in {k.split(":")[0] for k in p["source_keys"]} and prop["source"] not in SAME_SOURCE_MERGE:
-                continue  # two items of the same source are different people
+            same_source = any(k.split(":", 1)[0] == prop["source"] for k in p["source_keys"])
+            if same_source and prop["source"] not in SAME_SOURCE_MERGE and pid not in EXCLUSIONS:
+                continue  # A denied namesake remains a candidate for human review, never an automatic merge.
             if not eras_compatible(p["era"], prop["era"]):
                 continue
             if p["died_ce"] and prop["died_ce"] and abs(p["died_ce"] - prop["died_ce"]) > MAX_YEAR_GAP:
@@ -234,6 +243,8 @@ class Registry:
 def main():
     previous = json.loads(PEOPLE.read_text(encoding="utf-8")) if PEOPLE.exists() else {}
     overrides = json.loads(OVERRIDES.read_text(encoding="utf-8")) if OVERRIDES.exists() else {}
+    scope_file = REVIEW / "scope-overrides.json"
+    scope_decisions = json.loads(scope_file.read_text(encoding="utf-8")) if scope_file.exists() else {}
     enabled = {k for k, v in json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8")).items()
                if v.get("enabled")}
     exclude = json.loads((ROOT / "config" / "exclude.json").read_text(encoding="utf-8"))
@@ -250,20 +261,34 @@ def main():
             decision = overrides.get(prop["key"])
             if prop["key"] in exclude["keys"] or prop.get("row_type") in exclude.get("seder_hadorot_segron_types", []):
                 decision = "skip"
-            if prop.get("exclude") and decision not in ("new",):
-                action, target = f"excluded ({prop['exclude']})", ""
-            elif decision == "skip":
+            external_id = prop["links"].get("wikidata")
+            if decision == "skip":
                 action, target = "skipped", ""
-            elif decision == "new" or source == "wikidata":
+            elif prop["source"] != "wikidata" and external_id in EXCLUSIONS:
+                # An adapter has supplied the stable identity, independent of its local ID or spelling.
+                if external_id in reg.people:
+                    reg.link(external_id, prop)
+                action, target = "publication excluded (linked identity)", external_id
+            elif (prop.get("exclude") and decision != "new" and prop["id"] not in scope_decisions
+                  and prop["id"] not in EXCLUSIONS and prop["id"] not in previous):
+                action, target = f"excluded ({prop['exclude']})", ""
+            elif decision == "new" or prop["source"] == "wikidata":
                 action, target = "new", reg.add(prop)
             elif decision:
                 reg.link(decision, prop)
                 action, target = "linked (override)", decision
+            elif external_id:
+                if external_id in reg.people:
+                    reg.link(external_id, prop)
+                    action, target = "linked (source identity)", external_id
+                else:
+                    action, target = "new", reg.add(prop)
             else:
                 cands = reg.candidates(prop)
                 if not cands:
                     action, target = "new", reg.add(prop)
-                elif len(cands) == 1 or cands[0][0] > cands[1][0]:
+                elif prop["source"] in HISTORICAL_ORIGINS and not any(pid in EXCLUSIONS for _, pid in cands) and (
+                        len(cands) == 1 or cands[0][0] > cands[1][0]):
                     reg.link(cands[0][1], prop)
                     action, target = "linked", cands[0][1]
                 else:

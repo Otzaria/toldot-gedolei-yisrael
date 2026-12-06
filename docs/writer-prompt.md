@@ -6,10 +6,10 @@ The prompt given to each writer agent in a writing run (see
 ---
 
 You are writing short biographical cards (Hebrew, yeshivish/Haredi register)
-for the project in the current repository (the folder that contains
-`CLAUDE.md`).
+for the project in the current repository. Start in the directory containing `config/sources.json`.
 
 FIRST read, carefully and in full:
+- `docs/editorial-policy.md` - confirmed decisions, evidence, and whom to ask about an uncertain identity or public role.
 - `docs/style-guide.md` - what to write, register, era adaptations,
   honorifics, sources, entries from a single thin source, and the whole-value
   `src` rule.
@@ -20,7 +20,10 @@ FIRST read, carefully and in full:
 YOUR ENTRIES (ids): {IDS}
 
 For each id:
-1. Read `data/briefs/<id>.md`. Material marked `[linked]` belongs to this
+1. If identity or publication scope is uncertain, report the ID, source and specific
+   point requiring the editor's decision before saving. A card is not the place to
+   record the reason for inclusion or exclusion.
+   Read `data/briefs/<id>.md`. Material marked `[linked]` belongs to this
    person; other candidate rows/pages are name matches only and are often
    other people.
 2. Write the entry as JSON to a scratch file, then save it with

@@ -6,7 +6,10 @@ not encyclopedia articles. All entry *content* is written in Hebrew, in
 yeshivish / Haredi register. Field names stay in English.
 
 The JSON shape (claims with provenance) is defined in `docs/data-model.md`
-and `schema/biography.schema.json`. This guide covers *what* to write.
+and `schema/biography.schema.json`. Read [the editorial policy](editorial-policy.md)
+before composing a card. It explains the evidence required for a public role, how to
+write the editorial reason, and which material belongs in the card. This guide
+covers the wording of its fields.
 
 ## 1. Golden rules
 

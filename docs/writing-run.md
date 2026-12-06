@@ -1,7 +1,12 @@
 # Writing run
 
+Use [the edition’s decision and wording guide](editorial-policy.md) for each
+batch. If a writer reports a doubtful identity, record its source key for identity
+review. For a doubtful public role, record the person ID, evidence and unresolved
+question in scope review. A parked attempt alone does not survive a fresh intake.
+
 How a Claude Code session drives the writer agents, resumably. Run it from a
-Claude Code session opened in this repository (it reads `CLAUDE.md`). On a
+Claude Code session opened in this repository. Consult `CLAUDE.md` if the local checkout supplies it. On a
 filtered network (NetFree), follow `docs/writing-run-filtered.md`, which
 builds on this file with `scripts/cycle.py` and `docs/writer-prompt-filtered.md`.
 
