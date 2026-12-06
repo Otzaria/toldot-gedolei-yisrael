@@ -12,6 +12,15 @@ loads the latest release. Locally, `dist/biographies.json` is the bundle and
 `site/index.html` is the viewer with the bundle embedded, which opens
 directly in a browser.
 
+## Otzaria edition
+
+The edition publishes a reviewed selection of cards. `config/publication-exclusions.json`
+records stable person IDs, the documented public role and its source. Family ties,
+a passing mention or a category alone do not establish a representative role.
+The source snapshots remain available for verification. The viewer and all release
+formats omit the selected cards and drop links to them while preserving the names
+and historical information in other biographies. Otzaria publishes its own releases.
+
 ## Sources
 
 | Source | License | Provides |

@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from publication import EXCLUSIONS  # noqa: E402
 from sources import wikipedia  # noqa: E402
 from sources.common import raw_path  # noqa: E402
 
@@ -63,7 +64,9 @@ def main():
         cats = [c.strip() for c in CATEGORY.findall(wikitext or "")]
         desc = descriptions.get(p["links"].get("wikidata"), "")
         bad = [c for c in cats if EXCLUDE.search(c)]
-        if pid in overrides:
+        if pid in EXCLUSIONS:
+            scope, reason = "excluded", EXCLUSIONS[pid]["reason"]
+        elif pid in overrides:
             scope, reason = overrides[pid], "override"
         elif bad:
             scope, reason = "excluded", f"category: {bad[0]}"
