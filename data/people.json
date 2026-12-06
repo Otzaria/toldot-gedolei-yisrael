@@ -39848,8 +39848,8 @@
   "source_keys": [
    "wikidata:Q78889"
   ],
-  "scope": "ok",
-  "scope_reason": ""
+  "scope": "excluded",
+  "scope_reason": "כיהן כרב הראשי הליברלי בווינה ופיתח את דרשת בית הכנסת במסגרת זו."
  },
  "Q132528542": {
   "id": "Q132528542",
@@ -45848,8 +45848,8 @@
   "source_keys": [
    "wikidata:Q609273"
   ],
-  "scope": "ok",
-  "scope_reason": ""
+  "scope": "excluded",
+  "scope_reason": "ניהל בשנים 1907–1913 את בית המדרש לרבנים הנאולוגי בבודפשט."
  },
  "Q117319160": {
   "id": "Q117319160",
