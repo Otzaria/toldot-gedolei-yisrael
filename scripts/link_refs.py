@@ -72,6 +72,49 @@ RELATION_WORDS = re.compile(
     r"^(אביו|אמו|בנו|בניו|בתו|אחיו|אחותו|חמיו|חותנו|חתנו|גיסו|דודו|נכדו|אשתו|רעייתו|רבו|תלמידו|בן אחיו|בן אחותו)\s+")
 
 
+# Name matching alone must not link people who cannot have known each other.
+# The registry fallback (never a Wikidata-backed link, never an override) also
+# requires plausible years when both people have them. Gaps are in years between
+# births (a missing birth year is estimated from the death year, with a margin).
+# Descendant/ancestor relations ("מצאצאיו", "מזרע ...") span any number of
+# generations and are not checked.
+YEAR_GAP = {"teachers": 110, "students": 110}
+# Direct relations; generous on purpose, so only impossible pairs are rejected.
+FAMILY_YEAR_GAP = {
+    "אביו": 130, "אביה": 130, "אמו": 130, "אמה": 130, "בנו": 130, "בנה": 130, "בניו": 130,
+    "בתו": 130, "בתה": 130, "בנותיו": 130, "אחיו": 130, "אחיה": 130, "אחותו": 130, "אחותה": 130,
+    "אשתו": 130, "רעייתו": 130, "בעלה": 130, "חמיו": 130, "חותנו": 130, "חתנו": 130, "גיסו": 130,
+    "סבו": 150, "נכדו": 150, "דודו": 130, "בן אחיו": 130, "בן אחותו": 130,
+}
+ESTIMATE_MARGIN = 30
+LINEAGE_RELATION = re.compile(r"צאצא|מזרע")
+
+
+def birth_year(person):
+    """(year, estimated) or (None, False) when the registry has no usable year."""
+    if person.get("born_ce") is not None:
+        return person["born_ce"], False
+    if person.get("died_ce") is not None:
+        return person["died_ce"] - 65, True
+    return None, False
+
+
+def years_compatible(source, other, field, relation=None):
+    """False only when both birth years are known/estimated and too far apart."""
+    if field == "family":
+        if not relation or LINEAGE_RELATION.search(relation):
+            return True
+        limit = FAMILY_YEAR_GAP.get(names.fold(relation))
+    else:
+        limit = YEAR_GAP.get(field)
+    if limit is None:
+        return True
+    (a, ea), (b, eb) = birth_year(source), birth_year(other)
+    if a is None or b is None:
+        return True
+    return abs(a - b) <= limit + ESTIMATE_MARGIN * (ea or eb)
+
+
 def mentioned_name(text):
     """The person's name inside a claim value: no relation word, no description."""
     text = re.sub(r"\([^)]*\)", " ", names.fold(text))
@@ -202,7 +245,9 @@ def main(argv=None):
                         # Era filtering must not break a tie between explicitly
                         # linked, same-named relatives.
                         if (len(reg_hits) == 1 and not blocked_family
-                                and not (field == "family" and len(wd_hits) > 1)):
+                                and not (field == "family" and len(wd_hits) > 1)
+                                and years_compatible(people.get(eid, {}), people[next(iter(reg_hits))], field,
+                                                     claim["value"]["relation"] if field == "family" else None)):
                             ref, how = reg_hits.pop(), "registry"
                         else:
                             unresolved.append([eid, field, display, mentioned_name(texts[0]),
