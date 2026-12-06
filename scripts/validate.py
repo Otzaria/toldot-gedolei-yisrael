@@ -184,7 +184,12 @@ def validate(path):
 def validate_work_books():
     errors = []
     works = json.loads((ROOT / "config" / "work_books.json").read_text(encoding="utf-8"))["works"]
+    if not isinstance(works, dict):
+        return ["works must be an object keyed by entry ID"]
     for entry_id, linked in works.items():
+        if not isinstance(linked, dict):
+            errors.append(f"{entry_id}: expected an object keyed by work title")
+            continue
         path = ENTRIES / f"{entry_id}.json"
         if not path.exists():
             errors.append(f"{entry_id}: no such entry")
@@ -193,7 +198,9 @@ def validate_work_books():
         for title, books in linked.items():
             if title not in titles:
                 errors.append(f"{entry_id}: no work titled {title!r}")
-            if not books or len(set(books)) != len(books) or not all(isinstance(b, str) and b.strip() == b and b for b in books):
+            if (not isinstance(books, list) or not books
+                    or not all(isinstance(b, str) and b.strip() == b and b for b in books)
+                    or len(set(books)) != len(books)):
                 errors.append(f"{entry_id}: {title!r} needs distinct, non-empty book titles")
     return errors
 
