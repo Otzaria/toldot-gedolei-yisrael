@@ -126,6 +126,8 @@ class RegeneratedEntriesTests(unittest.TestCase):
     def test_reviewed_links_are_kept(self):
         self.assertIn("Q319062", self.refs("Q55649549", "teachers"))  # older disciple of the Baal Shem Tov
         self.assertIn("Q2778204", self.refs("Q11715126", "family"))
+        self.assertIn("Q6988062", self.refs("Q2895441", "family"))  # the Spinka son, not a namesake
+        self.assertIn("Q18121715", self.refs("Q13811467", "teachers"))  # Shraga Feivel of Gritza
 
 
 if __name__ == "__main__":
