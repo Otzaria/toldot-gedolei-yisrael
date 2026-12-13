@@ -153,13 +153,17 @@ unresolved candidates against the raw sources before adding an override.
 Teacher/student matching keeps its name-and-era fallback.
 
 A name match without relation evidence is also dropped when the two birth
-years are too far apart for the relation: 110 years, or 150 for a
-grandparent. This applies to teachers, students, and relations that start
-with a relation word in `FAMILY_YEAR_GAP` (`scripts/link_refs.py`) but have
-no exact Wikidata property: "חותנו", "נכדו, בן בתו", "בנו וממלא מקומו".
+years do not fit the relation: at most 110 years apart, or 150 for a
+grandparent; a parent at least 12 years older than a child, a grandparent at
+least 24; a teacher at most 30 years younger than a student. This applies to
+teachers, students, and relations that start with a relation word in
+`FAMILY_YEAR_GAP` (`scripts/link_refs.py`) but have no exact Wikidata
+property: "חותנו", "נכדו, בן בתו", "בנו וממלא מקומו".
 A year Wikidata records only to the decade, century or millennium counts as
-every year it may mean, a missing birth year is estimated from the death
-year, and contradictory or missing years never block a link. Biblical
+every year it may mean, unless the same date also has a value precise to the
+year. A missing birth year is estimated from the death year, and
+contradictory or missing years never block a link. A verified exception,
+such as an older disciple of the Baal Shem Tov, is kept with an override. Biblical
 figures, lineage relations ("מצאצאיו") and other relation words are not
 checked.
 

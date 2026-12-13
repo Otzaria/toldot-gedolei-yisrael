@@ -78,14 +78,21 @@ RELATION_WORDS = re.compile(
 # The registry fallback for claims with no relation evidence (teachers,
 # students, relations without a Wikidata property) also requires plausible
 # years. Direct relations already need Wikidata evidence, so they are trusted.
-# Limits are the largest gap between the two birth years; descendant/ancestor
-# relations ("מצאצאיו", "מזרע ...") span any number of generations.
-YEAR_GAP = {"teachers": 110, "students": 110}
+# Each limit is the (min, max) of the other person's birth year minus this
+# person's: a teacher may be up to TEACHER_YOUNGER years younger than a student,
+# a parent is older than a child. Descendant/ancestor relations ("מצאצאיו",
+# "מזרע ...") span any number of generations.
+TEACHER_YOUNGER = 30
+YEAR_GAP = {"teachers": (-110, TEACHER_YOUNGER), "students": (-TEACHER_YOUNGER, 110)}
+PARENT, CHILD = (-110, -12), (12, 110)
 # Keyed by the relation's first words, so "בנו וממלא מקומו" is checked as "בנו".
 FAMILY_YEAR_GAP = {
-    **{relation: 110 for relation in FAMILY_PROPERTIES},
-    "חמיו": 110, "חותנו": 110, "חתנו": 110, "גיסו": 110, "דודו": 110,
-    "בן אחיו": 110, "בן אחותו": 110, "סבו": 150, "נכדו": 150,
+    **{relation: (-110, 110) for relation in FAMILY_PROPERTIES},
+    "אביו": PARENT, "אביה": PARENT, "אמו": PARENT, "אמה": PARENT,
+    "בנו": CHILD, "בנה": CHILD, "בניו": CHILD, "בתו": CHILD, "בתה": CHILD, "בנותיו": CHILD,
+    "חמיו": (-110, 110), "חותנו": (-110, 110), "חתנו": (-110, 110), "גיסו": (-110, 110),
+    "דודו": (-110, 110), "בן אחיו": (-110, 110), "בן אחותו": (-110, 110),
+    "סבו": (-150, -24), "נכדו": (24, 150),
 }
 LEADING_RELATION = re.compile(
     "^(" + "|".join(sorted(map(re.escape, FAMILY_YEAR_GAP), key=len, reverse=True)) + r")(?:[\s,]|$)")
@@ -99,10 +106,12 @@ MAX_LIFESPAN = 120
 
 
 def _year_range(year, dates):
-    """Every year the registry year or its Wikidata values may stand for."""
+    """Every year the registry year or the most precise Wikidata values may stand for."""
+    values = [v for v in dates or () if v.get("precision", 0) >= 6]
+    finest = max((min(v["precision"], 9) for v in values), default=None)
     spans = [(v["year"] - PRECISION_SPAN.get(v["precision"], 0),
               v["year"] + PRECISION_SPAN.get(v["precision"], 0))
-             for v in dates or () if v.get("precision", 0) >= 6]
+             for v in values if min(v["precision"], 9) == finest]
     if year is not None:
         spans.append(next(((lo, hi) for lo, hi in spans if lo <= year <= hi), (year, year)))
     if not spans:
@@ -124,7 +133,7 @@ def birth_range(person, facts=None):
 
 
 def year_limit(field, relation=None):
-    """Largest plausible birth-year gap for this claim, or None when it is not checked."""
+    """(min, max) of the other person's birth year minus this person's, or None when not checked."""
     if field != "family":
         return YEAR_GAP.get(field)
     folded = names.fold(relation or "")
@@ -135,14 +144,14 @@ def year_limit(field, relation=None):
 
 
 def years_compatible(source, other, field, relation=None, source_facts=None, other_facts=None):
-    """False only when the two people's birth years are certainly too far apart."""
+    """False only when no pair of possible birth years fits the relation."""
     limit = year_limit(field, relation)
     if limit is None or "mikra" in (source.get("era"), other.get("era")):
         return True
     a, b = birth_range(source, source_facts), birth_range(other, other_facts)
     if a is None or b is None:
         return True
-    return max(a[0], b[0]) - min(a[1], b[1]) <= limit
+    return b[0] - a[1] <= limit[1] and b[1] - a[0] >= limit[0]
 
 
 def mentioned_name(text):

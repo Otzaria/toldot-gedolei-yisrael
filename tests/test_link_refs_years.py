@@ -25,7 +25,14 @@ class YearsCompatibleTests(unittest.TestCase):
         self.assertFalse(link_refs.years_compatible(person(1859, 1934), person(1530, 1608), "teachers"))
 
     def test_plausible_teacher_gap_is_kept(self):
-        self.assertTrue(link_refs.years_compatible(person(1760, 1830), person(1700, 1770), "students"))
+        self.assertTrue(link_refs.years_compatible(person(1760, 1830), person(1700, 1770), "teachers"))
+        self.assertTrue(link_refs.years_compatible(person(1700, 1770), person(1760, 1830), "students"))
+
+    def test_teacher_far_younger_than_student_is_rejected(self):
+        # Shraga Feivel Mendlowitz (b. 1886) is a namesake of Yaakov David Kalish's teacher (b. 1814).
+        self.assertFalse(link_refs.years_compatible(person(1814, 1878), person(1886, 1948), "teachers"))
+        self.assertFalse(link_refs.years_compatible(person(1926, 2019), person(1860, 1936), "students"))
+        self.assertTrue(link_refs.years_compatible(person(1800, 1870), person(1820, 1890), "teachers"))
 
     def test_direct_relation_relies_on_wikidata_evidence(self):
         self.assertTrue(link_refs.years_compatible(person(1747, 1827), person(990, 1053), "family", "בנו"))
@@ -37,7 +44,16 @@ class YearsCompatibleTests(unittest.TestCase):
     def test_relation_without_wikidata_property_is_checked(self):
         self.assertFalse(link_refs.years_compatible(person(1906, 2000), person(1793, 1876), "family", "חתנו"))
         self.assertFalse(link_refs.years_compatible(person(1819, 1879), person(1200, 1275), "family", "סבו מצד אמו"))
-        self.assertTrue(link_refs.years_compatible(person(1150, 1230), person(1015, 1105), "family", "נכדו"))
+        self.assertTrue(link_refs.years_compatible(person(1015, 1105), person(1150, 1230), "family", "נכדו"))
+
+    def test_parents_and_grandparents_are_older(self):
+        self.assertFalse(link_refs.years_compatible(
+            person(1920, 1993), person(1878, 1936), "family", "בנו וממלא מקומו"))
+        self.assertTrue(link_refs.years_compatible(
+            person(1878, 1936), person(1920, 1993), "family", "בנו וממלא מקומו"))
+        self.assertFalse(link_refs.years_compatible(person(1808, 1882), person(1730, 1797), "family", "נכדו"))
+        self.assertFalse(link_refs.years_compatible(person(1906, 2003), person(1929, 2020), "family", "סבו"))
+        self.assertTrue(link_refs.years_compatible(person(1906, 2003), person(1840, 1910), "family", "סבו"))
 
     def test_relation_word_followed_by_a_comma_is_checked(self):
         self.assertFalse(link_refs.years_compatible(
@@ -66,10 +82,19 @@ class YearsCompatibleTests(unittest.TestCase):
             yochanan, yannai, "teachers", other_facts={"birth_date": dates(300, 7), "death_date": dates(300, 7)}))
 
     def test_decade_precision_and_years_before_the_common_era(self):
+        self.assertFalse(link_refs.years_compatible(person(1700, 1770), person(1820, 1890), "students"))
         self.assertTrue(link_refs.years_compatible(
-            person(1700, 1770), person(1820, 1890), "teachers", other_facts={"birth_date": dates(1820, 8)}))
+            person(1700, 1770), person(1820, 1890), "students", other_facts={"birth_date": dates(1820, 8)}))
         self.assertTrue(link_refs.years_compatible(person(-110, -10), person(-10, 70), "students"))
         self.assertFalse(link_refs.years_compatible(person(-300, -230), person(-10, 70), "students"))
+
+    def test_precise_value_outweighs_a_coarse_one(self):
+        # David HaNagid II: Wikidata has both 1335 and "+1350", century precision.
+        nagid = person(1335, 1414)
+        century = {"birth_date": dates(1350, 7)}
+        both = {"birth_date": dates(1350, 7) + dates(1335, 9)}
+        self.assertTrue(link_refs.years_compatible(person(1174, 1250), nagid, "family", "נכדו", other_facts=century))
+        self.assertFalse(link_refs.years_compatible(person(1174, 1250), nagid, "family", "נכדו", other_facts=both))
 
     def test_contradictory_years_do_not_block(self):
         # Born after death: the registry years cannot be trusted.
@@ -90,10 +115,17 @@ class RegeneratedEntriesTests(unittest.TestCase):
         self.assertNotIn("Q2407102", self.refs("Q105047007", "teachers"))
         self.assertNotIn("Q2407102", self.refs("Q105047007", "family"))
         self.assertNotIn("Q6639878", self.refs("Q472619", "teachers"))
+        self.assertNotIn("Q2903825", self.refs("Q11715126", "teachers"))  # teacher born 72 years later
+        self.assertNotIn("Q426140", self.refs("Q7192509", "family"))  # "grandson" born 78 years earlier
+        self.assertNotIn("Q101435248", self.refs("Q85998071", "family"))
 
     def test_links_with_imprecise_years_are_kept(self):
         self.assertIn("Q2124910", self.refs("Q1397565", "teachers"))  # Rabbi Yochanan - Rabbi Yannai
         self.assertIn("Q743217", self.refs("Q742620", "students"))  # Rav Ashi - Ravina
+
+    def test_reviewed_links_are_kept(self):
+        self.assertIn("Q319062", self.refs("Q55649549", "teachers"))  # older disciple of the Baal Shem Tov
+        self.assertIn("Q2778204", self.refs("Q11715126", "family"))
 
 
 if __name__ == "__main__":
