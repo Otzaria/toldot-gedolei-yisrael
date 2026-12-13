@@ -13,6 +13,8 @@ data/people.json) when the mentioned person can be identified:
      compatible with this entry. Direct family relations also require matching
      Wikidata evidence (in either direction); names and eras do not prove kinship.
      For other family relations, a known direct relation blocks this fallback.
+     Teachers, students and other relations also need birth years that allow
+     the relation (see years_compatible); unknown years do not block a link.
 Anything else is left without `ref` and listed in data/review/refs-unresolved.csv.
 Manual decisions: data/review/ref-overrides.json
     {"<entry id>|<field>|<claim value or family name>": "<person id>" | null}
@@ -70,6 +72,77 @@ INVERSE_FAMILY_PROPERTIES = {
 # Leading relation words in values like "אביו רבי מימון הדיין" / "בנו רבי אברהם".
 RELATION_WORDS = re.compile(
     r"^(אביו|אמו|בנו|בניו|בתו|אחיו|אחותו|חמיו|חותנו|חתנו|גיסו|דודו|נכדו|אשתו|רעייתו|רבו|תלמידו|בן אחיו|בן אחותו)\s+")
+
+
+# Name matching alone must not link people who cannot have known each other.
+# The registry fallback for claims with no relation evidence (teachers,
+# students, relations without a Wikidata property) also requires plausible
+# years. Direct relations already need Wikidata evidence, so they are trusted.
+# Limits are the largest gap between the two birth years; descendant/ancestor
+# relations ("מצאצאיו", "מזרע ...") span any number of generations.
+YEAR_GAP = {"teachers": 110, "students": 110}
+# Keyed by the relation's first words, so "בנו וממלא מקומו" is checked as "בנו".
+FAMILY_YEAR_GAP = {
+    **{relation: 110 for relation in FAMILY_PROPERTIES},
+    "חמיו": 110, "חותנו": 110, "חתנו": 110, "גיסו": 110, "דודו": 110,
+    "בן אחיו": 110, "בן אחותו": 110, "סבו": 150, "נכדו": 150,
+}
+LEADING_RELATION = re.compile(
+    "^(" + "|".join(sorted(map(re.escape, FAMILY_YEAR_GAP), key=len, reverse=True)) + r")(?:[\s,]|$)")
+LINEAGE_RELATION = re.compile(r"צאצא|מזרע")
+# Wikidata stores an imprecise date as one year: "+0300" with century
+# precision is the 3rd century. Widen such a year to every year it may mean.
+PRECISION_SPAN = {6: 1000, 7: 100, 8: 10}
+# A missing birth year is estimated from the death year.
+AGE_AT_DEATH = (35, 95)
+MAX_LIFESPAN = 120
+
+
+def _year_range(year, dates):
+    """Every year the registry year or its Wikidata values may stand for."""
+    spans = [(v["year"] - PRECISION_SPAN.get(v["precision"], 0),
+              v["year"] + PRECISION_SPAN.get(v["precision"], 0))
+             for v in dates or () if v.get("precision", 0) >= 6]
+    if year is not None:
+        spans.append(next(((lo, hi) for lo, hi in spans if lo <= year <= hi), (year, year)))
+    if not spans:
+        return None
+    return min(lo for lo, _ in spans), max(hi for _, hi in spans)
+
+
+def birth_range(person, facts=None):
+    """(earliest, latest) birth year, or None when the years are unknown or contradictory."""
+    facts = facts or {}
+    born = _year_range(person.get("born_ce"), facts.get("birth_date"))
+    died = _year_range(person.get("died_ce"), facts.get("death_date"))
+    if not died:
+        return born
+    if not born:
+        return died[0] - AGE_AT_DEATH[1], died[1] - AGE_AT_DEATH[0]
+    lo, hi = max(born[0], died[0] - MAX_LIFESPAN), min(born[1], died[1])
+    return (lo, hi) if lo <= hi else None
+
+
+def year_limit(field, relation=None):
+    """Largest plausible birth-year gap for this claim, or None when it is not checked."""
+    if field != "family":
+        return YEAR_GAP.get(field)
+    folded = names.fold(relation or "")
+    if not folded or folded in FAMILY_PROPERTIES or LINEAGE_RELATION.search(folded):
+        return None
+    m = LEADING_RELATION.match(folded)
+    return FAMILY_YEAR_GAP[m.group(1)] if m else None
+
+
+def years_compatible(source, other, field, relation=None, source_facts=None, other_facts=None):
+    """False only when the two people's birth years are certainly too far apart."""
+    limit = year_limit(field, relation)
+    if limit is None or "mikra" in (source.get("era"), other.get("era")):
+        return True
+    a, b = birth_range(source, source_facts), birth_range(other, other_facts)
+    if a is None or b is None:
+        return True
+    return max(a[0], b[0]) - min(a[1], b[1]) <= limit
 
 
 def mentioned_name(text):
@@ -146,6 +219,12 @@ def main(argv=None):
         raw = wikidata.load(pid)
         return wikidata.facts(raw)["facts"] if raw else {}
 
+    def registry_years_compatible(eid, pid, field, claim):
+        source, other = people.get(eid, {}), people[pid]
+        qids = (source.get("links", {}).get("wikidata"), other["links"].get("wikidata"))
+        return years_compatible(source, other, field, claim["value"]["relation"] if field == "family" else None,
+                                *(facts_for(q) if q else {} for q in qids))
+
     unresolved, stats = [], {"wikidata": 0, "registry": 0, "override": 0, "unresolved": 0}
     for path in paths:
         entry = json.loads(path.read_text(encoding="utf-8"))
@@ -202,7 +281,8 @@ def main(argv=None):
                         # Era filtering must not break a tie between explicitly
                         # linked, same-named relatives.
                         if (len(reg_hits) == 1 and not blocked_family
-                                and not (field == "family" and len(wd_hits) > 1)):
+                                and not (field == "family" and len(wd_hits) > 1)
+                                and registry_years_compatible(eid, next(iter(reg_hits)), field, claim)):
                             ref, how = reg_hits.pop(), "registry"
                         else:
                             unresolved.append([eid, field, display, mentioned_name(texts[0]),
