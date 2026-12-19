@@ -46,7 +46,7 @@ sage (variant or scribal error). Parked ids are listed with their reason in
 - Q7494073 שמריה האיקריטי, Q7558555 שלמה אלמולי: scope check. Q7558783: one clause based only on a section heading.
 - Q818900 ברכיה הנקדן: scope check.
 - Q959392 יוסף אבן כספי: scope decision (controversial philosopher).
-- sh-424 (Abarbanel) duplicates Q319902; sh-416 likely duplicates Q827747 (Mahariv). Written before the duplicate rule. sh-11 ארפכשד and similar biblical genealogy figures: scope check.
+- sh-416 likely duplicates Q827747 (Mahariv). Written before the duplicate rule. sh-11 ארפכשד and similar biblical genealogy figures: scope check.
 - sh-229 דריוש השני: skipped, Persian king; exclude. sh-216 גדליהו בן אחיקם: role 'נציב' only; check.
 - sh-77, sh-80: duplicates of sh-108 / Q9077; merge. Q111983595 אברהם חמוי: scope check. Q107534211: student 'משה טולידנו' is not Q106081127; check link_refs.
 - Q113355547 מאיר ביקיים: Sabbatean leanings, scope decision.
