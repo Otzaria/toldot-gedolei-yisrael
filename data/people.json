@@ -14098,10 +14098,14 @@
   "died_ce": 1508,
   "links": {
    "wikidata": "Q319902",
-   "wikipedia": "יצחק אברבנאל"
+   "wikipedia": "יצחק אברבנאל",
+   "seder_hadorot_segron": [
+    424
+   ]
   },
   "source_keys": [
-   "wikidata:Q319902"
+   "wikidata:Q319902",
+   "seder_hadorot_segron:424"
   ],
   "scope": "ok",
   "scope_reason": ""
@@ -126931,28 +126935,6 @@
   },
   "source_keys": [
    "seder_hadorot_segron:416"
-  ],
-  "scope": "ok",
-  "scope_reason": ""
- },
- "sh-424": {
-  "id": "sh-424",
-  "origin": "seder_hadorot_segron",
-  "origin_key": "seder_hadorot_segron:424",
-  "era": "rishonim",
-  "name": "רבנו יצחק אברבנל",
-  "names": [
-   "רבנו יצחק אברבנל"
-  ],
-  "born_ce": 1437,
-  "died_ce": 1508,
-  "links": {
-   "seder_hadorot_segron": [
-    424
-   ]
-  },
-  "source_keys": [
-   "seder_hadorot_segron:424"
   ],
   "scope": "ok",
   "scope_reason": ""
